@@ -257,7 +257,7 @@ footer{padding:56px 0 30px;background:var(--bg-soft)}
 .footer-links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
 .footer-links a{color:rgba(255,255,255,.78);text-decoration:none;font-size:.92rem;display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:4px 0}
 .footer-links a:hover{color:#fff}
-.footer-links a::before{content:"›";color:var(--amber-soft);font-weight:800}
+.footer-links a::before{content:"\203A";color:var(--amber-soft);font-weight:800}
 .footer-bottom{text-align:center;color:var(--ink-2);font-size:.84rem;padding-top:24px}
 @media(max-width:820px){.footer-card{grid-template-columns:1fr;padding:28px}}
 @media (prefers-reduced-motion: reduce){
@@ -299,6 +299,7 @@ footer{padding:56px 0 30px;background:var(--bg-soft)}
 .post-back{margin-top:22px}
 .post-back a{color:var(--teal);font-weight:700;text-decoration:none}
 #blog-posts{padding-top:32px}
+#blog-posts:not(:has(.post-card,.post-full)){display:none}
 
 ]]></b:skin>
 </head>
@@ -337,12 +338,12 @@ footer{padding:56px 0 30px;background:var(--bg-soft)}
       <div class="slides" id="slides">
 
         <div class="slide" role="group" aria-label="Slide 1 of 4">
-          <!-- IMAGE-NEEDED: carousel-studyhive9-students.webp — is div ki jagah ye tag lagayen jab image host ho jaye: <img class="bg" src="HOSTED-URL" alt="Students kitabein aur notebooks ke saath parh rahe hain — StudyHive9 illustration" /> --><div class="img-ph"><span>IMAGE-NEEDED: carousel-studyhive9-students.webp</span></div>
+          <img class="bg" src="https://chattertoon9-ai.github.io/studyhive-theme/home-page-images/carousel-studyhive9-students.webp" alt="Students kitabein aur notebooks ke saath parh rahe hain — StudyHive9 illustration" />
           <div class="scrim"></div>
           <div class="slide-content">
             <span class="chip">StudyHive9 · Study Blog</span>
             <h1>Class 1–12 ke Notes, Books aur Past Papers</h1>
-            <p>172 live posts — har chapter ke mukammal notes, 5 images ke saath, aur har post par Shizcon-watermark PDF bhi mojood hai.</p>
+            <p>199 live posts — har chapter ke mukammal notes, 5 images ke saath, aur har post par Shizcon-watermark PDF bhi mojood hai.</p>
             <div class="slide-actions">
               <a class="btn btn-amber" href="https://studyhive9.blogspot.com" target="_blank" rel="noopener">StudyHive9 Kholein</a>
               <a class="btn btn-outline-w" href="#classes">Apni Class Chunein</a>
@@ -351,7 +352,7 @@ footer{padding:56px 0 30px;background:var(--bg-soft)}
         </div>
 
         <div class="slide" role="group" aria-label="Slide 2 of 4" inert="inert">
-          <!-- IMAGE-NEEDED: carousel-solved-numericals.webp — is div ki jagah ye tag lagayen jab image host ho jaye: <img class="bg" src="HOSTED-URL" alt="Notebook mein maths aur physics ke formulas, calculator aur flask — solved numericals ki illustration" /> --><div class="img-ph"><span>IMAGE-NEEDED: carousel-solved-numericals.webp</span></div>
+          <img class="bg" src="https://chattertoon9-ai.github.io/studyhive-theme/home-page-images/carousel-solved-numericals.webp" alt="Notebook mein maths aur physics ke formulas, calculator aur flask — solved numericals ki illustration" />
           <div class="scrim"></div>
           <div class="slide-content">
             <span class="chip">Solved Numericals + PDF</span>
@@ -365,7 +366,7 @@ footer{padding:56px 0 30px;background:var(--bg-soft)}
         </div>
 
         <div class="slide" role="group" aria-label="Slide 3 of 4" inert="inert">
-          <!-- IMAGE-NEEDED: carousel-teaching-licence.webp — is div ki jagah ye tag lagayen jab image host ho jaye: <img class="bg" src="HOSTED-URL" alt="Teacher school ke saamne kitabein liye khari hai, saath bara certificate — Teaching Licence ki illustration" /> --><div class="img-ph"><span>IMAGE-NEEDED: carousel-teaching-licence.webp</span></div>
+          <img class="bg" src="https://chattertoon9-ai.github.io/studyhive-theme/home-page-images/carousel-teaching-licence.webp" alt="Teacher school ke saamne kitabein liye khari hai, saath bara certificate — Teaching Licence ki illustration" />
           <div class="scrim"></div>
           <div class="slide-content">
             <span class="chip">Teaching Licence Course</span>
@@ -379,7 +380,7 @@ footer{padding:56px 0 30px;background:var(--bg-soft)}
         </div>
 
         <div class="slide" role="group" aria-label="Slide 4 of 4" inert="inert">
-          <!-- IMAGE-NEEDED: carousel-it-ai.webp — is div ki jagah ye tag lagayen jab image host ho jaye: <img class="bg" src="HOSTED-URL" alt="Students laptops par computer aur AI seekh rahe hain, saath friendly robot — IT aur AI ki illustration" /> --><div class="img-ph"><span>IMAGE-NEEDED: carousel-it-ai.webp</span></div>
+          <img class="bg" src="https://chattertoon9-ai.github.io/studyhive-theme/home-page-images/carousel-it-ai.webp" alt="Students laptops par computer aur AI seekh rahe hain, saath friendly robot — IT aur AI ki illustration" />
           <div class="scrim"></div>
           <div class="slide-content">
             <span class="chip">IT &amp; AI · E-Library</span>
@@ -400,7 +401,7 @@ footer{padding:56px 0 30px;background:var(--bg-soft)}
     </div>
 
     <div class="stats" aria-label="StudyHive9 numbers">
-      <div class="stat"><b>172</b><span>Live posts blog par</span></div>
+      <div class="stat"><b>199</b><span>Live posts blog par</span></div>
       <div class="stat"><b>12</b><span>Classes — Class 1 se 12 tak</span></div>
       <div class="stat"><b>3</b><span>Teaching Licence categories</span></div>
       <div class="stat"><b>5</b><span>Study portions — Notes, Books, Papers, IT, AI</span></div>
@@ -633,7 +634,7 @@ footer{padding:56px 0 30px;background:var(--bg-soft)}
 <section id="licence" style="padding-top:0">
   <div class="wrap">
     <div class="licence-banner">
-      <div class="lb-img"><!-- IMAGE-NEEDED: carousel-teaching-licence.webp — is div ki jagah ye tag lagayen jab image host ho jaye: <img src="HOSTED-URL" alt="Teacher aur certificate — Teaching Licence Course" /> --><div class="img-ph"><span>IMAGE-NEEDED: carousel-teaching-licence.webp</span></div></div>
+      <div class="lb-img"><img src="https://chattertoon9-ai.github.io/studyhive-theme/home-page-images/carousel-teaching-licence.webp" alt="Teacher aur certificate — Teaching Licence Course" /></div>
       <div class="lb-body">
         <span class="chip" style="background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3)">Teachers Ke Liye Khaas</span>
         <h3 style="margin-top:14px">Teaching Licence Course</h3>
@@ -660,19 +661,19 @@ footer{padding:56px 0 30px;background:var(--bg-soft)}
     </div>
     <div class="demo-grid">
       <article class="demo-card">
-        <div class="demo-vis"><!-- IMAGE-NEEDED: carousel-studyhive9-students.webp — is div ki jagah ye tag lagayen jab image host ho jaye: <img src="HOSTED-URL" alt="Chapter notes — StudyHive9" /> --><div class="img-ph"><span>IMAGE-NEEDED: carousel-studyhive9-students.webp</span></div></div>
-        <div class="demo-body"><h3>Chapter Notes — Live Blog</h3><p>172 live posts: Class 1–12 ke tabs, har chapter ke notes 5 images aur watermark PDF ke saath.</p><div class="demo-tags"><span>Notes</span><span>Class 1–12</span><span>PDF</span></div><a class="btn btn-teal btn-sm" href="https://studyhive9.blogspot.com" target="_blank" rel="noopener" style="align-self:flex-start">Blog Kholein →</a></div>
+        <div class="demo-vis"><img src="https://chattertoon9-ai.github.io/studyhive-theme/home-page-images/carousel-studyhive9-students.webp" alt="Chapter notes — StudyHive9" /></div>
+        <p>199 live posts: Class 1–12 ke tabs, har chapter ke notes 5 images aur watermark PDF ke saath.</p>
       </article>
       <article class="demo-card">
-        <div class="demo-vis"><!-- IMAGE-NEEDED: carousel-solved-numericals.webp — is div ki jagah ye tag lagayen jab image host ho jaye: <img src="HOSTED-URL" alt="Solved numericals — StudyHive9" /> --><div class="img-ph"><span>IMAGE-NEEDED: carousel-solved-numericals.webp</span></div></div>
+        <div class="demo-vis"><img src="https://chattertoon9-ai.github.io/studyhive-theme/home-page-images/carousel-solved-numericals.webp" alt="Solved numericals — StudyHive9" /></div>
         <div class="demo-body"><h3>Solved Numericals — Maths, Physics, Chemistry</h3><p>Kisi bhi science post ko khol kar dekhein: Given, Formula, Solution, Answer — aur aakhir mein check.</p><div class="demo-tags"><span>Numericals</span><span>Step-by-Step</span></div><a class="btn btn-teal btn-sm" href="https://studyhive9.blogspot.com" target="_blank" rel="noopener" style="align-self:flex-start">Blog Kholein →</a></div>
       </article>
       <article class="demo-card">
-        <div class="demo-vis"><!-- IMAGE-NEEDED: carousel-teaching-licence.webp — is div ki jagah ye tag lagayen jab image host ho jaye: <img src="HOSTED-URL" alt="Teaching Licence Course page — StudyHive9" /> --><div class="img-ph"><span>IMAGE-NEEDED: carousel-teaching-licence.webp</span></div></div>
+        <div class="demo-vis"><img src="https://chattertoon9-ai.github.io/studyhive-theme/home-page-images/carousel-teaching-licence.webp" alt="Teaching Licence Course page — StudyHive9" /></div>
         <div class="demo-body"><h3>Teaching Licence — Course Page</h3><p>Course, Material, Eligibility aur Mock Test ke 4 buttons wala mukammal page — teachers ke liye.</p><div class="demo-tags"><span>STEDA</span><span>Mock Test</span><span>Teachers</span></div><a class="btn btn-teal btn-sm" href="https://studyhive9.blogspot.com/p/teaching-licence-course.html" target="_blank" rel="noopener" style="align-self:flex-start">Page Kholein →</a></div>
       </article>
       <article class="demo-card">
-        <div class="demo-vis"><!-- IMAGE-NEEDED: carousel-it-ai.webp — is div ki jagah ye tag lagayen jab image host ho jaye: <img src="HOSTED-URL" alt="IT aur AI tabs — StudyHive9" /> --><div class="img-ph"><span>IMAGE-NEEDED: carousel-it-ai.webp</span></div></div>
+        <div class="demo-vis"><img src="https://chattertoon9-ai.github.io/studyhive-theme/home-page-images/carousel-it-ai.webp" alt="IT aur AI tabs — StudyHive9" /></div>
         <div class="demo-body"><h3>IT &amp; AI — Blog Tabs</h3><p>Blog ke IT aur AI tabs kholein: computer basics se AI tak, students ke liye asaan guides.</p><div class="demo-tags"><span>IT Tab</span><span>AI Tab</span><span>E-Library</span></div><a class="btn btn-teal btn-sm" href="https://studyhive9.blogspot.com" target="_blank" rel="noopener" style="align-self:flex-start">Blog Kholein →</a></div>
       </article>
     </div>
@@ -801,7 +802,7 @@ footer{padding:56px 0 30px;background:var(--bg-soft)}
           </div>
           <div class="f-field full">
             <label for="fMsg">Apna Message *</label>
-            <textarea id="fMsg" name="message" placeholder="Apna sawal tafseel se likhein — class, subject aur chapter ka naam zaroor likhein, e.g. Class 10 Physics Chapter 2 ke notes chahiyein…" required="required"></textarea>
+            <textarea id="fMsg" name="message" placeholder="Apna sawal tafseel se likhein — class, subject aur chapter ka naam zaroor likhein, e.g. Class 10 Physics Chapter 2 ke notes chahiyein..." required="required"></textarea>
           </div>
         </div>
         <p class="form-note" id="formError" style="color:var(--red);font-weight:700;display:none">Meharbani karke Naam, sahi Email aur Message lazmi bharein.</p>
@@ -827,16 +828,38 @@ footer{padding:56px 0 30px;background:var(--bg-soft)}
      so post pages never render the homepage template. -->
 <section id="blog-posts">
   <div class="wrap">
-    <b:if cond='data:blog.pageType == "index"'>
+    <b:if cond='data:blog.pageType == "index" and data:blog.url != data:blog.homepageUrl'>
     <div class="sec-head">
       <span class="kicker">Blog</span>
       <h2>Blog ke Taaza Posts</h2>
       <p>StudyHive9 ki nayi posts — parhne ke liye post par click karein.</p>
     </div>
     </b:if>
-<b:section class='blog-main' id='main' maxwidgets='1' showaddelement='no'>
-          <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2'>
-            <b:includable id='main' var='top'>
+<b:section id='main'>
+          <b:widget id='Blog1' locked='false' title='Blog Posts' type='Blog' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+              <b:widget-setting name='style.textcolor'>#ffffff</b:widget-setting>
+              <b:widget-setting name='showShareButtons'>false</b:widget-setting>
+              <b:widget-setting name='showCommentLink'>true</b:widget-setting>
+              <b:widget-setting name='style.urlcolor'>#ffffff</b:widget-setting>
+              <b:widget-setting name='showAuthor'>true</b:widget-setting>
+              <b:widget-setting name='style.linkcolor'>#ffffff</b:widget-setting>
+              <b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+              <b:widget-setting name='style.bgcolor'>#ffffff</b:widget-setting>
+              <b:widget-setting name='reactionsLabel'/>
+              <b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
+              <b:widget-setting name='style.layout'>1x1</b:widget-setting>
+              <b:widget-setting name='showLabels'>true</b:widget-setting>
+              <b:widget-setting name='showLocation'>true</b:widget-setting>
+              <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+              <b:widget-setting name='postsPerAd'>1</b:widget-setting>
+              <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+              <b:widget-setting name='style.bordercolor'>#ffffff</b:widget-setting>
+              <b:widget-setting name='showInlineAds'>false</b:widget-setting>
+              <b:widget-setting name='showReactions'>false</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main' var='this'>
               <b:include name='status-message'/>
               <b:if cond='data:posts.empty'>
                 <div class='no-posts'>
@@ -844,36 +867,105 @@ footer{padding:56px 0 30px;background:var(--bg-soft)}
                   <p>Nayi posts yahan khud aa jayengi jese hi publish hongi.</p>
                 </div>
               </b:if>
+              <b:if cond='data:blog.url != data:blog.homepageUrl'>
               <b:loop values='data:posts' var='post'>
-                <b:if cond='data:blog.pageType == "item" or data:blog.pageType == "static_page"'>
-                  <article class='post-full'>
-                    <h1 class='post-full-title'><data:post.title/></h1>
-                    <div class='post-meta'>
-                      <data:post.dateHeader/>
-                      <b:loop values='data:post.labels' var='label'> · <a expr:href='data:label.url' rel='tag'><data:label.name/></a></b:loop>
-                    </div>
-                    <div class='post-body-full'><data:post.body/></div>
-                    <p class='post-back'><a expr:href='data:blog.homepageUrl'>← Blog ke Taaza Posts par wapas</a></p>
-                  </article>
-                <b:else/>
-                  <article class='post-card'>
-                    <b:if cond='data:post.featuredImage'>
-                      <div class='post-thumb'>
-                        <a expr:href='data:post.url'><img expr:alt='data:post.title' expr:src='data:post.featuredImage'/></a>
-                      </div>
-                    </b:if>
-                    <h3><a expr:href='data:post.url'><data:post.title/></a></h3>
-                    <div class='post-meta'>
-                      <data:post.dateHeader/>
-                      <b:loop values='data:post.labels' var='label'> · <a expr:href='data:label.url' rel='tag'><data:label.name/></a></b:loop>
-                    </div>
-                    <div class='post-snippet'><data:post.snippet/></div>
-                    <a class='post-readmore' expr:href='data:post.url'>Read more →</a>
-                  </article>
-                </b:if>
+                <b:include data='post' name='postCommentsAndAd'/>
               </b:loop>
               <b:include name='next-prev'/>
+              </b:if>
             </b:includable>
+            <b:includable id='aboutPostAuthor'/>
+            <b:includable id='addComments'/>
+            <b:includable id='blogThisShare'/>
+            <b:includable id='bylineByName' var='byline'/>
+            <b:includable id='bylineRegion' var='regionItems'/>
+            <b:includable id='commentAuthorAvatar'/>
+            <b:includable id='commentDeleteIcon' var='comment'/>
+            <b:includable id='commentForm' var='post'/>
+            <b:includable id='commentFormIframeSrc' var='post'/>
+            <b:includable id='commentItem' var='comment'/>
+            <b:includable id='commentList' var='comments'/>
+            <b:includable id='commentPicker' var='post'/>
+            <b:includable id='comments' var='post'/>
+            <b:includable id='commentsLink'/>
+            <b:includable id='commentsLinkIframe'/>
+            <b:includable id='commentsTitle'/>
+            <b:includable id='defaultAdUnit'/>
+            <b:includable id='emailPostIcon'/>
+            <b:includable id='facebookShare'/>
+            <b:includable id='feedLinks'/>
+            <b:includable id='feedLinksBody' var='links'/>
+            <b:includable id='footerBylines'/>
+            <b:includable id='googlePlusShare'/>
+            <b:includable id='headerByline'/>
+            <b:includable id='homePageLink'/>
+            <b:includable id='homepage' var='this'/>
+            <b:includable id='iframeComments' var='post'/>
+            <b:includable id='inlineAd' var='post'/>
+            <b:includable id='linkShare'/>
+            <b:includable id='nextPageLink'/>
+            <b:includable id='otherSharingButton'/>
+            <b:includable id='platformShare'/>
+            <b:includable id='post' var='post'>
+              <b:include data='post' name='postBody'/>
+            </b:includable>
+            <b:includable id='postAuthor'/>
+            <b:includable id='postBody' var='post'>
+              <b:if cond='data:blog.pageType == "item" or data:blog.pageType == "static_page"'>
+                <article class='post-full'>
+                  <h1 class='post-full-title'><data:post.title/></h1>
+                  <div class='post-meta'>
+                    <data:post.dateHeader/>
+                    <b:loop values='data:post.labels' var='label'> · <a expr:href='data:label.url' rel='tag'><data:label.name/></a></b:loop>
+                  </div>
+                  <div class='post-body-full'><data:post.body/></div>
+                  <p class='post-back'><a expr:href='data:blog.homepageUrl'>← Blog ke Taaza Posts par wapas</a></p>
+                </article>
+              <b:else/>
+                <article class='post-card'>
+                  <b:if cond='data:post.featuredImage'>
+                    <div class='post-thumb'>
+                      <a expr:href='data:post.url'><img expr:alt='data:post.title' expr:src='data:post.featuredImage'/></a>
+                    </div>
+                  </b:if>
+                  <h3><a expr:href='data:post.url'><data:post.title/></a></h3>
+                  <div class='post-meta'>
+                    <data:post.dateHeader/>
+                    <b:loop values='data:post.labels' var='label'> · <a expr:href='data:label.url' rel='tag'><data:label.name/></a></b:loop>
+                  </div>
+                  <div class='post-snippet'><data:post.snippet/></div>
+                  <a class='post-readmore' expr:href='data:post.url'>Read more →</a>
+                </article>
+              </b:if>
+            </b:includable>
+            <b:includable id='postBodySnippet' var='post'/>
+            <b:includable id='postCommentsAndAd' var='post'>
+              <b:include data='post' name='post'/>
+            </b:includable>
+            <b:includable id='postCommentsLink'/>
+            <b:includable id='postFooter' var='post'/>
+            <b:includable id='postFooterAuthorProfile' var='post'/>
+            <b:includable id='postHeader' var='post'/>
+            <b:includable id='postJumpLink' var='post'/>
+            <b:includable id='postLabels'/>
+            <b:includable id='postLocation'/>
+            <b:includable id='postMeta' var='post'/>
+            <b:includable id='postMetadataJSONImage'/>
+            <b:includable id='postMetadataJSONPublisher'/>
+            <b:includable id='postPagination'/>
+            <b:includable id='postReactions'/>
+            <b:includable id='postShareButtons'/>
+            <b:includable id='postTimestamp'/>
+            <b:includable id='postTitle' var='post'/>
+            <b:includable id='previousPageLink'/>
+            <b:includable id='sharingButton'/>
+            <b:includable id='sharingButtonContent'/>
+            <b:includable id='sharingButtons'/>
+            <b:includable id='sharingButtonsMenu'/>
+            <b:includable id='sharingPlatformIcon'/>
+            <b:includable id='threadedCommentForm' var='post'/>
+            <b:includable id='threadedCommentJs' var='post'/>
+            <b:includable id='threadedComments' var='post'/>
             <b:includable id='status-message'>
               <b:if cond='data:navMessage'>
                 <div class='status-message'><data:navMessage/></div>
