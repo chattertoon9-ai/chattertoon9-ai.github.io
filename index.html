@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Shizcon Enterprises by Fayaz Ali — all websites in one place: Free Tools Hub, SSMS, StudyHive9, Converters, Alasad Constructors and more." />
+<link rel="icon" href="data:," />
+<title>Shizcon Enterprises — All Websites in One Place | Fayaz Ali</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#f6f8f7;
+    --surface:#ffffff;
+    --surface-2:#f1f5f3;
+    --ink:#0f1a17;
+    --muted:#5b6b66;
+    --line:#e2e8e5;
+    --teal:#0f766e;
+    --teal-dark:#0b5e57;
+    --teal-soft:#e6f4f1;
+    --amber:#d97706;
+    --amber-soft:#fef3c7;
+    --radius:18px;
+    --shadow:0 8px 30px rgba(15,118,110,.08);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b1210;
+      --bg-soft:#0f1a17;
+      --surface:#121e1b;
+      --surface-2:#162622;
+      --ink:#e8f0ed;
+      --muted:#9ab0a8;
+      --line:#22332e;
+      --teal:#2dd4bf;
+      --teal-dark:#5eead4;
+      --teal-soft:#12332e;
+      --amber-soft:#2a2110;
+      --shadow:0 8px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Manrope",system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px))}
+  a{color:inherit;text-decoration:none}
+  button,[role="button"]{min-height:44px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  /* Top strip */
+  .topbar{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:20;backdrop-filter:blur(10px)}
+  .topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.02em}
+  .brand-mark{width:40px;height:40px;border-radius:11px;background:var(--teal);color:#fff;display:grid;place-items:center;font-family:"Sora",sans-serif;font-weight:800;font-size:18px;flex:0 0 auto}
+  .brand small{display:block;font-weight:600;color:var(--muted);font-size:12px;letter-spacing:.04em;text-transform:uppercase;line-height:1}
+  .brand span{font-size:17px;line-height:1.1}
+  .top-links{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+  .top-links a{font-size:13.5px;font-weight:700;padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+  .top-links a.primary{background:var(--teal);color:#fff;border-color:var(--teal)}
+  @media (prefers-color-scheme: dark){ .top-links a.primary{color:#06201c} }
+
+  /* Hero */
+  .hero{padding:44px 0 28px;background:linear-gradient(180deg,var(--teal-soft) 0%, var(--bg) 88%)}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:start}
+  @media(max-width:820px){.hero-grid{grid-template-columns:1fr}}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);padding:6px 11px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.02em}
+  .eyebrow i{width:7px;height:7px;border-radius:50%;background:#22c55e;display:inline-block}
+  h1{font-family:"Sora",sans-serif;font-size:clamp(34px,5vw,56px);line-height:.98;letter-spacing:-.03em;margin:16px 0 14px}
+  h1 em{font-style:normal;color:var(--teal)}
+  .hero p.lead{font-size:17.5px;color:var(--muted);max-width:620px;margin:0}
+  .hero p.lead strong{color:var(--ink)}
+  .urdu{margin-top:10px;font-size:15px;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+  .stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .stat b{font-family:"Sora",sans-serif;font-size:24px;line-height:1;display:block}
+  .stat span{font-size:12.5px;color:var(--muted);font-weight:600}
+  .deploy-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+  .deploy-card h3{margin:0 0 6px;font-size:15px}
+  .deploy-card p{margin:0;color:var(--muted);font-size:14px}
+  .deploy-card code{display:block;margin-top:12px;background:var(--surface-2);border:1px solid var(--line);padding:10px 12px;border-radius:10px;font-size:13px;word-break:break-all}
+  .deploy-card ol{margin:12px 0 0 18px;padding:0;color:var(--muted);font-size:13.5px}
+  .deploy-card li{margin:4px 0}
+
+  /* Controls */
+  .controls{position:sticky;top:65px;z-index:15;background:var(--bg);padding:14px 0 10px;border-bottom:1px solid var(--line)}
+  @media(max-width:640px){.controls{top:64px}}
+  .search{display:flex;gap:10px}
+  .search input{flex:1;min-height:48px;border:1.5px solid var(--line);border-radius:12px;padding:0 16px;font-size:16px;background:var(--surface);color:var(--ink);outline:none}
+  .search input:focus{border-color:var(--teal)}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);padding:9px 14px;border-radius:999px;font-weight:700;font-size:13.5px;cursor:pointer;min-height:40px}
+  .chip.active{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .count{font-size:13px;color:var(--muted);font-weight:600;margin-top:10px}
+
+  /* Grid */
+  .section{padding:28px 0 6px}
+  .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:14px}
+  .section-head h2{font-family:"Sora",sans-serif;font-size:21px;letter-spacing:-.02em;margin:0}
+  .section-head p{margin:0;color:var(--muted);font-size:13.5px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:620px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:10px;transition:border-color .15s, transform .15s}
+  .card:hover{border-color:var(--teal);transform:translateY(-1px)}
+  .card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+  .icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:22px;flex:0 0 auto;background:var(--teal-soft)}
+  .icon.amber{background:var(--amber-soft)}
+  .tag{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 8px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);white-space:nowrap}
+  .card h3{margin:0;font-size:16.5px;line-height:1.25;letter-spacing:-.01em}
+  .card p{margin:0;color:var(--muted);font-size:14px;line-height:1.55;flex:1}
+  .domain{font-size:12.5px;font-weight:700;color:var(--teal);word-break:break-all}
+  .card a.visit{margin-top:2px;display:inline-flex;align-items:center;justify-content:space-between;gap:8px;background:var(--ink);color:var(--bg);padding:11px 14px;border-radius:11px;font-weight:800;font-size:14px;min-height:44px}
+  .card a.visit span:last-child{opacity:.7}
+  .card a.preview{display:inline-flex;align-items:center;justify-content:space-between;gap:8px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);padding:10px 14px;border-radius:11px;font-weight:800;font-size:14px;min-height:44px}
+  .card a.preview span:last-child{opacity:.7}
+  .hidden{display:none !important}
+  .empty{border:1.5px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--muted);display:none}
+  .empty.show{display:block}
+
+  /* Channels + contact */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px 0}
+  @media(max-width:760px){.split{grid-template-columns:1fr}}
+  .panel{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--bg-soft)}
+  .panel h3{margin:0 0 8px;font-family:"Sora",sans-serif}
+  .panel p{margin:0;color:var(--muted);font-size:14px}
+  .list{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+  .list a{display:flex;justify-content:space-between;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:12px 14px;font-weight:700;font-size:14px;min-height:48px}
+  .contact-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 16px;border-radius:11px;font-weight:800;font-size:14px;min-height:48px;border:1px solid var(--line);background:var(--surface)}
+  .btn.primary{background:var(--teal);color:#fff;border-color:var(--teal)}
+  @media (prefers-color-scheme: dark){ .btn.primary{color:#06201c} }
+  footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--muted);font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand">
+      <div class="brand-mark">S</div>
+      <div><small>GitHub Pages • chattertoon9-ai.github.io</small><span>Shizcon Enterprises</span></div>
+    </div>
+    <nav class="top-links" aria-label="Quick links">
+      <a href="https://github.com/chattertoon9-ai" target="_blank" rel="noopener">GitHub Profile</a>
+      <a href="https://shizcons.blogspot.com" target="_blank" rel="noopener">Blog</a>
+      <a class="primary" href="#all-sites">All Sites ↓</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><i></i> Live hub — updated Dec 2026</span>
+      <h1>Hi, I'm Fayaz Ali.<br>All my websites, <em>in one place.</em></h1>
+      <p class="lead">I build <strong>free tools, school software and study blogs</strong> under <strong>Shizcon Enterprises</strong> — no sign-up walls, made to work on any phone.</p>
+      <p class="urdu">Sab websites aik jagah — tools, software, notes aur business sites, sab free aur live.</p>
+      <div class="stats">
+        <div class="stat"><b>18</b><span>Websites listed</span></div>
+        <div class="stat"><b>25+</b><span>Free tools & calculators</span></div>
+        <div class="stat"><b>100%</b><span>Free to use</span></div>
+      </div>
+    </div>
+    <aside class="deploy-card" aria-label="About this page">
+      <h3>Ye page kahan lagega?</h3>
+      <p>Ye landing page <strong>chattertoon9-ai.github.io</strong> ke khaali root ke liye bani hai — taake koi bhi visitor aik hi link se saari sites tak pohanch sake.</p>
+      <code>https://chattertoon9-ai.github.io/</code>
+      <ol>
+        <li>Is file ko <code style="display:inline;padding:2px 6px;margin:0">index.html</code> naam se root repo mein rakhein</li>
+        <li>GitHub Pages on karein — page live ho jayega</li>
+        <li>Neeche har card ka link pehle se asal live URL hai</li>
+      </ol>
+    </aside>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="controls" id="all-sites">
+    <div class="search">
+      <input id="q" type="search" placeholder="Search — try &quot;tools&quot;, &quot;school&quot;, &quot;class 9&quot;, &quot;German&quot;…" aria-label="Search websites" />
+    </div>
+    <div class="filters" role="group" aria-label="Filter by category">
+      <button class="chip active" data-filter="all">All (18)</button>
+      <button class="chip" data-filter="tools">Free Tools</button>
+      <button class="chip" data-filter="education">Education</button>
+      <button class="chip" data-filter="blogs">Blogs & Learning</button>
+      <button class="chip" data-filter="business">Business</button>
+    </div>
+    <div class="count" id="count">18 sites dikh rahe hain</div>
+  </div>
+
+  <!-- FREE TOOLS -->
+  <section class="section" data-section>
+    <div class="section-head"><h2>Free Tools</h2><p>No sign-up • Mobile friendly</p></div>
+    <div class="grid">
+      <article class="card" data-cat="tools" data-search="free tools hub calculator converter bmi qr password image compressor pdf">
+        <div class="card-top"><div class="icon">🧰</div><span class="tag">Tools</span></div>
+        <h3>Free Tools Hub</h3>
+        <p>10 free online tools in one place — unit converter, BMI & percentage calculators, age & EMI calculators, QR generator, word counter, password generator, image compressor and PDF guide.</p>
+        <div class="domain">chattertoon9-ai.github.io/free-tools-hub</div>
+        <a class="visit" href="https://chattertoon9-ai.github.io/free-tools-hub/" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="tools" data-search="converters unit currency length weight temperature alasad">
+        <div class="card-top"><div class="icon">🔄</div><span class="tag">Tools</span></div>
+        <h3>Converters</h3>
+        <p>15 free unit converters — length, area, volume, weight, temperature, time, speed, energy, pressure & more — plus a currency converter with live exchange rates for 166 currencies.</p>
+        <div class="domain">converters.alasadconstructors.com</div>
+        <a class="visit" href="https://converters.alasadconstructors.com" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="tools education" data-search="quickgrad cgpa percentage calculator students graduation">
+        <div class="card-top"><div class="icon">🎓</div><span class="tag">Tools • Education</span></div>
+        <h3>QuickGrad</h3>
+        <p>Free calculators and study guides for students — CGPA, percentage, age and more. Graduation help without the clutter.</p>
+        <div class="domain">quickgrad.blogspot.com</div>
+        <a class="visit" href="https://quickgrad.blogspot.com" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" data-section>
+    <div class="section-head"><h2>Education & School Software</h2><p>Sindh Board • Schools ke liye</p></div>
+    <div class="grid">
+      <article class="card" data-cat="education" data-search="ssms school management system gr book attendance results admit card shizcon">
+        <div class="card-top"><div class="icon">🏫</div><span class="tag">Software • MIT</span></div>
+        <h3>SSMS — School Management System</h3>
+        <p>Free school system for real schools: admissions & GR Book, attendance, results, admit cards and notices — with cloud sync and head-approved signups. Open-source, MIT licence.</p>
+        <div class="domain">shizcon.github.io/ssms</div>
+        <a class="visit" href="https://shizcon.github.io/ssms/" target="_blank" rel="noopener"><span>Open SSMS</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="education blogs" data-search="studyhive9 sindh board class 9 10 11 12 notes mcq numericals teaching licence">
+        <div class="card-top"><div class="icon">📚</div><span class="tag">Study Blog</span></div>
+        <h3>StudyHive9</h3>
+        <p>Sindh Board Class 9–12 notes with solved numericals, Q&A and MCQs — plus Books, Past Papers and the Teaching Licence Course guide. Har post ke saath Shizcon PDF.</p>
+        <div class="domain">studyhive9.blogspot.com</div>
+        <a class="visit" href="https://studyhive9.blogspot.com" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="education" data-search="shizcon hub portal links">
+        <div class="card-top"><div class="icon">🧭</div><span class="tag">Hub</span></div>
+        <h3>Shizcon Hub</h3>
+        <p>Shizcon ke projects aur resources ka central hub — school software aur tools tak aik jagah se rasai.</p>
+        <div class="domain">shizcon.github.io/shizcon-hub</div>
+        <a class="visit" href="https://shizcon.github.io/shizcon-hub/" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- BLOGS & LEARNING -->
+  <section class="section" data-section>
+    <div class="section-head"><h2>Blogs & Language Learning</h2><p>Urdu mein seekhein</p></div>
+    <div class="grid">
+      <article class="card" data-cat="blogs" data-search="german in urdu a1 alphabet pronunciation language learn">
+        <div class="card-top"><div class="icon">🇩🇪</div><span class="tag">Language</span></div>
+        <h3>German in Urdu</h3>
+        <p>German A1 Urdu mein — alphabet, umlauts aur sahi pronunciation se shuru. Lesson 1 tayyar hai, Fayaz ki apni awaaz mein.</p>
+        <div class="domain">germaninurdu.blogspot.com</div>
+        <a class="visit" href="https://germaninurdu.blogspot.com/" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="blogs" data-search="italian in urdu language learn shiza lesson">
+        <div class="card-top"><div class="icon">🇮🇹</div><span class="tag">Language</span></div>
+        <h3>Italian in Urdu</h3>
+        <p>Italian seekhein Urdu mein — Shiza ke saath step-by-step lessons, blog aur YouTube dono par.</p>
+        <div class="domain">italianinurduofficial.blogspot.com</div>
+        <a class="visit" href="https://italianinurduofficial.blogspot.com/" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="blogs" data-search="nutrifuel health diet fat loss organic nutrition">
+        <div class="card-top"><div class="icon">🥗</div><span class="tag">Health Blog</span></div>
+        <h3>NutriFuel HQ</h3>
+        <p>Health, organic diet aur fat loss par practical guides — simple Urdu/English mein, bina hype ke.</p>
+        <div class="domain">nutrifuelhq.blogspot.com</div>
+        <a class="visit" href="https://nutrifuelhq.blogspot.com" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="blogs" data-search="hook vault bytepulse ai tools tech students">
+        <div class="card-top"><div class="icon">⚡</div><span class="tag">Tech Blog</span></div>
+        <h3>The Hook Vault — BytePulse</h3>
+        <p>AI tools aur tech for students — free tools for notes, exam prep aur productivity.</p>
+        <div class="domain">thehookvault.blogspot.com</div>
+        <a class="visit" href="https://thehookvault.blogspot.com" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="blogs business" data-search="shizcons blog shizcon enterprises company ssms launch">
+        <div class="card-top"><div class="icon">✍️</div><span class="tag">Company Blog</span></div>
+        <h3>Shizcon Blog</h3>
+        <p>Shizcon Enterprises ka official blog — SSMS launches, client work (Alasad, Moosa, Maaz) aur product updates.</p>
+        <div class="domain">shizcons.blogspot.com</div>
+        <a class="visit" href="https://shizcons.blogspot.com" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="blogs" data-search="meri websites hub sab kuch aik jagah directory links">
+        <div class="card-top"><div class="icon">🗂️</div><span class="tag">Directory</span></div>
+        <h3>Meri Websites Hub</h3>
+        <p>“Sab kuch aik jagah” — meri websites ka pehla hub page, Blogger par. Ye GitHub Pages wala page usi ka naya, tez version hai.</p>
+        <div class="domain">meriwebsiteshub.blogspot.com</div>
+        <a class="visit" href="https://meriwebsiteshub.blogspot.com/" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- BUSINESS -->
+  <section class="section" data-section>
+    <div class="section-head"><h2>Business & Client Work</h2><p>Real projects • Karachi, Pakistan</p></div>
+    <div class="grid">
+      <article class="card" data-cat="business" data-search="alasad constructors construction karachi civil industrial">
+        <div class="card-top"><div class="icon amber">🏗️</div><span class="tag">Construction</span></div>
+        <h3>Alasad Constructors</h3>
+        <p>Construction company in Karachi — civil, industrial & mechanical works, sand blasting and manpower supply. 82 projects delivered since 2012.</p>
+        <div class="domain">alasadconstructors.com</div>
+        <a class="visit" href="https://alasadconstructors.com" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="business" data-search="moosa enterprises fly ash supplier">
+        <div class="card-top"><div class="icon amber">🏢</div><span class="tag">Business</span></div>
+        <h3>Moosa Enterprises</h3>
+        <p>Fayaz ke current employer ki official site — Fly Ash sab se pehle, phir baaki services aur company profile.</p>
+        <div class="domain">chattertoon9-ai.github.io/moosa-enterprises</div>
+        <a class="visit" href="https://chattertoon9-ai.github.io/moosa-enterprises/" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="business" data-search="maaz enterprises business">
+        <div class="card-top"><div class="icon amber">🏢</div><span class="tag">Business</span></div>
+        <h3>Maaz Enterprises</h3>
+        <p>Nayi company ki branding aur website — Moosa ke data se bani, apni alag pehchan ke saath.</p>
+        <div class="domain">chattertoon9-ai.github.io/maaz-enterprises</div>
+        <a class="visit" href="https://chattertoon9-ai.github.io/maaz-enterprises/" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="business blogs" data-search="shizcon restaurant blog food qr table">
+        <div class="card-top"><div class="icon amber">🍽️</div><span class="tag">Restaurant</span></div>
+        <h3>Shizcon Restaurant</h3>
+        <p>Shizcon ka restaurant blog — restaurant aur food se mutaliq posts aur updates. QR Table app (QR order, kitchen display, counter POS) abhi sirf Google AI Studio preview mein hai — uska alag link neeche diya hai.</p>
+        <div class="domain">shizconrestaurant.blogspot.com</div>
+        <a class="visit" href="https://shizconrestaurant.blogspot.com/" target="_blank" rel="noopener"><span>Visit blog</span><span>↗</span></a>
+        <a class="preview" href="https://aistudio.google.com/apps/a57321db-186a-4a0f-8569-746152a0fddc?showPreview=true&showAssistant=true" target="_blank" rel="noopener"><span>App preview</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="business" data-search="shizco1 shizco construction demo">
+        <div class="card-top"><div class="icon amber">🧱</div><span class="tag">Demo Site</span></div>
+        <h3>Shizco1</h3>
+        <p>Construction demo site — Shizcon ka portfolio piece, client work dikhane ke liye.</p>
+        <div class="domain">chattertoon9-ai.github.io/Shizco1</div>
+        <a class="visit" href="https://chattertoon9-ai.github.io/Shizco1/" target="_blank" rel="noopener"><span>Visit site</span><span>↗</span></a>
+      </article>
+
+      <article class="card" data-cat="business" data-search="github profile fayaz ali chattertoon9 repositories open source">
+        <div class="card-top"><div class="icon">🐙</div><span class="tag">GitHub</span></div>
+        <h3>GitHub — @chattertoon9-ai</h3>
+        <p>Saare open projects aur code yahan hai — Free Tools Hub, SSMS (MIT), converters aur baaki repos.</p>
+        <div class="domain">github.com/chattertoon9-ai</div>
+        <a class="visit" href="https://github.com/chattertoon9-ai" target="_blank" rel="noopener"><span>Open GitHub</span><span>↗</span></a>
+      </article>
+    </div>
+  </section>
+
+  <div class="empty" id="empty">Koi site nahi mili — search clear karke dobara try karein.</div>
+
+  <!-- DIRECTORY LISTINGS STATUS -->
+  <section class="section" aria-label="Directory listings status">
+    <div class="section-head"><h2>Directory Listings — Status</h2><p>Backlinks ke liye jahan kaam hua / ho raha hai</p></div>
+    <p style="margin:0 0 14px;color:var(--muted);font-size:14px;max-width:760px">Aap ne kaha tha: <strong style="color:var(--ink)">GoodFirms, Fazier, Indie Hackers, AlternativeTo, StackShare, Peerlist, GitHub, GitHub Pages — in par kaam karein.</strong> Har platform ka asal status neeche hai, taake aik nazar mein pata chale kya live hai, kya pending hai aur kya reject hua.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top"><div class="icon">⭐</div><span class="tag" style="background:#dcfce7;border-color:#bbf7d0">Live</span></div>
+        <h3>Peerlist</h3>
+        <p>Profile live hai — Free Tools Hub aur AI Agent Platform dono projects lag gaye hain.</p>
+        <div class="domain">peerlist.io/chattertoon9</div>
+        <a class="visit" href="https://peerlist.io/chattertoon9" target="_blank" rel="noopener"><span>Open profile</span><span>↗</span></a>
+      </article>
+      <article class="card">
+        <div class="card-top"><div class="icon">🕐</div><span class="tag" style="background:#fef3c7;border-color:#fde68a">Review mein</span></div>
+        <h3>AlternativeTo</h3>
+        <p>Converters submit ho gaya hai — icon ke saath. Listing abhi review queue mein hai, is liye filhal sirf aap ko dikhti hai.</p>
+        <div class="domain">alternativeto.net</div>
+        <a class="visit" href="https://alternativeto.net" target="_blank" rel="noopener"><span>Open AlternativeTo</span><span>↗</span></a>
+      </article>
+      <article class="card">
+        <div class="card-top"><div class="icon">🔑</div><span class="tag" style="background:#fef3c7;border-color:#fde68a">Sign-in baaki</span></div>
+        <h3>Indie Hackers</h3>
+        <p>Free Tools Hub ki post tayyar hai, lekin is browser mein sign-in nahi hai. Aap sign-in kar dein to submit ho jayegi.</p>
+        <div class="domain">indiehackers.com</div>
+        <a class="visit" href="https://www.indiehackers.com" target="_blank" rel="noopener"><span>Open Indie Hackers</span><span>↗</span></a>
+      </article>
+      <article class="card">
+        <div class="card-top"><div class="icon">🏷️</div><span class="tag" style="background:#fef3c7;border-color:#fde68a">Badge approval baaki</span></div>
+        <h3>Fazier</h3>
+        <p>Free listing ke liye apni site (Free Tools Hub) par unka badge lagana lazmi hai. Paid option $29 se shuru hota hai. Aap ki OK ke baghair badge nahi lagega.</p>
+        <div class="domain">fazier.com</div>
+        <a class="visit" href="https://fazier.com" target="_blank" rel="noopener"><span>Open Fazier</span><span>↗</span></a>
+      </article>
+      <article class="card">
+        <div class="card-top"><div class="icon">✕</div><span class="tag" style="background:#fee2e2;border-color:#fecaca">Reject</span></div>
+        <h3>StackShare</h3>
+        <p>Converters aur SSMS dono reject ho gaye — StackShare sirf developer tools / SaaS platforms leta hai. Dobara try se wahi jawab milega.</p>
+        <div class="domain">stackshare.io</div>
+        <a class="visit" href="https://stackshare.io" target="_blank" rel="noopener"><span>Open StackShare</span><span>↗</span></a>
+      </article>
+      <article class="card">
+        <div class="card-top"><div class="icon">✉️</div><span class="tag" style="background:#fee2e2;border-color:#fecaca">Re-review pending</span></div>
+        <h3>GoodFirms</h3>
+        <p>Alasad Constructors ki listing pehle reject ho chuki hai. Re-review email (listing@goodfirms.com) bhejni hai ya nahi — ye faisla aap ka pending hai.</p>
+        <div class="domain">goodfirms.co</div>
+        <a class="visit" href="https://www.goodfirms.co" target="_blank" rel="noopener"><span>Open GoodFirms</span><span>↗</span></a>
+      </article>
+      <article class="card">
+        <div class="card-top"><div class="icon">🐙</div><span class="tag" style="background:#dcfce7;border-color:#bbf7d0">Live</span></div>
+        <h3>GitHub</h3>
+        <p>Profile @chattertoon9-ai live hai. Profile README ka draft tayyar hai — <code>chattertoon9-ai</code> naam ka special repo banna baaki hai.</p>
+        <div class="domain">github.com/chattertoon9-ai</div>
+        <a class="visit" href="https://github.com/chattertoon9-ai" target="_blank" rel="noopener"><span>Open GitHub</span><span>↗</span></a>
+      </article>
+      <article class="card">
+        <div class="card-top"><div class="icon">🌐</div><span class="tag" style="background:#dcfce7;border-color:#bbf7d0">Yehi page</span></div>
+        <h3>GitHub Pages</h3>
+        <p>Ye landing page hi GitHub Pages root ke liye hai — <strong>chattertoon9-ai.github.io</strong> par ye file <code>index.html</code> ke naam se lagegi to saari sites aik link par aa jayengi.</p>
+        <div class="domain">chattertoon9-ai.github.io</div>
+        <a class="visit" href="https://chattertoon9-ai.github.io/free-tools-hub/" target="_blank" rel="noopener"><span>Live example — Free Tools Hub</span><span>↗</span></a>
+      </article>
+      <article class="card">
+        <div class="card-top"><div class="icon">🚀</div><span class="tag" style="background:#dcfce7;border-color:#bbf7d0">Live</span></div>
+        <h3>Product Hunt + SourceForge</h3>
+        <p>Free Tools Hub Product Hunt par live hai (1 Dec launch). SourceForge par SSMS aur Free Tools Hub dono live hain — MIT licence ke saath.</p>
+        <div class="domain">producthunt.com/@chatter_toon</div>
+        <a class="visit" href="https://www.producthunt.com/@chatter_toon" target="_blank" rel="noopener"><span>Open Product Hunt</span><span>↗</span></a>
+      </article>
+    </div>
+  </section>
+
+  <div class="split">
+    <div class="panel">
+      <h3>YouTube Channels</h3>
+      <p>Video side bhi Shizcon ka hissa hai:</p>
+      <ul class="list">
+        <li><a href="https://www.youtube.com/@MysteriousAI-ai" target="_blank" rel="noopener"><span>Mysterious AI</span><span>↗</span></a></li>
+        <li><a href="https://www.youtube.com/results?search_query=Chotu+Toons" target="_blank" rel="noopener"><span>Chotu Toons — Urdu kids' cartoons</span><span>↗</span></a></li>
+        <li><a href="https://www.youtube.com/@ShizaVibes" target="_blank" rel="noopener"><span>Shiza Vibes — family / kids</span><span>↗</span></a></li>
+        <li><a href="https://www.youtube.com/@viralvaultde" target="_blank" rel="noopener"><span>Viral Vault Deutsch — German Shorts</span><span>↗</span></a></li>
+        <li><a href="https://www.youtube.com/@germaninurduofficial" target="_blank" rel="noopener"><span>German in Urdu</span><span>↗</span></a></li>
+        <li><a href="https://www.youtube.com/@italian-in-urdu" target="_blank" rel="noopener"><span>Italian in Urdu</span><span>↗</span></a></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Contact — Shizcon Enterprises</h3>
+      <p>Kaam, listing ya sawal ke liye rabta karein. Business address: Grid Station, Naya Naka, Nawabshah, Sindh, Pakistan — 67450.</p>
+      <div class="contact-btns">
+        <a class="btn primary" href="https://wa.me/923394040283" target="_blank" rel="noopener">WhatsApp: +92 339 4040283</a>
+        <a class="btn" href="mailto:shizconenterprises@gmail.com">shizconenterprises@gmail.com</a>
+      </div>
+      <ul class="list">
+        <li><a href="https://www.producthunt.com/@chatter_toon" target="_blank" rel="noopener"><span>Product Hunt — @chatter_toon</span><span>↗</span></a></li>
+        <li><a href="https://peerlist.io/chattertoon9" target="_blank" rel="noopener"><span>Peerlist — @chattertoon9</span><span>↗</span></a></li>
+        <li><a href="https://sourceforge.net/projects/ssms/" target="_blank" rel="noopener"><span>SourceForge — SSMS</span><span>↗</span></a></li>
+        <li><a href="https://sourceforge.net/projects/free-tools-hub/" target="_blank" rel="noopener"><span>SourceForge — Free Tools Hub</span><span>↗</span></a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Shizcon Enterprises — Fayaz Ali • Nawabshah, Sindh, Pakistan</span>
+    <span>GitHub Pages ke liye tayyar • Har card par us site ka asal URL diya hai — listing status upar wale section mein dekhein</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('[data-section] .card'));
+  var sections = Array.prototype.slice.call(document.querySelectorAll('[data-section]'));
+  var countEl = document.getElementById('count');
+  var emptyEl = document.getElementById('empty');
+  var activeFilter = 'all';
+
+  function apply(){
+    var term = (q.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cats = (card.getAttribute('data-cat')||'').split(' ');
+      var hay = (card.textContent + ' ' + (card.getAttribute('data-search')||'')).toLowerCase();
+      var okCat = activeFilter==='all' || cats.indexOf(activeFilter)!==-1;
+      var okTerm = !term || hay.indexOf(term)!==-1;
+      var show = okCat && okTerm;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    sections.forEach(function(sec){
+      var any = sec.querySelectorAll('.card:not(.hidden)').length>0;
+      sec.style.display = any ? '' : 'none';
+    });
+    countEl.textContent = visible + (visible===1 ? ' site dikh rahi hai' : ' sites dikh rahe hain');
+    emptyEl.classList.toggle('show', visible===0);
+  }
+  q.addEventListener('input', apply);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active')});
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      apply();
+    });
+  });
+  apply();
+})();
+</script>
+</body>
+</html>
