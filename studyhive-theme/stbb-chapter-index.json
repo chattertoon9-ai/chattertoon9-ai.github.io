@@ -1739,6 +1739,74 @@
         "note": "Single source (freestudy.pk) — not in solvedbooks"
       }
     ],
+    "Computer Science": [
+      {
+        "chapter": 1,
+        "title": "Computer Systems",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://cbpbook.com/product-tag/sindh-textbook-board/",
+          "https://ainotes.pk/sindh-board/class-11/computer-science"
+        ],
+        "note": "NEW STBB book, Academic Year 2026-27, New Sindh Curriculum of Computer Science 2024. Edition conflict: pre-2026 book differs completely (see flags) — Fayaz to confirm new vs old edition before indexing. Unit 5 also written 'Applications and Impacts of Computing'."
+      },
+      {
+        "chapter": 2,
+        "title": "Computational Thinking & Algorithms",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://cbpbook.com/product-tag/sindh-textbook-board/",
+          "https://ainotes.pk/sindh-board/class-11/computer-science"
+        ],
+        "note": "NEW STBB book, Academic Year 2026-27, New Sindh Curriculum of Computer Science 2024. Edition conflict: pre-2026 book differs completely (see flags) — Fayaz to confirm new vs old edition before indexing. Unit 5 also written 'Applications and Impacts of Computing'."
+      },
+      {
+        "chapter": 3,
+        "title": "Programming Fundamentals",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://cbpbook.com/product-tag/sindh-textbook-board/",
+          "https://ainotes.pk/sindh-board/class-11/computer-science"
+        ],
+        "note": "NEW STBB book, Academic Year 2026-27, New Sindh Curriculum of Computer Science 2024. Edition conflict: pre-2026 book differs completely (see flags) — Fayaz to confirm new vs old edition before indexing. Unit 5 also written 'Applications and Impacts of Computing'."
+      },
+      {
+        "chapter": 4,
+        "title": "Data and Analysis",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://cbpbook.com/product-tag/sindh-textbook-board/",
+          "https://ainotes.pk/sindh-board/class-11/computer-science"
+        ],
+        "note": "NEW STBB book, Academic Year 2026-27, New Sindh Curriculum of Computer Science 2024. Edition conflict: pre-2026 book differs completely (see flags) — Fayaz to confirm new vs old edition before indexing. Unit 5 also written 'Applications and Impacts of Computing'."
+      },
+      {
+        "chapter": 5,
+        "title": "Application and Impacts of Computing",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://cbpbook.com/product-tag/sindh-textbook-board/",
+          "https://ainotes.pk/sindh-board/class-11/computer-science"
+        ],
+        "note": "NEW STBB book, Academic Year 2026-27, New Sindh Curriculum of Computer Science 2024. Edition conflict: pre-2026 book differs completely (see flags) — Fayaz to confirm new vs old edition before indexing. Unit 5 also written 'Applications and Impacts of Computing'."
+      },
+      {
+        "chapter": 6,
+        "title": "Digital Literacy",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://cbpbook.com/product-tag/sindh-textbook-board/",
+          "https://ainotes.pk/sindh-board/class-11/computer-science"
+        ],
+        "note": "NEW STBB book, Academic Year 2026-27, New Sindh Curriculum of Computer Science 2024. Edition conflict: pre-2026 book differs completely (see flags) — Fayaz to confirm new vs old edition before indexing. Unit 5 also written 'Applications and Impacts of Computing'."
+      }
+    ],
     "English": [
       {
         "chapter": 1,
@@ -3060,6 +3128,80 @@
         "note": "Book numbering: Ch 25"
       }
     ],
+    "Computer Science": [
+      {
+        "chapter": 1,
+        "title": "Computer Systems",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://cbpbook.com/product/the-textbook-of-computer-science-grade-xii-sindh-textbook-board/",
+          "https://alibookdepot.com/product/computer-sindh-board-12-science/",
+          "https://ainotes.pk/sindh-board/class-12/computer-science"
+        ],
+        "note": "NEW STBB book, Academic Year 2026-27, New Sindh Curriculum of Computer Science 2024. Edition conflict: pre-2026 book differs completely (see flags) — Fayaz to confirm new vs old edition before indexing."
+      },
+      {
+        "chapter": 2,
+        "title": "Computational Thinking & Algorithms",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://cbpbook.com/product/the-textbook-of-computer-science-grade-xii-sindh-textbook-board/",
+          "https://alibookdepot.com/product/computer-sindh-board-12-science/",
+          "https://ainotes.pk/sindh-board/class-12/computer-science"
+        ],
+        "note": "NEW STBB book, Academic Year 2026-27, New Sindh Curriculum of Computer Science 2024. Edition conflict: pre-2026 book differs completely (see flags) — Fayaz to confirm new vs old edition before indexing."
+      },
+      {
+        "chapter": 3,
+        "title": "Programming Fundamentals",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://cbpbook.com/product/the-textbook-of-computer-science-grade-xii-sindh-textbook-board/",
+          "https://alibookdepot.com/product/computer-sindh-board-12-science/",
+          "https://ainotes.pk/sindh-board/class-12/computer-science"
+        ],
+        "note": "NEW STBB book, Academic Year 2026-27, New Sindh Curriculum of Computer Science 2024. Edition conflict: pre-2026 book differs completely (see flags) — Fayaz to confirm new vs old edition before indexing."
+      },
+      {
+        "chapter": 4,
+        "title": "Data and Analysis",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://cbpbook.com/product/the-textbook-of-computer-science-grade-xii-sindh-textbook-board/",
+          "https://alibookdepot.com/product/computer-sindh-board-12-science/",
+          "https://ainotes.pk/sindh-board/class-12/computer-science"
+        ],
+        "note": "NEW STBB book, Academic Year 2026-27, New Sindh Curriculum of Computer Science 2024. Edition conflict: pre-2026 book differs completely (see flags) — Fayaz to confirm new vs old edition before indexing."
+      },
+      {
+        "chapter": 5,
+        "title": "Application and Impacts of Computing",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://cbpbook.com/product/the-textbook-of-computer-science-grade-xii-sindh-textbook-board/",
+          "https://alibookdepot.com/product/computer-sindh-board-12-science/",
+          "https://ainotes.pk/sindh-board/class-12/computer-science"
+        ],
+        "note": "NEW STBB book, Academic Year 2026-27, New Sindh Curriculum of Computer Science 2024. Edition conflict: pre-2026 book differs completely (see flags) — Fayaz to confirm new vs old edition before indexing."
+      },
+      {
+        "chapter": 6,
+        "title": "Entrepreneurship in the Digital Age",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://cbpbook.com/product/the-textbook-of-computer-science-grade-xii-sindh-textbook-board/",
+          "https://alibookdepot.com/product/computer-sindh-board-12-science/",
+          "https://ainotes.pk/sindh-board/class-12/computer-science"
+        ],
+        "note": "NEW STBB book, Academic Year 2026-27, New Sindh Curriculum of Computer Science 2024. Edition conflict: pre-2026 book differs completely (see flags) — Fayaz to confirm new vs old edition before indexing."
+      }
+    ],
     "English": [
       {
         "chapter": 1,
@@ -3389,6 +3531,138 @@
         "note": null
       }
     ],
+    "Pak Studies": [
+      {
+        "chapter": 1,
+        "title": "The Establishment of Pakistan",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://uraanacademy.com.pk/courses/xii-pakistan-studies-eng/",
+          "https://ainotes.pk/sindh-board/class-12/pak-studies",
+          "https://alibookdepot.com/product/mutala-pakistan-a-textbook-stbb-xii/"
+        ],
+        "note": "Class XII only (50 marks), not XI/combined. Title variants: DCAR typos 'committee of nations'/'treasurer of grievances'; AiNotes shortens Ch8/Ch10."
+      },
+      {
+        "chapter": 2,
+        "title": "History of Pakistan",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://uraanacademy.com.pk/courses/xii-pakistan-studies-eng/",
+          "https://ainotes.pk/sindh-board/class-12/pak-studies",
+          "https://alibookdepot.com/product/mutala-pakistan-a-textbook-stbb-xii/"
+        ],
+        "note": "Class XII only (50 marks), not XI/combined. Title variants: DCAR typos 'committee of nations'/'treasurer of grievances'; AiNotes shortens Ch8/Ch10."
+      },
+      {
+        "chapter": 3,
+        "title": "Establishment of an Islamic Democratic State",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://uraanacademy.com.pk/courses/xii-pakistan-studies-eng/",
+          "https://ainotes.pk/sindh-board/class-12/pak-studies",
+          "https://alibookdepot.com/product/mutala-pakistan-a-textbook-stbb-xii/"
+        ],
+        "note": "Class XII only (50 marks), not XI/combined. Title variants: DCAR typos 'committee of nations'/'treasurer of grievances'; AiNotes shortens Ch8/Ch10."
+      },
+      {
+        "chapter": 4,
+        "title": "The Land of Pakistan",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://uraanacademy.com.pk/courses/xii-pakistan-studies-eng/",
+          "https://ainotes.pk/sindh-board/class-12/pak-studies",
+          "https://alibookdepot.com/product/mutala-pakistan-a-textbook-stbb-xii/"
+        ],
+        "note": "Class XII only (50 marks), not XI/combined. Title variants: DCAR typos 'committee of nations'/'treasurer of grievances'; AiNotes shortens Ch8/Ch10."
+      },
+      {
+        "chapter": 5,
+        "title": "The Culture of Pakistan",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://uraanacademy.com.pk/courses/xii-pakistan-studies-eng/",
+          "https://ainotes.pk/sindh-board/class-12/pak-studies",
+          "https://alibookdepot.com/product/mutala-pakistan-a-textbook-stbb-xii/"
+        ],
+        "note": "Class XII only (50 marks), not XI/combined. Title variants: DCAR typos 'committee of nations'/'treasurer of grievances'; AiNotes shortens Ch8/Ch10."
+      },
+      {
+        "chapter": 6,
+        "title": "Languages of Pakistan",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://uraanacademy.com.pk/courses/xii-pakistan-studies-eng/",
+          "https://ainotes.pk/sindh-board/class-12/pak-studies",
+          "https://alibookdepot.com/product/mutala-pakistan-a-textbook-stbb-xii/"
+        ],
+        "note": "Class XII only (50 marks), not XI/combined. Title variants: DCAR typos 'committee of nations'/'treasurer of grievances'; AiNotes shortens Ch8/Ch10."
+      },
+      {
+        "chapter": 7,
+        "title": "Economic Planning and Development",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://uraanacademy.com.pk/courses/xii-pakistan-studies-eng/",
+          "https://ainotes.pk/sindh-board/class-12/pak-studies",
+          "https://alibookdepot.com/product/mutala-pakistan-a-textbook-stbb-xii/"
+        ],
+        "note": "Class XII only (50 marks), not XI/combined. Title variants: DCAR typos 'committee of nations'/'treasurer of grievances'; AiNotes shortens Ch8/Ch10."
+      },
+      {
+        "chapter": 8,
+        "title": "Pakistan and the Comity of Nations",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://uraanacademy.com.pk/courses/xii-pakistan-studies-eng/",
+          "https://ainotes.pk/sindh-board/class-12/pak-studies",
+          "https://alibookdepot.com/product/mutala-pakistan-a-textbook-stbb-xii/"
+        ],
+        "note": "Class XII only (50 marks), not XI/combined. Title variants: DCAR typos 'committee of nations'/'treasurer of grievances'; AiNotes shortens Ch8/Ch10."
+      },
+      {
+        "chapter": 9,
+        "title": "Fundamental Rights Protected under the 1973 Constitution of Pakistan",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://uraanacademy.com.pk/courses/xii-pakistan-studies-eng/",
+          "https://ainotes.pk/sindh-board/class-12/pak-studies",
+          "https://alibookdepot.com/product/mutala-pakistan-a-textbook-stbb-xii/"
+        ],
+        "note": "Class XII only (50 marks), not XI/combined. Title variants: DCAR typos 'committee of nations'/'treasurer of grievances'; AiNotes shortens Ch8/Ch10."
+      },
+      {
+        "chapter": 10,
+        "title": "Violation of Rights and Redressal of Grievances",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://uraanacademy.com.pk/courses/xii-pakistan-studies-eng/",
+          "https://ainotes.pk/sindh-board/class-12/pak-studies",
+          "https://alibookdepot.com/product/mutala-pakistan-a-textbook-stbb-xii/"
+        ],
+        "note": "Class XII only (50 marks), not XI/combined. Title variants: DCAR typos 'committee of nations'/'treasurer of grievances'; AiNotes shortens Ch8/Ch10."
+      }
+    ],
     "Physics": [
       {
         "chapter": 1,
@@ -3571,6 +3845,632 @@
           "Scribd scan of STBB Physics Class 12 contents page"
         ],
         "note": "Also: Particle Physics"
+      }
+    ],
+    "Sindhi": [
+      {
+        "chapter": 1,
+        "title": "ٻولي ۽ ان جون ادبي خوبيون — حڪيم فتح محمد سيوهاڻي",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 2,
+        "title": "شاهه جو شعر ۽ شاعري — ڊاڪٽر هوتچند مولچند گربخشاڻي",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 3,
+        "title": "پاڪستاني قوميت جو مقصد — علي نواز حاجن جتوئي",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 4,
+        "title": "پورهيتن جو ڏينهن — رشيد ڀٽي",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 5,
+        "title": "دنيا جو وڏي ۾ وڏو شاعر شاهه عبداللطيف ڀٽائي رح — علامه آءِ آءِ قاضي",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 6,
+        "title": "عام سنڌي شاعري — ڊاڪٽر نبي بخش خان بلوچ",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 7,
+        "title": "انسان شين جي دنيا ۾ — محمد ابراهيم جويو",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 8,
+        "title": "سنڌ جو ثقافتي ورثو — ڊاڪٽر غلام علي الانا",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 9,
+        "title": "سنڌي ناول نويسي — ڊاڪٽر نور افروز خواجه",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 10,
+        "title": "الٽ (ڪهاڻي) — جمال ابڙو",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 11,
+        "title": "امڙ مان نه ڪندس (ڪهاڻي) — ڊاڪٽر اياز قادري",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 12,
+        "title": "چوڏو (ڪهاڻي) — نجم عباسي",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 13,
+        "title": "چوٿيهون در (ڪهاڻي) — نسيم کرل",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 14,
+        "title": "دنگي منجهه درياهه (ڊرامو) — علي بابا",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 15,
+        "title": "مولانا غلام محمد گرامي (ادبي خاڪو) — غلام رباني آگرو",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 16,
+        "title": "هو ڏوٿي هو ڏينهن (آتم ڪهاڻي) — پير حسام الدين راشدي",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 17,
+        "title": "هڪ عجيب ايڊوينچر (سفرنامو) — الطاف شيخ",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 18,
+        "title": "عثمان حجر جو ڏند ڪٿاڻ (طنز و مزاح) — علي احمد بروهي",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 19,
+        "title": "مان شعر ڇو چوندو آهيان؟ (ادبي خط) — شيخ اياز",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 20,
+        "title": "قاضي قادن (بيت)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 21,
+        "title": "شاهه عبدالڪريم بلڙيءَ وارو (بيت)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 22,
+        "title": "ميون شاهه عنايت رضوي (بيت ۽ وائي)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 23,
+        "title": "شاهه عبداللطيف ڀٽائي (بيت)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 24,
+        "title": "خواجه محمد زمان لنواريءَ وارو (بيت)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 25,
+        "title": "سچل سرمست (بيت)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 26,
+        "title": "سامي (بيت)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 27,
+        "title": "خليفو نبي بخش ”قاسم“ لغاري (بيت)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 28,
+        "title": "حمل فقير (بيت)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 29,
+        "title": "فقير قادر بخش ”بيدل“ (بيت ۽ ڪافي)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 30,
+        "title": "مصري شاهه (ڪافيون ۽ بيت)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 31,
+        "title": "جلال ڪٽي (لوڪ شاعري — سينگار)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 32,
+        "title": "سيد ثابت علي شاهه (مرثيو)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 33,
+        "title": "خليفو گل محمد ”گل“ (غزل)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 34,
+        "title": "مير عبدالحسين خان ”سانگي“ (غزل)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 35,
+        "title": "حافظ محمد ”احسن“ چنا (مسدس)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 36,
+        "title": "مولوي حاجي احمد ملاح (غزل)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 37,
+        "title": "مخدوم محمد زمان ”طالب الموليٰ“ (ڪافي)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 38,
+        "title": "ڪشنچند ”بيوس“ (نظم)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 39,
+        "title": "شيخ اياز (نظم)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 40,
+        "title": "تنوير عباسي (غزل)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 41,
+        "title": "نياز همايوني (گيت)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 42,
+        "title": "امداد حسيني (غزل)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 43,
+        "title": "استاد بخاري (وائي)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 44,
+        "title": "شمشير الحيدري (غزل)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 45,
+        "title": "ابراهيم منشي (گيت)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 46,
+        "title": "”سرويچ“ سجاولي (نظم)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 47,
+        "title": "ڊاڪٽر سحر امداد (گيت)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
+      },
+      {
+        "chapter": 48,
+        "title": "ج ـ ع منگهاڻي (غزل)",
+        "published": false,
+        "url": null,
+        "sources": [
+          "https://solvedbooks.pk/books/stbb/class-12/sindhi-sindhi.html",
+          "https://solvedbooks.pk/books/stbb/class-11/sindhi-sindhi.html",
+          "https://dcar.gos.pk/other_notifications/HSC%20Commerce%20and%20General%20Group%20Final%20with%20notification.pdf",
+          "https://alibookdepot.com/product/sindhi-sindh-text-book-class-11-and-12/"
+        ],
+        "note": "Combined XI-XII STBB book, examined in XII. Prose lessons 1-19, poetry 20-48, plus glossary. Numbering conflict: DCAR extract appears to number Dr Sahar Imdad as 44 vs TOC 47 — likely OCR error, verify from print."
       }
     ],
     "Urdu": [
