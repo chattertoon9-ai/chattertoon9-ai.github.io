@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>حضرت سلمان فارسي رضه</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق حضرت سلمان فارسي رضه جي زندگيءَ بابت آهي. هو ايران جا رهواسي هئا ۽ سندن پيءُ هاري هو. سچ جي ڳولا ۾ هو گهران نڪتا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">سچ جي ڳولا ۾ گهران نڪرڻ کان پوءِ رستي ۾ قافلي وارن کين غلام بڻائي وڪڻي ڇڏيو ۽ هو مديني پهتا. اتي اسلام قبول ڪري هو رسول الله ﷺ جا سچا ساٿي بڻيا.</p>
+<p style="line-height:2;font-size:18px;">خندق واري جنگ ۾ کاهي کوٽڻ جو مشورو سندن ڏنل هو، جنهن مديني جي حفاظت ۾ وڏو ڪردار ادا ڪيو. سندن زندگي سادگي، علم ۽ خدمت جو مثال آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">حضرت سلمان فارسي رضه ايران جا رهواسي هئا ۽ سندن پيءُ هاري هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سچ جي ڳولا ۾ هو گهران نڪتا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">غلاميءَ کان پوءِ مديني پهچي اسلام قبول ڪيائون.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">خندق کوٽڻ جو مشورو ڏنائون.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سادگي، علم ۽ خدمت سندن سڃاڻپ هئي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سچ جي ڳولا، صبر ۽ خدمت انسان کي وڏو درجو ڏئي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: حضرت سلمان فارسي رضه ڪٿان جا رهواسي هئا؟</strong><br/>جواب: هو ايران جا رهواسي هئا ۽ سندن پيءُ هاري هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هو گهران ڇو نڪتا؟</strong><br/>جواب: هو سچ جي ڳولا ۾ گهران نڪتا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: رستي ۾ سندن سان ڇا ٿيو؟</strong><br/>جواب: رستي ۾ قافلي وارن کين غلام بڻائي وڪڻي ڇڏيو ۽ هو مديني پهتا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: مديني پهچي هن ڇا ڪيو؟</strong><br/>جواب: اتي اسلام قبول ڪري هو رسول الله ﷺ جا سچا ساٿي بڻيا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: خندق واري جنگ ۾ سندن ڪهڙو مشورو هو؟</strong><br/>جواب: خندق واري جنگ ۾ کاهي کوٽڻ جو مشورو سندن ڏنل هو، جنهن مديني جي حفاظت ۾ وڏو ڪردار ادا ڪيو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. حضرت سلمان فارسي رضه ڪٿان جا رهواسي هئا؟</strong><br/>الف) ايران جا<br/>ب) مديني جا<br/>ج) شام جا<br/>د) يمن جا</p>
+<p style="line-height:2;font-size:18px;"><strong>2. سندن پيءُ ڇا هو؟</strong><br/>الف) واپاري<br/>ب) هاري<br/>ج) استاد<br/>د) حاڪم</p>
+<p style="line-height:2;font-size:18px;"><strong>3. هو گهران ڇو نڪتا؟</strong><br/>الف) واپار لاءِ<br/>ب) سچ جي ڳولا ۾<br/>ج) سفر جي شوق ۾<br/>د) ڪم جي ڳولا ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>4. خندق واري جنگ ۾ هن ڪهڙو مشورو ڏنو؟</strong><br/>الف) ڀڄي وڃڻ جو<br/>ب) کاهي کوٽڻ جو<br/>ج) صلح جو<br/>د) انتظار جو</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سندن زندگي ڪهڙي ڳالهه جو مثال آهي؟</strong><br/>الف) دولت جو<br/>ب) سادگي، علم ۽ خدمت جو<br/>ج) شهرت جو<br/>د) طاقت جو</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ب، 4-ب، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

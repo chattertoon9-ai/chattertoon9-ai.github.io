@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>هاري</strong></p>
+<p style="line-height:2;font-size:18px;">هي نظم هاريءَ بابت آهي، جيڪو محنت ڪري زمين مان اناج پيدا ڪري ٿو. نظم هاريءَ جي محنت ۽ ان جي اهميت سمجهائي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">هاري محنت ڪري زمين مان اناج پيدا ڪري ٿو ۽ سڀني کي کاڌو پهچائي ٿو. هاريءَ جي محنت جي ڪري ئي ملڪ ۾ خوشحالي اچي ٿي، تنهن ڪري سندس عزت ڪرڻ گهرجي.</p>
+<p style="line-height:2;font-size:18px;">هي نظم محنت جي عظمت ۽ هاريءَ جي اهميت سمجهائي ٿو. هاريءَ جي محنت ملڪ جي خوشحاليءَ جو بنياد آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هاري محنت ڪري زمين مان اناج پيدا ڪري ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هاري سڀني کي کاڌو پهچائي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هاريءَ جي محنت سان ملڪ ۾ خوشحالي اچي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هاريءَ جي عزت ڪرڻ گهرجي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">نظم محنت جي عظمت سمجهائي ٿو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">هاريءَ جي محنت ملڪ جي خوشحاليءَ جو بنياد آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي نظم ڪنهن بابت آهي؟</strong><br/>جواب: هي نظم هاريءَ بابت آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هاري ڇا ڪري ٿو؟</strong><br/>جواب: هاري محنت ڪري زمين مان اناج پيدا ڪري ٿو ۽ سڀني کي کاڌو پهچائي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: ملڪ ۾ خوشحالي ڪهڙي ڪري اچي ٿي؟</strong><br/>جواب: هاريءَ جي محنت جي ڪري ملڪ ۾ خوشحالي اچي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: هاريءَ سان ڪهڙو ورتاءُ ڪرڻ گهرجي؟</strong><br/>جواب: هاريءَ جي عزت ڪرڻ گهرجي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: هي نظم ڪهڙي ڳالهه سمجهائي ٿو؟</strong><br/>جواب: هي نظم محنت جي عظمت ۽ هاريءَ جي اهميت سمجهائي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي نظم ڪنهن بابت آهي؟</strong><br/>الف) هاريءَ بابت<br/>ب) واپاريءَ بابت<br/>ج) مهمان بابت<br/>د) رانديگر بابت</p>
+<p style="line-height:2;font-size:18px;"><strong>2. هاري زمين مان ڇا پيدا ڪري ٿو؟</strong><br/>الف) اناج<br/>ب) ڪپڙو<br/>ج) ڪتاب<br/>د) رانديڪا</p>
+<p style="line-height:2;font-size:18px;"><strong>3. هاري سڀني کي ڇا پهچائي ٿو؟</strong><br/>الف) کاڌو<br/>ب) ڪتاب<br/>ج) ڪپڙا<br/>د) رانديڪا</p>
+<p style="line-height:2;font-size:18px;"><strong>4. ملڪ ۾ خوشحالي ڪهڙي ڪري اچي ٿي؟</strong><br/>الف) هاريءَ جي محنت جي ڪري<br/>ب) خاموشيءَ جي ڪري<br/>ج) نفرت جي ڪري<br/>د) آرام جي ڪري</p>
+<p style="line-height:2;font-size:18px;"><strong>5. هاريءَ بابت اسان کي ڇا ڪرڻ گهرجي؟</strong><br/>الف) سندس عزت ڪرڻ گهرجي<br/>ب) سندس بي عزتي ڪرڻ گهرجي<br/>ج) کيس وسارڻ گهرجي<br/>د) کانئس پري رهڻ گهرجي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-الف، 3-الف، 4-الف، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

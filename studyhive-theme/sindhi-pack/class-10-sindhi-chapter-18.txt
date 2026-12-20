@@ -1,0 +1,28 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>جهڙو راج تهڙو ڀاڳ</strong></p>
+<p style="line-height:2;font-size:18px;">هن سبق جو مرڪزي خيال پهاڪي ”جهڙو راج، تهڙو ڀاڳ“ ۾ آهي. مطلب اهو آهي ته جهڙي حڪومت هوندي، عوام جو حال به تهڙو ئي ٿيندو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">”جهڙو راج، تهڙو ڀاڳ“ جو مطلب آهي ته عوام جو حال حڪومت جهڙو ئي ٿيندو آهي. انصاف واري ۽ ايماندار حڪومت ۾ ماڻهو سکيا رهندا آهن.</p>
+<p style="line-height:2;font-size:18px;">ان جي ابتڙ، ناانصافيءَ واري حڪومت ۾ ماڻهن جون تڪليفون وڌنديون آهن. تنهن ڪري هي سبق سٺي حڪمرانيءَ جي اهميت سمجهائي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">جهڙي حڪومت هوندي، عوام جو حال به تهڙو ئي ٿيندو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">انصاف واري ۽ ايماندار حڪومت ۾ ماڻهو سکيا رهندا آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ناانصافيءَ واري حڪومت ۾ تڪليفون وڌنديون آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سٺي حڪمراني عوام جي سک لاءِ ضروري آهي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">عوام جو ڀاڳ حڪومت جي انصاف ۽ ايمانداريءَ سان جڙيل آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: ”جهڙو راج، تهڙو ڀاڳ“ جو مطلب ڇا آهي؟</strong><br/>جواب: ان جو مطلب آهي ته جهڙي حڪومت هوندي، عوام جو حال به تهڙو ئي ٿيندو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: انصاف واري ۽ ايماندار حڪومت ۾ ماڻهو ڪيئن رهندا آهن؟</strong><br/>جواب: انصاف واري ۽ ايماندار حڪومت ۾ ماڻهو سکيا رهندا آهن.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: ناانصافيءَ واري حڪومت ۾ ڇا ٿيندو آهي؟</strong><br/>جواب: ناانصافيءَ واري حڪومت ۾ ماڻهن جون تڪليفون وڌنديون آهن.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: هي سبق ڪهڙي ڳالهه جي اهميت سمجهائي ٿو؟</strong><br/>جواب: هي سبق سٺي حڪمرانيءَ جي اهميت سمجهائي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. ”جهڙو راج، تهڙو ڀاڳ“ جو مطلب ڇا آهي؟</strong><br/>الف) جهڙي حڪومت، تهڙو عوام جو حال<br/>ب) موسم جهڙو حال<br/>ج) راند جهڙو نتيجو<br/>د) ڪتاب جهڙو سبق</p>
+<p style="line-height:2;font-size:18px;"><strong>2. ماڻهو ڪهڙي حڪومت ۾ سکيا رهندا آهن؟</strong><br/>الف) انصاف واري ۽ ايماندار حڪومت ۾<br/>ب) ناانصافيءَ واري حڪومت ۾<br/>ج) ڪاوڙ واري حڪومت ۾<br/>د) خاموش حڪومت ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>3. ناانصافيءَ واري حڪومت ۾ ڇا وڌندو آهي؟</strong><br/>الف) تڪليفون<br/>ب) سک<br/>ج) انصاف<br/>د) ايمانداري</p>
+<p style="line-height:2;font-size:18px;"><strong>4. عوام جو ڀاڳ ڪهڙي ڳالهه سان جڙيل آهي؟</strong><br/>الف) حڪومت جي انصاف ۽ ايمانداريءَ سان<br/>ب) موسم سان<br/>ج) راند سان<br/>د) بازار سان</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق ڪهڙي حڪمرانيءَ جي اهميت سمجهائي ٿو؟</strong><br/>الف) سٺي حڪمرانيءَ جي<br/>ب) ناانصافيءَ جي<br/>ج) ضد جي<br/>د) خاموشيءَ جي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-الف، 3-الف، 4-الف، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

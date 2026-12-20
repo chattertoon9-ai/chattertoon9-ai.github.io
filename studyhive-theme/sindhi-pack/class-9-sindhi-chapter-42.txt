@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>مريم مجيدي</strong></p>
+<p style="line-height:2;font-size:18px;">مريم مجيدي سجاول ضلعي سان لاڳاپيل شاعره ۽ استاد هئي. هوءَ مشهور شاعر محمد خان مجيديءَ جي ڌيءَ هئي ۽ سنڌ جي ماڻهن جي مسئلن تي لکندي هئي. هن سبق ۾ خودداري بابت سندس غزل شامل آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">غزل ۾ شاعره چوي ٿي ته هر ماڻهوءَ کي پنهنجو رستو پاڻ هلڻو آهي، پنهنجي قسمت پاڻ ٺاهڻي آهي ۽ پنهنجي منزل پاڻ حاصل ڪرڻي آهي. ڪو ساٿي هميشه گڏ نٿو هلي، پر محنت، اميد ۽ ايمان سان عزت ۽ ڪاميابي قائم رهي ٿي.</p>
+<p style="line-height:2;font-size:18px;">زندگيءَ جو رستو ڪنڊن وارو هجي ته به عزم سان منزل ملي ٿي. تنهن ڪري ٻين تي ڀاڙڻ بدران پاڻ تي ڀروسو ڪرڻ گهرجي، ڇاڪاڻ ته مشڪل رستو عزم واري کي روڪي نٿو سگهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">مريم مجيدي سجاول ضلعي سان لاڳاپيل شاعره ۽ استاد هئي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هوءَ محمد خان مجيديءَ جي ڌيءَ هئي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">غزل جو موضوع خودداري آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هر ماڻهوءَ کي پنهنجي منزل پاڻ حاصل ڪرڻي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">محنت، اميد ۽ ايمان سان عزت ۽ ڪاميابي قائم رهي ٿي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">خودداري ۽ پنهنجي محنت تي ڀروسو ئي ڪاميابيءَ جو رستو آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: مريم مجيدي ڪهڙي ضلعي سان لاڳاپيل هئي؟</strong><br/>جواب: مريم مجيدي سجاول ضلعي سان لاڳاپيل شاعره ۽ استاد هئي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هوءَ ڪنهن جي ڌيءَ هئي؟</strong><br/>جواب: هوءَ مشهور شاعر محمد خان مجيديءَ جي ڌيءَ هئي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: هوءَ ڪهڙن موضوعن تي لکندي هئي؟</strong><br/>جواب: هوءَ سنڌ جي ماڻهن جي مسئلن تي لکندي هئي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: غزل جو موضوع ڇا آهي؟</strong><br/>جواب: غزل جو موضوع خودداري آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: عزت ۽ ڪاميابي ڪيئن قائم رهي ٿي؟</strong><br/>جواب: محنت، اميد ۽ ايمان سان عزت ۽ ڪاميابي قائم رهي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. مريم مجيدي ڪهڙي ضلعي سان لاڳاپيل هئي؟</strong><br/>الف) بدين ضلعي سان<br/>ب) سجاول ضلعي سان<br/>ج) خيرپور ضلعي سان<br/>د) شڪارپور ضلعي سان</p>
+<p style="line-height:2;font-size:18px;"><strong>2. هوءَ ڪنهن جي ڌيءَ هئي؟</strong><br/>الف) محمد خان مجيديءَ جي<br/>ب) ڪنهن استاد جي<br/>ج) ڪنهن عالم جي<br/>د) ڪنهن صحافيءَ جي</p>
+<p style="line-height:2;font-size:18px;"><strong>3. غزل جو موضوع ڇا آهي؟</strong><br/>الف) وطن جي محبت<br/>ب) وقت ۽ جدائي<br/>ج) خودداري<br/>د) خوشحالي</p>
+<p style="line-height:2;font-size:18px;"><strong>4. هر ماڻهوءَ کي پنهنجي منزل ڪيئن حاصل ڪرڻي آهي؟</strong><br/>الف) ٻين تي ڀاڙي<br/>ب) پاڻ محنت ڪري<br/>ج) انتظار ڪري<br/>د) رستو ڇڏي</p>
+<p style="line-height:2;font-size:18px;"><strong>5. مشڪل رستو ڪنهن کي روڪي نٿو سگهي؟</strong><br/>الف) غافل کي<br/>ب) عزم واري کي<br/>ج) اڪيلي کي<br/>د) ٿڪل کي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-الف، 3-ج، 4-ب، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

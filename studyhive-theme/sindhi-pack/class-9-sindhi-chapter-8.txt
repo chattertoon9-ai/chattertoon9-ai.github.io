@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>وسڪارو</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق محمد اسماعيل عرساڻيءَ جو مضمون آهي، جنهن ۾ وسڪاري يعني برسات جي موسم جي اهميت بيان ڪئي وئي آهي. سبق ۾ خاص ڪري ٿر ۾ برسات جي اهميت ٻڌائي وئي آهي. ان جو مرڪزي خيال آهي ته سنڌ لاءِ وسڪارو ئي اصل بهار آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">سنڌ، خاص ڪري ٿر ۾، برسات ئي زندگيءَ جو سهارو آهي. برسات نه پوي ته فصل، گاهه ۽ چارو نٿو ٿئي. ان ڪري برسات نه پوڻ سان ماڻهن ۽ مال لاءِ ڏکيائي ٿئي ٿي.</p>
+<p style="line-height:2;font-size:18px;">پر برسات کان پوءِ رڻ سائو ٿي وڃي ٿو، فصل پچن ٿا ۽ ماڻهن ۾ خوشحالي اچي ٿي. ٿر جا ماڻهو گڏ ٿيل برساتي پاڻي، پالار، کي وڏي احتياط سان استعمال ڪن ٿا. تنهن ڪري سنڌ لاءِ وسڪارو ئي اصل بهار آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي سبق محمد اسماعيل عرساڻيءَ جو مضمون آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">وسڪارو برسات جي موسم کي چئبو آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ٿر ۾ برسات ئي زندگيءَ جو سهارو آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">برسات کان پوءِ رڻ سائو ٿئي ٿو، فصل پچن ٿا ۽ خوشحالي اچي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ٿر جا ماڻهو پالار کي وڏي احتياط سان استعمال ڪن ٿا.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سبق جو مرڪزي خيال اهو آهي ته سنڌ لاءِ وسڪارو ئي اصل بهار آهي، ڇاڪاڻ ته برسات سان فصل، گاهه ۽ خوشحالي اچي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي سبق ڪنهن جو مضمون آهي ۽ وسڪارو ڇا کي چئبو آهي؟</strong><br/>جواب: هي محمد اسماعيل عرساڻيءَ جو مضمون آهي ۽ وسڪارو برسات جي موسم کي چئبو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: ٿر ۾ برسات جي اهميت ڇا آهي؟</strong><br/>جواب: ٿر ۾ برسات ئي زندگيءَ جو سهارو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: برسات نه پوي ته ڇا نٿو ٿئي؟</strong><br/>جواب: برسات نه پوي ته فصل، گاهه ۽ چارو نٿو ٿئي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: برسات کان پوءِ ڇا ٿئي ٿو؟</strong><br/>جواب: رڻ سائو ٿي وڃي ٿو، فصل پچن ٿا ۽ ماڻهن ۾ خوشحالي اچي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: پالار ڇا آهي ۽ ٿر جا ماڻهو ان کي ڪيئن استعمال ڪن ٿا؟</strong><br/>جواب: پالار گڏ ٿيل برساتي پاڻي آهي ۽ ٿر جا ماڻهو ان کي وڏي احتياط سان استعمال ڪن ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي مضمون ڪنهن جو آهي؟</strong><br/>الف) ٿر جي ماڻهوءَ جو<br/>ب) محمد اسماعيل عرساڻيءَ جو<br/>ج) نامعلوم ماڻهوءَ جو<br/>د) هڪ هاريءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. وسڪارو ڇا کي چئبو آهي؟</strong><br/>الف) سڪي موسم کي<br/>ب) فصل کي<br/>ج) برسات جي موسم کي<br/>د) پالار کي</p>
+<p style="line-height:2;font-size:18px;"><strong>3. برسات نه پوي ته ڇا نٿو ٿئي؟</strong><br/>الف) فصل، گاهه ۽ چارو<br/>ب) رڻ سائو<br/>ج) خوشحالي<br/>د) پالار جو استعمال</p>
+<p style="line-height:2;font-size:18px;"><strong>4. گڏ ٿيل برساتي پاڻيءَ کي ڇا چئبو آهي؟</strong><br/>الف) وسڪارو<br/>ب) رڻ<br/>ج) چاڙو<br/>د) پالار</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق موجب سنڌ لاءِ اصل بهار ڇا آهي؟</strong><br/>الف) وسڪارو<br/>ب) سڪو رڻ<br/>ج) برسات نه پوڻ<br/>د) چاري جي کوٽ</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-ج، 3-الف، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>شاهه جي ٻوليءَ جو معيار</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق ڊاڪٽر نبي بخش بلوچ جو مضمون آهي. سبق ۾ شاهه عبداللطيف ڀٽائيءَ جي ٻوليءَ کي سنڌيءَ جو جامع معيار قرار ڏنو ويو آهي. ان جو مرڪزي خيال آهي ته شاهه جي ٻولي سنڌيءَ جو سڀ کان وڏو معيار آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">شاهه جي ٻوليءَ ۾ سنڌ جي سڀني علائقن جا لفظ ۽ محاورا گڏ ٿيا آهن. ان سان گڏ عربي، فارسي ۽ قرآني لفظ به قدرتي نموني سمايا آهن. اهڙيءَ طرح سندس ٻولي سڄي سنڌ جي ٻوليءَ کي گڏ ڪري ٿي.</p>
+<p style="line-height:2;font-size:18px;">شاهه کان اڳ به شاعر هئا، پر شاهه جي ٻوليءَ سڄي سنڌ جي ٻوليءَ کي هڪ معيار ڏنو. ان ڪري سندس ٻولي هڪ ئي وقت سادي به آهي ۽ علمي به. سبق جو مرڪزي خيال اهو آهي ته شاهه جي ٻولي سنڌيءَ جو سڀ کان وڏو معيار آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي سبق ڊاڪٽر نبي بخش بلوچ جو مضمون آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">شاهه جي ٻولي سنڌيءَ جو جامع معيار قرار ڏني وئي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">شاهه جي ٻوليءَ ۾ سنڌ جي سڀني علائقن جا لفظ ۽ محاورا گڏ ٿيا آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ان ۾ عربي، فارسي ۽ قرآني لفظ قدرتي نموني سمايا آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">شاهه جي ٻولي سادي به آهي ۽ علمي به.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سبق جو مرڪزي خيال اهو آهي ته شاهه عبداللطيف ڀٽائيءَ جي ٻولي سنڌيءَ جو سڀ کان وڏو ۽ جامع معيار آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي سبق ڪنهن جو مضمون آهي؟</strong><br/>جواب: هي سبق ڊاڪٽر نبي بخش بلوچ جو مضمون آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: شاهه جي ٻوليءَ کي ڇا قرار ڏنو ويو آهي؟</strong><br/>جواب: شاهه عبداللطيف ڀٽائيءَ جي ٻوليءَ کي سنڌيءَ جو جامع معيار قرار ڏنو ويو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: شاهه جي ٻوليءَ ۾ ڪهڙا لفظ ۽ محاورا گڏ ٿيا آهن؟</strong><br/>جواب: سنڌ جي سڀني علائقن جا لفظ ۽ محاورا گڏ ٿيا آهن.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: شاهه جي ٻوليءَ ۾ ٻيا ڪهڙا لفظ سمايا آهن؟</strong><br/>جواب: عربي، فارسي ۽ قرآني لفظ قدرتي نموني سمايا آهن.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: شاهه جي ٻولي ڪهڙي آهي؟</strong><br/>جواب: سندس ٻولي هڪ ئي وقت سادي به آهي ۽ علمي به، ۽ اها سنڌيءَ جو سڀ کان وڏو معيار آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي مضمون ڪنهن جو آهي؟</strong><br/>الف) شاهه عبداللطيف ڀٽائيءَ جو<br/>ب) ڊاڪٽر نبي بخش بلوچ جو<br/>ج) هڪ شاعر جو<br/>د) نامعلوم ماڻهوءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. شاهه جي ٻوليءَ ۾ ڪٿان جا لفظ ۽ محاورا گڏ ٿيا آهن؟</strong><br/>الف) رڳو هڪ علائقي جا<br/>ب) رڳو شهر جا<br/>ج) سنڌ جي سڀني علائقن جا<br/>د) ڪٿان جا به نه</p>
+<p style="line-height:2;font-size:18px;"><strong>3. شاهه جي ٻوليءَ ۾ ڪهڙا لفظ قدرتي نموني سمايا آهن؟</strong><br/>الف) عربي، فارسي ۽ قرآني لفظ<br/>ب) رڳو نوان لفظ<br/>ج) رڳو ڏکيا لفظ<br/>د) ڪي به نه</p>
+<p style="line-height:2;font-size:18px;"><strong>4. شاهه جي ٻولي ڪيئن آهي؟</strong><br/>الف) رڳو ڏکي<br/>ب) رڳو سادي<br/>ج) رڳو علمي<br/>د) سادي به ۽ علمي به</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق موجب شاهه جي ٻولي سنڌيءَ جو ڇا آهي؟</strong><br/>الف) ننڍو حصو<br/>ب) سڀ کان وڏو معيار<br/>ج) رڳو هڪ محاورو<br/>د) اڻپورو معيار</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-ج، 3-الف، 4-د، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

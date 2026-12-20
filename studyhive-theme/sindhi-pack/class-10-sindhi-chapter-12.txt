@@ -1,0 +1,28 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>ميرن جي درٻار</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق ميرن جي درٻار بابت آهي، جتي نظم، ادب ۽ درٻاري روايتن جو خاص خيال رکيو ويندو هو. سبق مان ان دور جي تهذيب ۽ ادب جي اهميت جي خبر پوي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">ميرن جي درٻار ۾ نظم، ادب ۽ درٻاري روايتن جو خاص خيال رکيو ويندو هو. درٻار ۾ هر ڪنهن جي ويهڻ ۽ ڳالهائڻ جو طريقو مقرر هوندو هو، ۽ مهمانن جي عزت ڪئي ويندي هئي.</p>
+<p style="line-height:2;font-size:18px;">هن سبق مان خبر پوي ٿي ته ان دور ۾ حڪمرانيءَ سان گڏ تهذيب ۽ ادب کي به وڏي اهميت حاصل هئي. درٻار جو نظم ۽ ادب ان دور جي تهذيب کي چڱيءَ طرح ڏيکاري ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ميرن جي درٻار ۾ نظم، ادب ۽ درٻاري روايتن جو خاص خيال رکيو ويندو هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">درٻار ۾ ويهڻ ۽ ڳالهائڻ جو طريقو مقرر هوندو هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">مهمانن جي عزت ڪئي ويندي هئي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ان دور ۾ حڪمرانيءَ سان گڏ تهذيب ۽ ادب کي وڏي اهميت هئي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">درٻار جو نظم ۽ ادب ان دور جي تهذيب ڏيکاري ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: ميرن جي درٻار ۾ ڪهڙين ڳالهين جو خاص خيال رکيو ويندو هو؟</strong><br/>جواب: ميرن جي درٻار ۾ نظم، ادب ۽ درٻاري روايتن جو خاص خيال رکيو ويندو هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: درٻار ۾ ويهڻ ۽ ڳالهائڻ بابت ڪهڙو اصول هوندو هو؟</strong><br/>جواب: درٻار ۾ هر ڪنهن جي ويهڻ ۽ ڳالهائڻ جو طريقو مقرر هوندو هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: درٻار ۾ مهمانن سان ڪهڙو ورتاءُ ٿيندو هو؟</strong><br/>جواب: درٻار ۾ مهمانن جي عزت ڪئي ويندي هئي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: هن سبق مان ان دور بابت ڇا خبر پوي ٿي؟</strong><br/>جواب: هن سبق مان خبر پوي ٿي ته ان دور ۾ حڪمرانيءَ سان گڏ تهذيب ۽ ادب کي به وڏي اهميت هئي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي سبق ڪهڙي درٻار بابت آهي؟</strong><br/>الف) ميرن جي درٻار بابت<br/>ب) اسڪول جي درٻار بابت<br/>ج) بازار بابت<br/>د) راند جي ميدان بابت</p>
+<p style="line-height:2;font-size:18px;"><strong>2. درٻار ۾ ڪهڙي ڳالهه جو خاص خيال رکيو ويندو هو؟</strong><br/>الف) نظم ۽ ادب جو<br/>ب) شور جو<br/>ج) ڊوڙ جو<br/>د) کاڌي جو</p>
+<p style="line-height:2;font-size:18px;"><strong>3. درٻار ۾ ڇا مقرر هوندو هو؟</strong><br/>الف) ويهڻ ۽ ڳالهائڻ جو طريقو<br/>ب) راند جو وقت<br/>ج) امتحان جو نتيجو<br/>د) بازار جو اگهه</p>
+<p style="line-height:2;font-size:18px;"><strong>4. مهمانن سان درٻار ۾ ڪهڙو ورتاءُ ٿيندو هو؟</strong><br/>الف) عزت ڪئي ويندي هئي<br/>ب) بي عزتي ڪئي ويندي هئي<br/>ج) ڌيان نه ڏنو ويندو هو<br/>د) ٻاهر ڪڍيو ويندو هو</p>
+<p style="line-height:2;font-size:18px;"><strong>5. درٻار جو نظم ۽ ادب ڇا ڏيکاري ٿو؟</strong><br/>الف) ان دور جي تهذيب<br/>ب) موسم جي حالت<br/>ج) راند جي مهارت<br/>د) واپار جو طريقو</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-الف، 3-الف، 4-الف، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

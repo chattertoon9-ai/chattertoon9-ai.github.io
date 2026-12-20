@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>دُعا</strong></p>
+<p style="line-height:2;font-size:18px;">هي نظم دعا بابت آهي. دعا ۾ انسان عاجزيءَ سان الله کان مدد، هدايت ۽ ڀلائي گهري ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">دعا ۾ انسان عاجزيءَ سان الله کان مدد، هدايت ۽ ڀلائي گهري ٿو. نظم ٻڌائي ٿو ته دعا دل کي سڪون ۽ اميد ڏئي ٿي.</p>
+<p style="line-height:2;font-size:18px;">دعا انسان کي الله جي ويجهو ڪري ٿي. سچي دل سان ڪيل دعا ڪڏهن خالي نٿي وڃي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">دعا ۾ انسان عاجزيءَ سان الله کان مدد گهري ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">دعا ۾ هدايت ۽ ڀلائي به گهري وڃي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">دعا دل کي سڪون ۽ اميد ڏئي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">دعا انسان کي الله جي ويجهو ڪري ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سچي دل سان ڪيل دعا ڪڏهن خالي نٿي وڃي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سچي دل جي دعا الله سان ويجهڙائي ۽ اميد جو وسيلو آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي نظم ڪهڙي موضوع بابت آهي؟</strong><br/>جواب: هي نظم دعا بابت آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: دعا ۾ انسان الله کان ڇا گهري ٿو؟</strong><br/>جواب: دعا ۾ انسان عاجزيءَ سان الله کان مدد، هدايت ۽ ڀلائي گهري ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: دعا دل کي ڇا ڏئي ٿي؟</strong><br/>جواب: دعا دل کي سڪون ۽ اميد ڏئي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: دعا انسان کي ڪنهن جي ويجهو ڪري ٿي؟</strong><br/>جواب: دعا انسان کي الله جي ويجهو ڪري ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: سچي دل سان ڪيل دعا بابت نظم ڇا چوي ٿو؟</strong><br/>جواب: نظم چوي ٿو ته سچي دل سان ڪيل دعا ڪڏهن خالي نٿي وڃي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي نظم ڪهڙي موضوع بابت آهي؟</strong><br/>الف) دعا بابت<br/>ب) راند بابت<br/>ج) موسم بابت<br/>د) بازار بابت</p>
+<p style="line-height:2;font-size:18px;"><strong>2. دعا ۾ انسان ڪيئن الله کان گهري ٿو؟</strong><br/>الف) عاجزيءَ سان<br/>ب) ڪاوڙ سان<br/>ج) ضد سان<br/>د) خاموشيءَ سان</p>
+<p style="line-height:2;font-size:18px;"><strong>3. دعا ۾ ڇا گهريو وڃي ٿو؟</strong><br/>الف) مدد، هدايت ۽ ڀلائي<br/>ب) دولت ۽ شهرت<br/>ج) راند ۽ آرام<br/>د) طاقت ۽ ضد</p>
+<p style="line-height:2;font-size:18px;"><strong>4. دعا دل کي ڇا ڏئي ٿي؟</strong><br/>الف) سڪون ۽ اميد<br/>ب) پريشاني<br/>ج) ڪاوڙ<br/>د) ٿڪ</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سچي دل جي دعا بابت ڇا چيو ويو آهي؟</strong><br/>الف) اها ڪڏهن خالي نٿي وڃي<br/>ب) اها وسري وڃي ٿي<br/>ج) اها بيڪار آهي<br/>د) اها رڳو ڏيکاءُ آهي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-الف، 3-الف، 4-الف، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>امداد حسيني</strong></p>
+<p style="line-height:2;font-size:18px;">امداد حسيني سنڌي ۽ اردوءَ جو شاعر، ليکڪ ۽ استاد هو. هن سبق ۾ سندس نظم ”خوشحالي“ شامل آهي، جنهن ۾ هڪ بهتر سماج جو خواب پيش ڪيل آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">نظم ۾ شاعر هڪ اهڙي سماج جو خواب ڏسي ٿو، جتي هر ڪم ڪندڙ آزاد هجي، ڪو به غلام يا مجبور نه هجي ۽ هر دل مطمئن ۽ خوش هجي.</p>
+<p style="line-height:2;font-size:18px;">هو چوي ٿو ته محنت، آزادي ۽ برابريءَ سان ئي قوم خوشحال ٿئي ٿي. اهڙي طرح نظم رڳو خواب ناهي، پر هڪ بهتر سماج ٺاهڻ جو پيغام آهي، ڇاڪاڻ ته برابريءَ کان سواءِ خوشحالي اڌوري آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">امداد حسيني سنڌي ۽ اردوءَ جو شاعر، ليکڪ ۽ استاد هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سبق ۾ سندس نظم ”خوشحالي“ شامل آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">شاعر آزاد ڪم ڪندڙن واري سماج جو خواب ڏسي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">محنت، آزادي ۽ برابريءَ سان قوم خوشحال ٿئي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">برابريءَ کان سواءِ خوشحالي اڌوري آهي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">خوشحالي محنت، آزادي ۽ برابريءَ سان اچي ٿي؛ ڪو به انسان غلام يا مجبور نه هجڻ گهرجي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: امداد حسيني ڪير هو؟</strong><br/>جواب: امداد حسيني سنڌي ۽ اردوءَ جو شاعر، ليکڪ ۽ استاد هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: سبق ۾ شامل نظم جو نالو ڇا آهي؟</strong><br/>جواب: سبق ۾ سندس نظم ”خوشحالي“ شامل آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: شاعر ڪهڙي سماج جو خواب ڏسي ٿو؟</strong><br/>جواب: شاعر اهڙي سماج جو خواب ڏسي ٿو جتي هر ڪم ڪندڙ آزاد هجي، ڪو به غلام يا مجبور نه هجي ۽ هر دل مطمئن ۽ خوش هجي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: قوم ڪيئن خوشحال ٿئي ٿي؟</strong><br/>جواب: محنت، آزادي ۽ برابريءَ سان ئي قوم خوشحال ٿئي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: نظم جو پيغام ڇا آهي؟</strong><br/>جواب: نظم رڳو خواب ناهي، پر هڪ بهتر سماج ٺاهڻ جو پيغام آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. امداد حسيني ڪهڙين ٻولين جو شاعر هو؟</strong><br/>الف) رڳو انگريزيءَ جو<br/>ب) سنڌي ۽ اردوءَ جو<br/>ج) رڳو فارسيءَ جو<br/>د) رڳو عربيءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. سبق ۾ شامل نظم جو نالو ڇا آهي؟</strong><br/>الف) سچائيءَ جو انعام<br/>ب) خوشحالي<br/>ج) وطن جو گيت<br/>د) وقت جو سفر</p>
+<p style="line-height:2;font-size:18px;"><strong>3. شاعر جي خواب واري سماج ۾ ڪم ڪندڙ ڪيئن هجي؟</strong><br/>الف) غلام<br/>ب) مجبور<br/>ج) آزاد<br/>د) اڪيلو</p>
+<p style="line-height:2;font-size:18px;"><strong>4. خوشحالي ڪهڙين ڳالهين سان اچي ٿي؟</strong><br/>الف) محنت، آزادي ۽ برابريءَ سان<br/>ب) غفلت سان<br/>ج) خوف سان<br/>د) جدائيءَ سان</p>
+<p style="line-height:2;font-size:18px;"><strong>5. برابريءَ کان سواءِ خوشحالي ڪيئن آهي؟</strong><br/>الف) مڪمل<br/>ب) اڌوري<br/>ج) وڌيڪ<br/>د) هميشه لاءِ پڪي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-ب، 3-ج، 4-الف، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

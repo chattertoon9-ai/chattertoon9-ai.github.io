@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>منهنجي آتم ڪهاڻي</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق ڊاڪٽر عمر بن محمد دائودپوٽي جي آتم ڪهاڻي آهي. هن ۾ سندن ڏکين حالتن، محنت ۽ علم سان محبت جو ذڪر آهي. سبق ٻڌائي ٿو ته ڪاميابي دولت سان نه، پر محنت ۽ صبر سان ملي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">ڊاڪٽر عمر بن محمد دائودپوٽو ٽلٽي، سيوهڻ ۾ ڄاوا. ننڍپڻ ۾ ئي پيءُ جي وفات کان پوءِ گهر غريبي ۽ قرض ۾ اچي ويو. ماءُ محنت ڪري کين پاليو ۽ اسڪول به غريبيءَ سبب سندن فيس معاف ڪئي.</p>
+<p style="line-height:2;font-size:18px;">انهن ڏکين حالتن جي باوجود پاڻ پڙهائي جاري رکي. هو استاد ٿيا ۽ وڏا عالم بڻيا، جن کي شمس العلماء جو لقب مليو. سبق جو مرڪزي خيال اهو آهي ته ڪاميابي دولت سان نه، پر محنت، صبر ۽ علم جي محبت سان ملي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي سبق ڊاڪٽر عمر بن محمد دائودپوٽي جي آتم ڪهاڻي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">پاڻ ٽلٽي، سيوهڻ ۾ ڄاوا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">پيءُ جي وفات کان پوءِ گهر غريبي ۽ قرض ۾ اچي ويو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ماءُ محنت ڪري کين پاليو ۽ اسڪول فيس معاف ڪئي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">پاڻ استاد ۽ وڏا عالم بڻيا ۽ کين شمس العلماء جو لقب مليو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">ڪاميابي دولت سان نه، پر محنت، صبر ۽ علم جي محبت سان ملي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي آتم ڪهاڻي ڪنهن جي آهي؟</strong><br/>جواب: هي آتم ڪهاڻي ڊاڪٽر عمر بن محمد دائودپوٽي جي آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: ڊاڪٽر عمر بن محمد دائودپوٽو ڪٿي ڄاوا؟</strong><br/>جواب: پاڻ ٽلٽي، سيوهڻ ۾ ڄاوا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: پيءُ جي وفات کان پوءِ گهر جي حالت ڪهڙي ٿي؟</strong><br/>جواب: پيءُ جي وفات کان پوءِ گهر غريبي ۽ قرض ۾ اچي ويو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: ماءُ ۽ اسڪول سندن ڪهڙي مدد ڪئي؟</strong><br/>جواب: ماءُ محنت ڪري کين پاليو ۽ اسڪول غريبيءَ سبب فيس معاف ڪئي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: کين ڪهڙو لقب مليو؟</strong><br/>جواب: کين شمس العلماء جو لقب مليو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. ”منهنجي آتم ڪهاڻي“ ڪنهن جي آتم ڪهاڻي آهي؟</strong><br/>الف) ڊاڪٽر عمر بن محمد دائودپوٽي جي<br/>ب) هڪ واپاريءَ جي<br/>ج) هڪ راجا جي<br/>د) هڪ هاريءَ جي</p>
+<p style="line-height:2;font-size:18px;"><strong>2. ڊاڪٽر عمر بن محمد دائودپوٽو ڪٿي ڄاوا؟</strong><br/>الف) هڪ ٻئي شهر ۾<br/>ب) ٽلٽي، سيوهڻ ۾<br/>ج) هڪ ڳوٺ ۾<br/>د) هڪ ٻيٽ تي</p>
+<p style="line-height:2;font-size:18px;"><strong>3. اسڪول سندن فيس ڇو معاف ڪئي؟</strong><br/>الف) راند سبب<br/>ب) حاضري سبب<br/>ج) غريبيءَ سبب<br/>د) سفر سبب</p>
+<p style="line-height:2;font-size:18px;"><strong>4. پاڻ وڏا ٿي ڇا بڻيا؟</strong><br/>الف) واپاري<br/>ب) پهلوان<br/>ج) راجا<br/>د) استاد ۽ وڏا عالم</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق موجب ڪاميابي ڪيئن ملي ٿي؟</strong><br/>الف) محنت، صبر ۽ علم جي محبت سان<br/>ب) رڳو دولت سان<br/>ج) رڳو قسمت سان<br/>د) رڳو آرام سان</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

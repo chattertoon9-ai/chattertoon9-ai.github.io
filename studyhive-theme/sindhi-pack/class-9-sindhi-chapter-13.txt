@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>ڪچي جو سير</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق پير حسام الدين راشديءَ جو سفرنامو آهي، جنهن ۾ ڪچي جو ذڪر آهي. ڪچو سنڌو درياهه جي ڪناري واري هيٺاهين زمين آهي. سبق ۾ اتي جي قدرت ۽ ماڻهن جي سادي زندگي بيان ڪئي وئي آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">ڪچي ۾ جهنگ، ڪانا ۽ چرندڙ مال نظر اچي ٿو ۽ زمين سارين لاءِ زرخيز آهي. اتي جا ماڻهو بهادر، خوش مزاج ۽ مهمان نواز آهن. هو پنهنجي مال کي سڀ کان وڌيڪ پيار ڪن ٿا.</p>
+<p style="line-height:2;font-size:18px;">ٻوڏ جي موسم ۾ سڄي زمين پاڻيءَ هيٺ اچي وڃي ٿي ۽ مال کي محفوظ هنڌن تي نيڻو پوي ٿو. اهڙيءَ طرح ڪچي جي زندگي قدرت سان ڳنڍيل آهي. سبق جو مرڪزي خيال اهو آهي ته ڪچو قدرت جي ويجهو رهندڙ سادي زندگيءَ جي خوبصورت دنيا آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي سبق پير حسام الدين راشديءَ جو سفرنامو آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڪچو سنڌو درياهه جي ڪناري واري هيٺاهين زمين آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڪچي ۾ جهنگ، ڪانا ۽ چرندڙ مال نظر اچي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">زمين سارين لاءِ زرخيز آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">اتي جا ماڻهو بهادر، خوش مزاج ۽ مهمان نواز آهن.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سبق جو مرڪزي خيال اهو آهي ته ڪچو قدرت جي ويجهو رهندڙ سادي زندگيءَ جي خوبصورت دنيا آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي سبق ڪنهن جو سفرنامو آهي؟</strong><br/>جواب: هي سبق پير حسام الدين راشديءَ جو سفرنامو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: ڪچو ڇا کي چئبو آهي؟</strong><br/>جواب: سنڌو درياهه جي ڪناري واري هيٺاهين زمين کي ڪچو چئبو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: ڪچي ۾ ڇا نظر اچي ٿو ۽ زمين ڪهڙي آهي؟</strong><br/>جواب: جهنگ، ڪانا ۽ چرندڙ مال نظر اچي ٿو ۽ زمين سارين لاءِ زرخيز آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: ڪچي جا ماڻهو ڪيئن آهن؟</strong><br/>جواب: اتي جا ماڻهو بهادر، خوش مزاج ۽ مهمان نواز آهن ۽ پنهنجي مال کي سڀ کان وڌيڪ پيار ڪن ٿا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: ٻوڏ جي موسم ۾ ڇا ٿئي ٿو؟</strong><br/>جواب: سڄي زمين پاڻيءَ هيٺ اچي وڃي ٿي ۽ مال کي محفوظ هنڌن تي نيڻو پوي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي سفرنامو ڪنهن جو آهي؟</strong><br/>الف) ڪچي جي ماڻهوءَ جو<br/>ب) پير حسام الدين راشديءَ جو<br/>ج) مهمان جو<br/>د) نامعلوم ماڻهوءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. ڪچو ڪهڙي زمين آهي؟</strong><br/>الف) مٿاهين زمين<br/>ب) سڪي زمين<br/>ج) سنڌو درياهه جي ڪناري واري هيٺاهين زمين<br/>د) شهر واري زمين</p>
+<p style="line-height:2;font-size:18px;"><strong>3. ڪچي جي زمين ڪهڙي فصل لاءِ زرخيز آهي؟</strong><br/>الف) سارين لاءِ<br/>ب) ڪنهن لاءِ به نه<br/>ج) رڳو گاهه لاءِ<br/>د) رڳو ڪانن لاءِ</p>
+<p style="line-height:2;font-size:18px;"><strong>4. ڪچي جا ماڻهو پنهنجي مال کي ڪيترو پيار ڪن ٿا؟</strong><br/>الف) ٿورو<br/>ب) بلڪل نه<br/>ج) ڪڏهن ڪڏهن<br/>د) سڀ کان وڌيڪ</p>
+<p style="line-height:2;font-size:18px;"><strong>5. ٻوڏ ۾ مال کي ڪٿي نيڻو پوي ٿو؟</strong><br/>الف) پاڻيءَ هيٺ<br/>ب) محفوظ هنڌن تي<br/>ج) جهنگ ۾ ڇڏڻو پوي ٿو<br/>د) ڪٿي به نه</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-ج، 3-الف، 4-د، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

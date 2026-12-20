@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>اتحاد، تنظيم ۽ يقين محڪم</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق ٽن اصولن بابت آهي: اتحاد، تنظيم ۽ يقين محڪم. اهي ٽيئي اصول گڏجي ڪاميابيءَ جو رستو ٺاهين ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">اتحاد سان قوم هڪ ٿي بيهي ٿي، تنظيم سان ڪم نظم ۽ رٿابنديءَ سان ٿئي ٿو، ۽ پڪي يقين سان مشڪل وقت ۾ به همت نه ٽٽي ٿي.</p>
+<p style="line-height:2;font-size:18px;">سبق ٻڌائي ٿو ته رڳو جذبو ڪافي ناهي؛ گڏجي، نظم سان ۽ پڪي ارادي سان ڪم ڪرڻ سان ئي ڪاميابي ملي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سبق ٽن اصولن بابت آهي: اتحاد، تنظيم ۽ يقين محڪم.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">اتحاد سان قوم هڪ ٿي بيهي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">تنظيم سان ڪم نظم ۽ رٿابنديءَ سان ٿئي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">پڪي يقين سان مشڪل وقت ۾ همت نه ٽٽي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">رڳو جذبو ڪافي ناهي، نظم ۽ پڪو ارادو به گهرجي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">اتحاد، تنظيم ۽ پڪو يقين ڪاميابيءَ جا ٽي ٿنڀ آهن.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: سبق ڪهڙن ٽن اصولن بابت آهي؟</strong><br/>جواب: سبق اتحاد، تنظيم ۽ يقين محڪم بابت آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: اتحاد سان ڇا ٿئي ٿو؟</strong><br/>جواب: اتحاد سان قوم هڪ ٿي بيهي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: تنظيم سان ڪم ڪيئن ٿئي ٿو؟</strong><br/>جواب: تنظيم سان ڪم نظم ۽ رٿابنديءَ سان ٿئي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: يقين محڪم جو ڪهڙو فائدو آهي؟</strong><br/>جواب: پڪي يقين سان مشڪل وقت ۾ به همت نه ٽٽي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: ڇا رڳو جذبو ڪافي آهي؟</strong><br/>جواب: نه، رڳو جذبو ڪافي ناهي؛ گڏجي، نظم سان ۽ پڪي ارادي سان ڪم ڪرڻ سان ئي ڪاميابي ملي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. سبق جا ٽي اصول ڪهڙا آهن؟</strong><br/>الف) اتحاد، تنظيم ۽ يقين محڪم<br/>ب) علم، دولت ۽ شهرت<br/>ج) محنت، آرام ۽ جذبو<br/>د) صبر، خاموشي ۽ انتظار</p>
+<p style="line-height:2;font-size:18px;"><strong>2. اتحاد جو مطلب ڇا آهي؟</strong><br/>الف) اڪيلو بيهڻ<br/>ب) هڪ ٿي بيهڻ<br/>ج) پري رهڻ<br/>د) خاموش رهڻ</p>
+<p style="line-height:2;font-size:18px;"><strong>3. تنظيم جو مطلب ڇا آهي؟</strong><br/>الف) نظم ۽ رٿابندي<br/>ب) جذبو<br/>ج) همت<br/>د) خدمت</p>
+<p style="line-height:2;font-size:18px;"><strong>4. يقين محڪم سان مشڪل وقت ۾ ڇا ٿئي ٿو؟</strong><br/>الف) همت ٽٽي ٿي<br/>ب) همت نه ٽٽي ٿي<br/>ج) ڪم بيهي ٿو<br/>د) قوم ورهائجي ٿي</p>
+<p style="line-height:2;font-size:18px;"><strong>5. ڪاميابي ڪيئن ملي ٿي؟</strong><br/>الف) رڳو جذبي سان<br/>ب) گڏجي، نظم سان ۽ پڪي ارادي سان ڪم ڪرڻ سان<br/>ج) رڳو انتظار سان<br/>د) رڳو ڳالهين سان</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-الف، 4-ب، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

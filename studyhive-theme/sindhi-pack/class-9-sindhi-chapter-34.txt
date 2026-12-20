@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>حيدر بخش جتوئي</strong></p>
+<p style="line-height:2;font-size:18px;">حيدر بخش جتوئي هارين جي حقن لاءِ جدوجهد ڪندڙ اڳواڻ ۽ شاعر هو. کيس باباءِ سنڌ به چيو وڃي ٿو. هن سبق ۾ سندس نظم ”درياهه شاهه“ شامل آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">نظم ۾ شاعر سنڌو درياهه کي ”درياهه شاهه“ سڏي ان جي سفر جو بيان ڪري ٿو. درياهه جبلن ۽ وادين مان گذرندو سنڌ ۾ اچي ٿو، ٻنين، ڳوٺن ۽ شهرن کي پاڻي ڏئي ٿو ۽ آخر سمنڊ سان ملي ٿو.</p>
+<p style="line-height:2;font-size:18px;">اهڙي طرح درياهه سنڌ جي زندگي، زراعت ۽ خوشحاليءَ جو بنياد بڻجي ٿو. هاري ۽ ٻني درياهه جي پاڻيءَ تي دارومدار رکن ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">حيدر بخش جتوئي هارين جي حقن لاءِ جدوجهد ڪندڙ اڳواڻ ۽ شاعر هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">کيس باباءِ سنڌ به چيو وڃي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن سبق ۾ سندس نظم ”درياهه شاهه“ شامل آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">درياهه جبلن ۽ وادين مان گذرندو سنڌ ۾ اچي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">درياهه آخر ۾ سمنڊ سان ملي ٿو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سنڌو درياهه سنڌ جي زندگي آهي؛ ان جي پاڻيءَ سان ڌرتي آباد ۽ ماڻهو خوشحال ٿين ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: حيدر بخش جتوئي ڪير هو؟</strong><br/>جواب: هو هارين جي حقن لاءِ جدوجهد ڪندڙ اڳواڻ ۽ شاعر هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: کيس ٻيو ڇا چيو وڃي ٿو؟</strong><br/>جواب: کيس باباءِ سنڌ به چيو وڃي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: هن سبق ۾ سندس ڪهڙو نظم شامل آهي؟</strong><br/>جواب: هن سبق ۾ سندس نظم ”درياهه شاهه“ شامل آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: درياهه ڪٿان گذرندو سنڌ ۾ اچي ٿو؟</strong><br/>جواب: درياهه جبلن ۽ وادين مان گذرندو سنڌ ۾ اچي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: درياهه آخر ۾ ڪٿي ملي ٿو؟</strong><br/>جواب: درياهه آخر ۾ سمنڊ سان ملي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. حيدر بخش جتوئي کي ڇا چيو وڃي ٿو؟</strong><br/>الف) باباءِ سنڌ<br/>ب) وڏو عالم<br/>ج) واپاري<br/>د) پهلوان</p>
+<p style="line-height:2;font-size:18px;"><strong>2. هن سبق جو نظم ڪهڙو آهي؟</strong><br/>الف) مينهن بابت نظم<br/>ب) درياهه شاهه<br/>ج) جهوپڙيءَ بابت نظم<br/>د) چنڊ بابت نظم</p>
+<p style="line-height:2;font-size:18px;"><strong>3. ”درياهه شاهه“ ڪنهن کي سڏيو ويو آهي؟</strong><br/>الف) هڪ واهه کي<br/>ب) هڪ ڍنڍ کي<br/>ج) سنڌو درياهه کي<br/>د) سمنڊ کي</p>
+<p style="line-height:2;font-size:18px;"><strong>4. درياهه ڪنهن کي پاڻي ڏئي ٿو؟</strong><br/>الف) رڳو جبلن کي<br/>ب) رڳو وادين کي<br/>ج) رڳو سمنڊ کي<br/>د) ٻنين، ڳوٺن ۽ شهرن کي</p>
+<p style="line-height:2;font-size:18px;"><strong>5. هاري ۽ ٻني ڪهڙي شيءِ تي دارومدار رکن ٿا؟</strong><br/>الف) درياهه جي پاڻيءَ تي<br/>ب) دولت تي<br/>ج) واپار تي<br/>د) راند تي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

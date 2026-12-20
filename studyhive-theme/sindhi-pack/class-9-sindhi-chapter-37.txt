@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>شيخ اياز</strong></p>
+<p style="line-height:2;font-size:18px;">شيخ اياز شڪارپور ۾ ڄائو، وڪيل رهيو ۽ سنڌ يونيورسٽيءَ جو وائيس چانسلر به ٿيو. هو جديد سنڌي شاعريءَ جو سڀ کان وڏو نالو آهي ۽ هن شاهه جو رسالو اردوءَ ۾ ترجمو ڪيو. هن سبق ۾ سندس غزل شامل آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">غزل ۾ شاعر حوصلي ۽ اميد جو پيغام ڏئي ٿو. هو چوي ٿو ته اسان همت نه هارائينداسين؛ مشڪلاتن جا جبل پار ڪنداسين، خوف جي درياهه مان گذرنداسين ۽ آخر ڪناري تي پهچنداسين.</p>
+<p style="line-height:2;font-size:18px;">اهڙي طرح هي غزل ڏکين حالتن ۾ به اڳتي وڌڻ ۽ منزل تائين پهچڻ جو عزم سيکاري ٿو. خوف ۽ مشڪلات رستي جون رڪاوٽون آهن، منزل ناهن.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">شيخ اياز شڪارپور ۾ ڄائو ۽ وڪيل رهيو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هو سنڌ يونيورسٽيءَ جو وائيس چانسلر به ٿيو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن شاهه جو رسالو اردوءَ ۾ ترجمو ڪيو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">غزل ۾ حوصلي ۽ اميد جو پيغام ڏنل آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">خوف ۽ مشڪلات رستي جون رڪاوٽون آهن، منزل ناهن.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">حوصلو ۽ اميد انسان کي هر مشڪل پار ڪري منزل تائين پهچائين ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: شيخ اياز ڪٿي ڄائو؟</strong><br/>جواب: شيخ اياز شڪارپور ۾ ڄائو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: شيخ اياز ڪهڙن عهدن تي رهيو؟</strong><br/>جواب: هو وڪيل رهيو ۽ سنڌ يونيورسٽيءَ جو وائيس چانسلر به ٿيو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: هن ڪهڙي ڪتاب جو ترجمو ڪيو؟</strong><br/>جواب: هن شاهه جو رسالو اردوءَ ۾ ترجمو ڪيو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: غزل ۾ شاعر ڪهڙو پيغام ڏئي ٿو؟</strong><br/>جواب: غزل ۾ شاعر حوصلي ۽ اميد جو پيغام ڏئي ٿو ته همت نه هارائجي ۽ مشڪلاتون پار ڪري منزل تائين پهچجي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: خوف ۽ مشڪلات بابت سبق ڇا چوي ٿو؟</strong><br/>جواب: خوف ۽ مشڪلات رستي جون رڪاوٽون آهن، منزل ناهن.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. شيخ اياز ڪٿي ڄائو؟</strong><br/>الف) هالا ۾<br/>ب) لاڙڪاڻي ۾<br/>ج) شڪارپور ۾<br/>د) بدين ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>2. شيخ اياز ڪهڙي يونيورسٽيءَ جو وائيس چانسلر ٿيو؟</strong><br/>الف) سنڌ يونيورسٽيءَ جو<br/>ب) ڪنهن ٻي يونيورسٽيءَ جو<br/>ج) ڪنهن ڪاليج جو<br/>د) ڪنهن اسڪول جو</p>
+<p style="line-height:2;font-size:18px;"><strong>3. هن شاهه جو رسالو ڪهڙي ٻوليءَ ۾ ترجمو ڪيو؟</strong><br/>الف) انگريزيءَ ۾<br/>ب) اردوءَ ۾<br/>ج) فارسيءَ ۾<br/>د) عربيءَ ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>4. هن سبق ۾ سندس ڪهڙي صنف شامل آهي؟</strong><br/>الف) ڪافي<br/>ب) گيت<br/>ج) غزل<br/>د) تڙ بيت</p>
+<p style="line-height:2;font-size:18px;"><strong>5. غزل جو مرڪزي پيغام ڇا آهي؟</strong><br/>الف) همت هارڻ<br/>ب) حوصلو ۽ اميد<br/>ج) خوف ۾ رهڻ<br/>د) رستو ڇڏڻ</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ج، 2-الف، 3-ب، 4-ج، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

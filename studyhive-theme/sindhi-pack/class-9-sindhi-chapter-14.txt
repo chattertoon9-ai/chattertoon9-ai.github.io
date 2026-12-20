@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>شخصيت ۽ لباس</strong></p>
+<p style="line-height:2;font-size:18px;">هن سبق ۾ فريه نالي هڪ امير ڇوڪريءَ جي ڪهاڻي آهي. هوءَ مهانگن ڪپڙن سان پنهنجي شخصيت ڏيکارڻ چاهي ٿي، پر کيس اصل ڳالهه سمجهه ۾ اچي ٿي. سبق ٻڌائي ٿو ته شخصيت سادگي، صفائي ۽ سٺي اخلاق سان ٺهي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">فريه رسالي جي هڪ سٽ پڙهي مهانگن ڪپڙن سان پنهنجي شخصيت ڏيکارڻ چاهي ٿي. هوءَ پنهنجي ساهيڙيءَ جي سالگرهه تي مهانگو چمڪندڙ لباس پائي وڃي ٿي. پر اتي سادي لباس واري مرهي سڀني جي تعريف ماڻي ٿي، ڇاڪاڻ ته مرهي پنهنجا ڪپڙا پاڻ ٺاهي، سبي ۽ استري ڪري ٿي.</p>
+<p style="line-height:2;font-size:18px;">فريه کي سمجهه اچي ٿي ته شخصيت مهانگن ڪپڙن سان نه، پر سادگي، صفائي ۽ سٺي اخلاق سان ٺهي ٿي. لباس عمر، موقعي، هنڌ ۽ موسم مطابق هجڻ گهرجي. اهڙيءَ طرح سادو ۽ صاف لباس ئي سٺي شخصيت جي نشاني آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">فريه هڪ امير ڇوڪري آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هوءَ مهانگن ڪپڙن سان شخصيت ڏيکارڻ چاهي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سالگرهه تي سادي لباس واري مرهي سڀني جي تعريف ماڻي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">مرهي پنهنجا ڪپڙا پاڻ ٺاهي، سبي ۽ استري ڪري ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">شخصيت سادگي، صفائي ۽ سٺي اخلاق سان ٺهي ٿي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سبق جو مرڪزي خيال اهو آهي ته شخصيت مهانگن ڪپڙن سان نه، پر سادگي، صفائي ۽ سٺي اخلاق سان ٺهي ٿي، ۽ لباس عمر، موقعي، هنڌ ۽ موسم مطابق هجڻ گهرجي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: فريه ڪير آهي ۽ هوءَ ڇا چاهي ٿي؟</strong><br/>جواب: فريه هڪ امير ڇوڪري آهي ۽ رسالي جي هڪ سٽ پڙهي مهانگن ڪپڙن سان پنهنجي شخصيت ڏيکارڻ چاهي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: ساهيڙيءَ جي سالگرهه تي فريه ڇا پائي وڃي ٿي؟</strong><br/>جواب: هوءَ مهانگو چمڪندڙ لباس پائي وڃي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: سالگرهه تي ڪنهن سڀني جي تعريف ماڻي ۽ ڇو؟</strong><br/>جواب: سادي لباس واري مرهيءَ تعريف ماڻي، ڇاڪاڻ ته هوءَ پنهنجا ڪپڙا پاڻ ٺاهي، سبي ۽ استري ڪري ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: فريه کي ڇا سمجهه اچي ٿي؟</strong><br/>جواب: شخصيت مهانگن ڪپڙن سان نه، پر سادگي، صفائي ۽ سٺي اخلاق سان ٺهي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: لباس ڪهڙين ڳالهين مطابق هجڻ گهرجي؟</strong><br/>جواب: لباس عمر، موقعي، هنڌ ۽ موسم مطابق هجڻ گهرجي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. فريه ڪهڙي ڇوڪري آهي؟</strong><br/>الف) امير ڇوڪري<br/>ب) سادي لباس واري ڇوڪري<br/>ج) ڪپڙا سبندڙ ڇوڪري<br/>د) نامعلوم ڇوڪري</p>
+<p style="line-height:2;font-size:18px;"><strong>2. فريه سالگرهه تي ڪهڙو لباس پائي وئي؟</strong><br/>الف) سادو لباس<br/>ب) مهانگو چمڪندڙ لباس<br/>ج) پاڻ ٺاهيل لباس<br/>د) پراڻو لباس</p>
+<p style="line-height:2;font-size:18px;"><strong>3. مرهي پنهنجن ڪپڙن بابت ڇا ڪري ٿي؟</strong><br/>الف) مهانگا خريد ڪري ٿي<br/>ب) چمڪندڙ پائي ٿي<br/>ج) پاڻ ٺاهي، سبي ۽ استري ڪري ٿي<br/>د) ڪجهه به نٿي ڪري</p>
+<p style="line-height:2;font-size:18px;"><strong>4. شخصيت ڪنهن سان ٺهي ٿي؟</strong><br/>الف) مهانگن ڪپڙن سان<br/>ب) چمڪندڙ لباس سان<br/>ج) رسالي جي سٽ سان<br/>د) سادگي، صفائي ۽ سٺي اخلاق سان</p>
+<p style="line-height:2;font-size:18px;"><strong>5. لباس ڪهڙين ڳالهين مطابق هجڻ گهرجي؟</strong><br/>الف) عمر، موقعي، هنڌ ۽ موسم مطابق<br/>ب) رڳو قيمت مطابق<br/>ج) رڳو چمڪ مطابق<br/>د) ڪنهن مطابق به نه</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

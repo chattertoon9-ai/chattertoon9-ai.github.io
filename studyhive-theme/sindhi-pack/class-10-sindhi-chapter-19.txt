@@ -1,0 +1,29 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>آهيون الف آسري، محمد مڃيون سون</strong></p>
+<p style="line-height:2;font-size:18px;">هي شاهه عبداللطيف ڀٽائيءَ جو بيت آهي، جنهن ۾ الله تي پڪي ڀروسي ۽ رسول الله ﷺ جي محبت جو پيغام آهي. بيت ايمان ۽ ڀروسي جو درس ڏئي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">شاهه عبداللطيف ڀٽائيءَ جي هن بيت ۾ الله تي پڪي ڀروسي ۽ رسول الله ﷺ جي محبت جو پيغام آهي. شاعر چوي ٿو ته اسان جو آسرو الله آهي ۽ اسان محمد ﷺ کي مڃيون ٿا.</p>
+<p style="line-height:2;font-size:18px;">هي بيت ايمان، ڀروسي ۽ محبت جو درس ڏئي ٿو. مشڪل وقت ۾ هي پيغام دل کي سڪون ڏئي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي بيت شاهه عبداللطيف ڀٽائيءَ جو آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">بيت ۾ الله تي پڪي ڀروسي جو پيغام آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">بيت رسول الله ﷺ جي محبت ۽ پيرويءَ جو درس ڏئي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">مشڪل وقت ۾ هي پيغام دل کي سڪون ڏئي ٿو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">الله تي ڀروسو ۽ رسول ﷺ جي محبت ايمان جي سڃاڻپ آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي بيت ڪنهن جو آهي؟</strong><br/>جواب: هي بيت شاهه عبداللطيف ڀٽائيءَ جو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: بيت ۾ ڪهڙو پيغام آهي؟</strong><br/>جواب: بيت ۾ الله تي پڪي ڀروسي ۽ رسول الله ﷺ جي محبت جو پيغام آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: شاعر اسان جي آسري بابت ڇا چوي ٿو؟</strong><br/>جواب: شاعر چوي ٿو ته اسان جو آسرو الله آهي ۽ اسان محمد ﷺ کي مڃيون ٿا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: هي بيت ڪهڙو درس ڏئي ٿو؟</strong><br/>جواب: هي بيت ايمان، ڀروسي ۽ محبت جو درس ڏئي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: مشڪل وقت ۾ هن بيت جو پيغام ڇا ڏئي ٿو؟</strong><br/>جواب: مشڪل وقت ۾ هي پيغام دل کي سڪون ڏئي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي بيت ڪنهن جو آهي؟</strong><br/>الف) شاهه عبداللطيف ڀٽائيءَ جو<br/>ب) هاريءَ جو<br/>ج) مهمان جو<br/>د) واپاريءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. بيت ۾ ڪنهن تي پڪي ڀروسي جو پيغام آهي؟</strong><br/>الف) الله تي<br/>ب) دنيا تي<br/>ج) طاقت تي<br/>د) دولت تي</p>
+<p style="line-height:2;font-size:18px;"><strong>3. شاعر موجب اسان جو آسرو ڪير آهي؟</strong><br/>الف) الله<br/>ب) موسم<br/>ج) بازار<br/>د) راند</p>
+<p style="line-height:2;font-size:18px;"><strong>4. بيت ڪهڙي محبت جو درس ڏئي ٿو؟</strong><br/>الف) رسول الله ﷺ جي محبت جو<br/>ب) دولت جي محبت جو<br/>ج) شهرت جي محبت جو<br/>د) آرام جي محبت جو</p>
+<p style="line-height:2;font-size:18px;"><strong>5. مشڪل وقت ۾ هي پيغام دل کي ڇا ڏئي ٿو؟</strong><br/>الف) سڪون<br/>ب) پريشاني<br/>ج) ڪاوڙ<br/>د) خاموشي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-الف، 3-الف، 4-الف، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

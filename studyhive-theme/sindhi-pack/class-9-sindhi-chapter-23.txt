@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>اڏو موچيءَ جو راڳ سکڻ</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق علي احمد بروهيءَ جو مزاحيه خاڪو آهي. هن ۾ اڏي جي راڳ سکڻ جي ڪوشش جو مزاحيه ذڪر آهي. خاڪو انهن ماڻهن تي کلائي ٿو، جيڪي پنهنجي قابليت کان وڌيڪ دعويٰ ڪن ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">اڏو پهريان موچي هو، پوءِ پهلوان ٿيو ۽ زخمي ٿيڻ کان پوءِ راڳ سکڻ جو فيصلو ڪيائين. سندس خراب آواز پاڙيسرين جي ننڊ خراب ڪري ڇڏي، جن شڪايت ڪري کيس راڳ بند ڪرڻ جو لکت ۾ واعدو ورتو.</p>
+<p style="line-height:2;font-size:18px;">پوءِ هو استاد کان سکي شاديءَ ۾ ڳائڻ ويو، جتي مونجهارو پيدا ٿي ويو. ريڊيو تي ڳائڻ سان اسٽيشن بند ڪرڻ جو حڪم مليو. آخر ۾ هو گم ٿي ويو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي سبق علي احمد بروهيءَ جو مزاحيه خاڪو آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">اڏو پهريان موچي هو، پوءِ پهلوان ٿيو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">زخمي ٿيڻ کان پوءِ هن راڳ سکڻ جو فيصلو ڪيو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">پاڙيسرين شڪايت ڪري راڳ بند ڪرڻ جو لکت ۾ واعدو ورتو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">شاديءَ ۾ مونجهارو ٿيو ۽ ريڊيو تي ڳائڻ سان اسٽيشن بند ڪرڻ جو حڪم مليو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">جيڪي ماڻهو پنهنجي قابليت کان وڌيڪ دعويٰ ڪن ٿا، اهي کل جو سبب بڻجن ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي مزاحيه خاڪو ڪنهن جو آهي؟</strong><br/>جواب: هي خاڪو علي احمد بروهيءَ جو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: اڏو پهريان ڇا هو ۽ پوءِ ڇا ٿيو؟</strong><br/>جواب: اڏو پهريان موچي هو، پوءِ پهلوان ٿيو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: اڏي راڳ سکڻ جو فيصلو ڪڏهن ڪيو؟</strong><br/>جواب: زخمي ٿيڻ کان پوءِ اڏي راڳ سکڻ جو فيصلو ڪيو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: پاڙيسرين اڏي کان ڇا ورتو؟</strong><br/>جواب: پاڙيسرين شڪايت ڪري کيس راڳ بند ڪرڻ جو لکت ۾ واعدو ورتو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: ريڊيو تي ڳائڻ سان ڇا ٿيو؟</strong><br/>جواب: ريڊيو تي ڳائڻ سان اسٽيشن بند ڪرڻ جو حڪم مليو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي سبق ڪهڙي صنف آهي؟</strong><br/>الف) مزاحيه خاڪو<br/>ب) سفرنامو<br/>ج) مرثيو<br/>د) مدح</p>
+<p style="line-height:2;font-size:18px;"><strong>2. اڏو پهريان ڇا هو؟</strong><br/>الف) استاد<br/>ب) موچي<br/>ج) واپاري<br/>د) هاري</p>
+<p style="line-height:2;font-size:18px;"><strong>3. اڏي جي خراب آواز ڪنهن جي ننڊ خراب ڪئي؟</strong><br/>الف) استادن جي<br/>ب) هارين جي<br/>ج) پاڙيسرين جي<br/>د) واپارين جي</p>
+<p style="line-height:2;font-size:18px;"><strong>4. اڏو استاد کان سکي ڪٿي ڳائڻ ويو؟</strong><br/>الف) اسڪول ۾<br/>ب) بازار ۾<br/>ج) ٻنيءَ ۾<br/>د) شاديءَ ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>5. خاڪو ڪنهن تي کلائي ٿو؟</strong><br/>الف) قابليت کان وڌيڪ دعويٰ ڪندڙن تي<br/>ب) محنت ڪندڙن تي<br/>ج) پڙهندڙن تي<br/>د) سفر ڪندڙن تي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

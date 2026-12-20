@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>اجرڪ</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق اجرڪ بابت آهي، جيڪا سنڌ جي سڃاڻپ ۽ ثقافت جي نشاني آهي. سبق ۾ اجرڪ جي رنگن، نقشَن ۽ مهمان نوازيءَ ۾ ان جي اهميت بيان ڪئي وئي آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">اجرڪ سنڌ جي سڃاڻپ ۽ ثقافت جي وڏي نشاني آهي. ان تي ڳاڙها، نيرا ۽ اڇا رنگ ۽ خاص نقش ٺهن ٿا، ۽ اها سنڌ جي مختلف شهرن ۾ تيار ٿئي ٿي. اهي رنگ ۽ نقش اجرڪ جي خاص خوبي آهن.</p>
+<p style="line-height:2;font-size:18px;">اجرڪ مهمان نوازي، عزت ۽ محبت جي علامت آهي، تنهن ڪري اها مهمانن کي عزت طور اوڍائي ويندي آهي. سبق اسان کي پنهنجي ثقافت سان پيار ڪرڻ جو درس ڏئي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">اجرڪ سنڌ جي سڃاڻپ ۽ ثقافت جي نشاني آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">اجرڪ تي ڳاڙها، نيرا ۽ اڇا رنگ ۽ خاص نقش ٺهن ٿا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">اجرڪ سنڌ جي مختلف شهرن ۾ تيار ٿئي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">اجرڪ مهمان نوازي، عزت ۽ محبت جي علامت طور مهمانن کي اوڍائي ويندي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سبق پنهنجي ثقافت سان پيار ڪرڻ جو درس ڏئي ٿو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">اجرڪ سنڌي ثقافت، عزت ۽ مهمان نوازيءَ جي سڃاڻپ آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: اجرڪ ڇا جي نشاني آهي؟</strong><br/>جواب: اجرڪ سنڌ جي سڃاڻپ ۽ ثقافت جي نشاني آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: اجرڪ تي ڪهڙا رنگ ۽ ڇا ٺهي ٿو؟</strong><br/>جواب: اجرڪ تي ڳاڙها، نيرا ۽ اڇا رنگ ۽ خاص نقش ٺهن ٿا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: اجرڪ ڪٿي تيار ٿئي ٿي؟</strong><br/>جواب: اجرڪ سنڌ جي مختلف شهرن ۾ تيار ٿئي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: اجرڪ مهمانن کي ڇو اوڍائي ويندي آهي؟</strong><br/>جواب: اجرڪ مهمان نوازي، عزت ۽ محبت جي علامت آهي، تنهن ڪري اها مهمانن کي عزت طور اوڍائي ويندي آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: هي سبق اسان کي ڪهڙو درس ڏئي ٿو؟</strong><br/>جواب: هي سبق اسان کي پنهنجي ثقافت سان پيار ڪرڻ جو درس ڏئي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. اجرڪ ڪهڙي ثقافت جي سڃاڻپ آهي؟</strong><br/>الف) سنڌي ثقافت جي<br/>ب) راندين جي<br/>ج) موسم جي<br/>د) بازار جي</p>
+<p style="line-height:2;font-size:18px;"><strong>2. اجرڪ تي ڪهڙا رنگ ٺهن ٿا؟</strong><br/>الف) ڳاڙها، نيرا ۽ اڇا<br/>ب) رڳو ڪارا<br/>ج) رڳو ساوا<br/>د) رڳو پيلا</p>
+<p style="line-height:2;font-size:18px;"><strong>3. اجرڪ جي خاص خوبي ڇا آهي؟</strong><br/>الف) ان جا خاص رنگ ۽ نقش<br/>ب) ان جو وزن<br/>ج) ان جي ڊيگهه<br/>د) ان جو اگهه</p>
+<p style="line-height:2;font-size:18px;"><strong>4. اجرڪ مهمانن کي ڪهڙي طور اوڍائي ويندي آهي؟</strong><br/>الف) عزت ۽ محبت طور<br/>ب) سزا طور<br/>ج) راند طور<br/>د) ڪم طور</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق ڪهڙو درس ڏئي ٿو؟</strong><br/>الف) پنهنجي ثقافت سان پيار ڪرڻ جو<br/>ب) ثقافت وسارڻ جو<br/>ج) مهمانن کان پري رهڻ جو<br/>د) رنگن کان ڊڄڻ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-الف، 3-الف، 4-الف، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>ڏيئو</strong></p>
+<p style="line-height:2;font-size:18px;">هي نظم ڏيئي بابت آهي. ڏيئو اونداهيءَ ۾ روشني ڪري ٿو ۽ ٻين لاءِ رستو ڏيکاري ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">ڏيئو اونداهيءَ ۾ روشني ڪري ٿو ۽ ٻين لاءِ رستو ڏيکاري ٿو. نظم جو مرڪزي خيال آهي ته انسان کي به ڏيئي وانگر ٿيڻ گهرجي، جيڪو پاڻ سڙي ٻين کي روشني ڏئي ٿو.</p>
+<p style="line-height:2;font-size:18px;">علم ۽ نيڪي به اهڙي روشني آهي جيڪا اونداهي ختم ڪري ٿي. تنهن ڪري ڏيئو روشني ۽ قربانيءَ جي علامت آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڏيئو اونداهيءَ ۾ روشني ڪري ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڏيئو ٻين لاءِ رستو ڏيکاري ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">انسان کي ڏيئي وانگر پاڻ سڙي ٻين کي روشني ڏيڻ گهرجي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">علم ۽ نيڪي به اونداهي ختم ڪندڙ روشني آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڏيئو روشني ۽ قربانيءَ جي علامت آهي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">ڏيئو روشني ۽ قربانيءَ جي علامت آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي نظم ڪهڙي موضوع بابت آهي؟</strong><br/>جواب: هي نظم ڏيئي بابت آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: ڏيئو اونداهيءَ ۾ ڇا ڪري ٿو؟</strong><br/>جواب: ڏيئو اونداهيءَ ۾ روشني ڪري ٿو ۽ ٻين لاءِ رستو ڏيکاري ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: نظم موجب انسان کي ڪهڙو ٿيڻ گهرجي؟</strong><br/>جواب: انسان کي ڏيئي وانگر ٿيڻ گهرجي، جيڪو پاڻ سڙي ٻين کي روشني ڏئي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: علم ۽ نيڪيءَ کي نظم ۾ ڇا چيو ويو آهي؟</strong><br/>جواب: علم ۽ نيڪيءَ کي اهڙي روشني چيو ويو آهي جيڪا اونداهي ختم ڪري ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: ڏيئو ڪهڙي ڳالهه جي علامت آهي؟</strong><br/>جواب: ڏيئو روشني ۽ قربانيءَ جي علامت آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي نظم ڪهڙي موضوع بابت آهي؟</strong><br/>الف) ڏيئي بابت<br/>ب) بازار بابت<br/>ج) راند بابت<br/>د) موسم بابت</p>
+<p style="line-height:2;font-size:18px;"><strong>2. ڏيئو اونداهيءَ ۾ ڇا ڪري ٿو؟</strong><br/>الف) روشني ڪري ٿو<br/>ب) اونداهي وڌائي ٿو<br/>ج) رستو لڪائي ٿو<br/>د) خاموش رهي ٿو</p>
+<p style="line-height:2;font-size:18px;"><strong>3. ڏيئو ٻين لاءِ ڇا ڏيکاري ٿو؟</strong><br/>الف) رستو<br/>ب) ڀت<br/>ج) دروازو<br/>د) بازار</p>
+<p style="line-height:2;font-size:18px;"><strong>4. انسان کي ڏيئي وانگر ڇا ڪرڻ گهرجي؟</strong><br/>الف) پاڻ سڙي ٻين کي روشني ڏيڻ گهرجي<br/>ب) ٻين کان پري رهڻ گهرجي<br/>ج) اونداهي وڌائڻ گهرجي<br/>د) رڳو پاڻ لاءِ جيئڻ گهرجي</p>
+<p style="line-height:2;font-size:18px;"><strong>5. علم ۽ نيڪي ڪهڙي روشني آهن؟</strong><br/>الف) اونداهي ختم ڪندڙ روشني<br/>ب) اونداهي وڌائيندڙ روشني<br/>ج) رڳو ڏيکاءَ جي روشني<br/>د) بيڪار روشني</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-الف، 3-الف، 4-الف، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

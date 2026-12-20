@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>مخدوم طالب المولا</strong></p>
+<p style="line-height:2;font-size:18px;">مخدوم محمد زمان طالب المولا هالا جو شاعر، عالم ۽ سياستدان هو. هو سنڌي ادبي بورڊ جو چيئرمين به رهيو ۽ ڪافيءَ جي صنف کي مقبول بڻائڻ ۾ سندس وڏو حصو آهي. هن سبق ۾ سندس ڪافي شامل آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">ڪافيءَ ۾ شاعر محبوب سان محبت، جدائيءَ جو ڏک ۽ ملڻ جي اميد بيان ڪري ٿو. رات ڏينهن انتظار ۾ گذرن ٿا، پر دل ۾ اها آس رهي ٿي ته محبوب مهرباني ڪري ملڻ جو موقعو ڏيندو.</p>
+<p style="line-height:2;font-size:18px;">اهڙي طرح هيءَ ڪافي محبت، صبر ۽ اميد جي جذبن کي سادي ۽ اثرائتي ٻوليءَ ۾ پيش ڪري ٿي. انتظار ۽ اميد هن ڪافيءَ جا مرڪزي جذبا آهن.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">مخدوم طالب المولا هالا جو شاعر، عالم ۽ سياستدان هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هو سنڌي ادبي بورڊ جو چيئرمين به رهيو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڪافيءَ جي صنف کي مقبول بڻائڻ ۾ سندس وڏو حصو آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڪافيءَ ۾ محبت، جدائيءَ جو ڏک ۽ ملڻ جي اميد بيان ٿيل آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">انتظار ۽ اميد ڪافيءَ جا مرڪزي جذبا آهن.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سچي محبت ۾ جدائيءَ جو ڏک به آهي ۽ ملڻ جي اميد به؛ صبر محبت کي قائم رکي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: مخدوم طالب المولا ڪير هو؟</strong><br/>جواب: مخدوم محمد زمان طالب المولا هالا جو شاعر، عالم ۽ سياستدان هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هو ڪهڙي اداري جو چيئرمين رهيو؟</strong><br/>جواب: هو سنڌي ادبي بورڊ جو چيئرمين به رهيو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: ڪافيءَ جي صنف بابت سندس ڪهڙو حصو آهي؟</strong><br/>جواب: ڪافيءَ جي صنف کي مقبول بڻائڻ ۾ سندس وڏو حصو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: ڪافيءَ ۾ ڪهڙا جذبا بيان ٿيل آهن؟</strong><br/>جواب: ڪافيءَ ۾ محبوب سان محبت، جدائيءَ جو ڏک ۽ ملڻ جي اميد بيان ٿيل آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: ڪافيءَ جا مرڪزي جذبا ڪهڙا آهن؟</strong><br/>جواب: انتظار ۽ اميد ڪافيءَ جا مرڪزي جذبا آهن.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. مخدوم طالب المولا ڪهڙي هنڌ جو هو؟</strong><br/>الف) شڪارپور جو<br/>ب) هالا جو<br/>ج) بدين جو<br/>د) خيرپور جو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. هو ڪهڙي اداري جو چيئرمين رهيو؟</strong><br/>الف) سنڌي ادبي بورڊ جو<br/>ب) ڪنهن اسڪول جو<br/>ج) ڪنهن ڪاليج جو<br/>د) ڪنهن اخبار جو</p>
+<p style="line-height:2;font-size:18px;"><strong>3. هن سبق ۾ سندس ڪهڙي صنف شامل آهي؟</strong><br/>الف) غزل<br/>ب) گيت<br/>ج) ڪافي<br/>د) نظم</p>
+<p style="line-height:2;font-size:18px;"><strong>4. ڪافيءَ ۾ رات ڏينهن ڪيئن گذرن ٿا؟</strong><br/>الف) خوشيءَ ۾<br/>ب) انتظار ۾<br/>ج) سفر ۾<br/>د) محفل ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>5. ڪافيءَ جي ٻولي ڪهڙي آهي؟</strong><br/>الف) ڏکي ۽ منجهيل<br/>ب) سادي ۽ اثرائتي<br/>ج) رڳو پراڻي<br/>د) رڳو انگريزي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-الف، 3-ج، 4-ب، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

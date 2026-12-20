@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>سچل سرمست جا بيت</strong></p>
+<p style="line-height:2;font-size:18px;">هن سبق ۾ سچل سرمست جا بيت شامل آهن. سچل سنڌ جو وڏو صوفي شاعر هو، جنهن جي شاعريءَ ۾ محبت ۽ سچائيءَ جو پيغام آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">سچل سرمست سنڌ جو وڏو صوفي شاعر هو. سندس شاعريءَ ۾ الله جي محبت، انسان دوستي ۽ سچائيءَ جو پيغام آهي.</p>
+<p style="line-height:2;font-size:18px;">سندن بيتن ۾ ڏيکاءَ ۽ نفرت کان پري رهڻ جو درس ملي ٿو. سچل سيکاري ٿو ته سڀني انسانن سان محبت ڪرڻ گهرجي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن سبق ۾ سچل سرمست جا بيت شامل آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سچل سنڌ جو وڏو صوفي شاعر هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سندس شاعريءَ ۾ الله جي محبت ۽ انسان دوستي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">بيتن ۾ سچائيءَ جو پيغام آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڏيکاءَ ۽ نفرت کان پري رهڻ ۽ سڀني انسانن سان محبت ڪرڻ جو درس ملي ٿو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سچل جي شاعري محبت، سچائي ۽ انسان دوستيءَ جو پيغام آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هن سبق ۾ ڪنهن جا بيت شامل آهن؟</strong><br/>جواب: هن سبق ۾ سچل سرمست جا بيت شامل آهن.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: سچل سرمست ڪير هو؟</strong><br/>جواب: سچل سرمست سنڌ جو وڏو صوفي شاعر هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: سچل جي شاعريءَ ۾ ڪهڙو پيغام آهي؟</strong><br/>جواب: سچل جي شاعريءَ ۾ الله جي محبت، انسان دوستي ۽ سچائيءَ جو پيغام آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: سچل جي بيتن ۾ ڪهڙين ڳالهين کان پري رهڻ جو درس آهي؟</strong><br/>جواب: سچل جي بيتن ۾ ڏيکاءَ ۽ نفرت کان پري رهڻ جو درس آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: سچل انسانن سان ڪهڙي ورتاءَ جو درس ڏئي ٿو؟</strong><br/>جواب: سچل سڀني انسانن سان محبت ڪرڻ جو درس ڏئي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هن سبق ۾ ڪنهن جا بيت آهن؟</strong><br/>الف) سچل سرمست جا<br/>ب) هاريءَ جا<br/>ج) مهمان جا<br/>د) واپاريءَ جا</p>
+<p style="line-height:2;font-size:18px;"><strong>2. سچل سرمست ڪير هو؟</strong><br/>الف) سنڌ جو وڏو صوفي شاعر<br/>ب) هڪ واپاري<br/>ج) هڪ رانديگر<br/>د) هڪ هاري</p>
+<p style="line-height:2;font-size:18px;"><strong>3. سچل جي شاعريءَ جو پيغام ڪهڙو آهي؟</strong><br/>الف) محبت، سچائي ۽ انسان دوستي<br/>ب) نفرت ۽ ڏيکاءُ<br/>ج) دولت ۽ شهرت<br/>د) ڪاوڙ ۽ ضد</p>
+<p style="line-height:2;font-size:18px;"><strong>4. بيتن ۾ ڪهڙي ڳالهه کان پري رهڻ جو درس آهي؟</strong><br/>الف) ڏيکاءَ ۽ نفرت کان<br/>ب) محبت کان<br/>ج) سچائيءَ کان<br/>د) انسان دوستيءَ کان</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سچل ڪنهن سان محبت ڪرڻ سيکاري ٿو؟</strong><br/>الف) سڀني انسانن سان<br/>ب) رڳو پاڻ سان<br/>ج) رڳو دولت سان<br/>د) ڪنهن سان به نه</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-الف، 3-الف، 4-الف، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

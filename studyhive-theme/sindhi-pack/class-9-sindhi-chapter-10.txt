@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>ٻين جا عيب برداشت ڪرڻ</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق پرمانند ميوارام جو مضمون آهي. سبق ۾ ٻڌايو ويو آهي ته هر ماڻهوءَ ۾ ڪي نه ڪي عيب هوندا آهن. ان جو مرڪزي خيال آهي ته صبر، برداشت ۽ محبت ئي انسانيت آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">ليکڪ ٻڌائي ٿو ته هر ماڻهوءَ ۾ ڪي نه ڪي عيب هوندا آهن، پر پنهنجا عيب اسان کي نظر نٿا اچن ۽ ٻين جا عيب وڏا لڳن ٿا. اسان پاڻ کي هڪ ماپي سان ۽ ٻين کي ٻئي ماپي سان توريو ٿا. اهو رويو صحيح ناهي.</p>
+<p style="line-height:2;font-size:18px;">صحيح واٽ اها آهي ته ٻين جا عيب صبر سان برداشت ڪجن، کين محبت سان سمجهائجي ۽ هڪ ٻئي جو بار کڻڻ ۾ مدد ڪجي. اهڙيءَ طرح ماڻهن ۾ محبت ۽ سهڪار وڌي ٿو. سبق جو مرڪزي خيال اهو آهي ته صبر، برداشت ۽ محبت ئي انسانيت آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي سبق پرمانند ميوارام جو مضمون آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هر ماڻهوءَ ۾ ڪي نه ڪي عيب هوندا آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">پنهنجا عيب نظر نٿا اچن ۽ ٻين جا عيب وڏا لڳن ٿا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">اسان پاڻ کي هڪ ماپي سان ۽ ٻين کي ٻئي ماپي سان توريو ٿا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ٻين جا عيب صبر سان برداشت ڪرڻ ۽ محبت سان سمجهائڻ گهرجي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سبق جو مرڪزي خيال اهو آهي ته صبر، برداشت ۽ محبت ئي انسانيت آهي. ٻين جا عيب برداشت ڪري هڪ ٻئي جي مدد ڪرڻ گهرجي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي سبق ڪنهن جو مضمون آهي؟</strong><br/>جواب: هي سبق پرمانند ميوارام جو مضمون آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: ليکڪ عيبن بابت ڇا ٻڌائي ٿو؟</strong><br/>جواب: هر ماڻهوءَ ۾ ڪي نه ڪي عيب هوندا آهن، پر پنهنجا عيب اسان کي نظر نٿا اچن ۽ ٻين جا عيب وڏا لڳن ٿا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: اسان پاڻ کي ۽ ٻين کي ڪيئن توريو ٿا؟</strong><br/>جواب: اسان پاڻ کي هڪ ماپي سان ۽ ٻين کي ٻئي ماپي سان توريو ٿا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: صحيح واٽ ڪهڙي آهي؟</strong><br/>جواب: ٻين جا عيب صبر سان برداشت ڪجن، کين محبت سان سمجهائجي ۽ هڪ ٻئي جو بار کڻڻ ۾ مدد ڪجي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: سبق جو مرڪزي خيال ڇا آهي؟</strong><br/>جواب: صبر، برداشت ۽ محبت ئي انسانيت آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي مضمون ڪنهن جو آهي؟</strong><br/>الف) پرمانند ميوارام جو<br/>ب) نامعلوم ماڻهوءَ جو<br/>ج) هڪ دوست جو<br/>د) راويءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. پنهنجا عيب اسان کي ڪيئن لڳن ٿا؟</strong><br/>الف) وڏا لڳن ٿا<br/>ب) نظر نٿا اچن<br/>ج) ٻين کان وڌيڪ لڳن ٿا<br/>د) هميشه ياد رهن ٿا</p>
+<p style="line-height:2;font-size:18px;"><strong>3. ٻين جا عيب اسان کي ڪيئن لڳن ٿا؟</strong><br/>الف) ننڍا<br/>ب) نظر نٿا اچن<br/>ج) وڏا<br/>د) پنهنجن جهڙا</p>
+<p style="line-height:2;font-size:18px;"><strong>4. ٻين جا عيب ڪيئن برداشت ڪرڻ گهرجن؟</strong><br/>الف) غصي سان<br/>ب) سختيءَ سان<br/>ج) نفرت سان<br/>د) صبر سان</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق موجب انسانيت ڇا آهي؟</strong><br/>الف) صبر، برداشت ۽ محبت<br/>ب) ٻين جا عيب وڏا ڏسڻ<br/>ج) ٻٽو ماپو رکڻ<br/>د) هڪ ٻئي کان پري رهڻ</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

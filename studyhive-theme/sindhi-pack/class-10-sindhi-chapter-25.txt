@@ -1,0 +1,29 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>پيارا وطن</strong></p>
+<p style="line-height:2;font-size:18px;">هي نظم وطن جي محبت بابت آهي. وطن انسان جي سڃاڻپ، گهر ۽ عزت آهي، تنهن ڪري ان جي خدمت هر شهريءَ جو فرض آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">وطن انسان جي سڃاڻپ، گهر ۽ عزت آهي. تنهن ڪري وطن سان پيار ڪرڻ ۽ ان جي خدمت ڪرڻ هر شهريءَ جو فرض آهي.</p>
+<p style="line-height:2;font-size:18px;">هي نظم شاگردن ۾ حب الوطنيءَ جو جذبو جاڳائي ٿو. نظم ٻڌائي ٿو ته وطن جي ترقيءَ ۾ ئي سڀني جي ترقي آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">وطن انسان جي سڃاڻپ، گهر ۽ عزت آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">وطن سان پيار ۽ ان جي خدمت هر شهريءَ جو فرض آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">نظم شاگردن ۾ حب الوطنيءَ جو جذبو جاڳائي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">وطن جي ترقيءَ ۾ ئي سڀني جي ترقي آهي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">وطن سان محبت ۽ ان جي خدمت هر شهريءَ جو فرض آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي نظم ڪهڙي موضوع بابت آهي؟</strong><br/>جواب: هي نظم وطن جي محبت بابت آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: وطن انسان لاءِ ڇا آهي؟</strong><br/>جواب: وطن انسان جي سڃاڻپ، گهر ۽ عزت آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: هر شهريءَ جو وطن بابت ڪهڙو فرض آهي؟</strong><br/>جواب: وطن سان پيار ڪرڻ ۽ ان جي خدمت ڪرڻ هر شهريءَ جو فرض آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: هي نظم شاگردن ۾ ڪهڙو جذبو جاڳائي ٿو؟</strong><br/>جواب: هي نظم شاگردن ۾ حب الوطنيءَ جو جذبو جاڳائي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: نظم موجب سڀني جي ترقي ڪهڙي ڳالهه ۾ آهي؟</strong><br/>جواب: نظم موجب وطن جي ترقيءَ ۾ ئي سڀني جي ترقي آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي نظم ڪهڙي موضوع بابت آهي؟</strong><br/>الف) وطن جي محبت بابت<br/>ب) بازار بابت<br/>ج) راند بابت<br/>د) موسم بابت</p>
+<p style="line-height:2;font-size:18px;"><strong>2. وطن انسان جي ڇا آهي؟</strong><br/>الف) سڃاڻپ، گهر ۽ عزت<br/>ب) رڳو رستو<br/>ج) رڳو بازار<br/>د) رڳو ميدان</p>
+<p style="line-height:2;font-size:18px;"><strong>3. هر شهريءَ جو فرض ڇا آهي؟</strong><br/>الف) وطن سان پيار ۽ ان جي خدمت<br/>ب) وطن وسارڻ<br/>ج) وطن کان پري رهڻ<br/>د) خدمت نه ڪرڻ</p>
+<p style="line-height:2;font-size:18px;"><strong>4. نظم شاگردن ۾ ڪهڙو جذبو جاڳائي ٿو؟</strong><br/>الف) حب الوطنيءَ جو جذبو<br/>ب) نفرت جو جذبو<br/>ج) ڪاوڙ جو جذبو<br/>د) خاموشيءَ جو جذبو</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سڀني جي ترقي ڪهڙي ڳالهه ۾ آهي؟</strong><br/>الف) وطن جي ترقيءَ ۾<br/>ب) جهيڙي ۾<br/>ج) نفرت ۾<br/>د) اڪيلائيءَ ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-الف، 3-الف، 4-الف، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

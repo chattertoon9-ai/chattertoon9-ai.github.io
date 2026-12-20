@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>سامي</strong></p>
+<p style="line-height:2;font-size:18px;">ساميءَ جو اصل نالو ڀائي چين راءِ بچومل هو. هو شڪارپور جو واپاري هو ۽ پنهنجي مرشد جي نالي سان ”سامي“ تخلص اختيار ڪيائين. هن سبق ۾ مايا بابت سندس سلوڪ شامل آهن.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">سامي چوي ٿو ته دنيا جي دولت، ڏيکاءُ ۽ عيش انسان لاءِ هڪ ڄار آهي. ان ڄار ۾ ڦاسي انسان پنهنجي اصل پاڻ کي وساري ويهي ٿو ۽ اڻڄاڻائيءَ جي ننڊ ۾ پئجي وڃي ٿو.</p>
+<p style="line-height:2;font-size:18px;">جڏهن انسان جاڳي ٿو ۽ دنيا جي عارضي هجڻ کي سمجهي ٿو، تڏهن ئي هو ان ڄار مان نڪري سچي سڪون ڏانهن وڌي ٿو. ساميءَ جا سلوڪ سادي سنڌيءَ ۾ گهري روحاني ڳالهه بيان ڪن ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ساميءَ جو اصل نالو ڀائي چين راءِ بچومل هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هو شڪارپور جو واپاري هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">”سامي“ تخلص هن پنهنجي مرشد جي نالي سان اختيار ڪيو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن سبق ۾ مايا بابت سندس سلوڪ شامل آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">محبت، برابري ۽ سهپ ساميءَ جي پيغام جا اهم حصا آهن.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">دنيا جي مايا عارضي آهي؛ اصل سڪون پاڻ کي سڃاڻڻ ۽ اڻڄاڻائيءَ مان جاڳڻ ۾ آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: ساميءَ جو اصل نالو ڇا هو؟</strong><br/>جواب: ساميءَ جو اصل نالو ڀائي چين راءِ بچومل هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: سامي ڪٿي جو واپاري هو؟</strong><br/>جواب: سامي شڪارپور جو واپاري هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: ”سامي“ تخلص هن ڪيئن اختيار ڪيو؟</strong><br/>جواب: هن پنهنجي مرشد جي نالي سان ”سامي“ تخلص اختيار ڪيو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: هن سبق ۾ ساميءَ جا ڪهڙا سلوڪ شامل آهن؟</strong><br/>جواب: هن سبق ۾ مايا بابت سندس سلوڪ شامل آهن.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: ساميءَ موجب دولت ۽ ڏيکاءُ انسان سان ڇا ڪري ٿو؟</strong><br/>جواب: دولت ۽ ڏيکاءُ انسان کي اصل مقصد کان پري ڪري ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. ساميءَ جو اصل نالو ڪهڙو هو؟</strong><br/>الف) ڀائي چين راءِ بچومل<br/>ب) هڪ هاري<br/>ج) هڪ راجا<br/>د) هڪ موچي</p>
+<p style="line-height:2;font-size:18px;"><strong>2. سامي ڪٿي جو واپاري هو؟</strong><br/>الف) هڪ ٻئي شهر جو<br/>ب) شڪارپور جو<br/>ج) هڪ ڳوٺ جو<br/>د) هڪ ٻيٽ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>3. ساميءَ جا سلوڪ ڪهڙي ٻوليءَ ۾ گهري ڳالهه بيان ڪن ٿا؟</strong><br/>الف) ڏکي ٻوليءَ ۾<br/>ب) پرڏيهي ٻوليءَ ۾<br/>ج) سادي سنڌيءَ ۾<br/>د) اشارن ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>4. دنيا جي دولت ۽ عيش انسان لاءِ ڇا آهي؟</strong><br/>الف) سڪون<br/>ب) آزادي<br/>ج) علم<br/>د) هڪ ڄار</p>
+<p style="line-height:2;font-size:18px;"><strong>5. اصل سڪون ڪٿي آهي؟</strong><br/>الف) پاڻ کي سڃاڻڻ ۽ اڻڄاڻائيءَ مان جاڳڻ ۾<br/>ب) دولت ۾<br/>ج) ڏيکاءُ ۾<br/>د) عيش ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

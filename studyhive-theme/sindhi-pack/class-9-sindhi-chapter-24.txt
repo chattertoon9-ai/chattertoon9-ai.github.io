@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>چانڊوڪي ۽ مان</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق شيخ اياز جو ادبي خط آهي. شيخ اياز سنڌيءَ جو وڏو جديد شاعر ۽ ليکڪ هو. سندس شاعريءَ ۾ سنڌ جي ڌرتي، ماڻهن ۽ فطرت سان گهري محبت ملي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">خط ۾ شاعر چانڊوڪيءَ سان پنهنجي عجيب لاڳاپي جي ڳالهه ڪري ٿو. هو چوي ٿو ته چانڊوڪي کيس رات جو جاڳائي ٿي، سوچن ۾ وجهي ٿي ۽ هو اڪيلو گهمندي رات گذاري ڇڏي ٿو. ان هوندي به چنڊ کيس سڀ کان پيارو آهي، ڇاڪاڻ ته سندس شاعريءَ ۾ هر هنڌ چانڊوڪيءَ جو ذڪر آهي.</p>
+<p style="line-height:2;font-size:18px;">چنڊ کيس هڪ اهڙي اک وانگر لڳي ٿو جيڪا هميشه کان آهي. پاڻ کي هو پنهنجي اصل گهر جي ڳولا ۾ نڪتل مسافر سمجهي ٿو. اهڙي طرح چانڊوڪي شاعر لاءِ جاڳ، سوچ ۽ اڪيلائيءَ جو نشان بڻجي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي سبق شيخ اياز جو ادبي خط آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ادبي خط ۾ احساس ۽ مشاهدو ادبي ٻوليءَ ۾ بيان ٿئي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">چانڊوڪي شاعر کي رات جو جاڳائي ۽ سوچن ۾ وجهي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">بيزاريءَ جي ڳالهه ڪندي به شاعر چنڊ سان محبت ظاهر ڪري ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">شاعر پاڻ کي اصل گهر جي ڳولا ۾ نڪتل مسافر سمجهي ٿو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">چانڊوڪي شاعر لاءِ رڳو روشني ناهي؛ اها جاڳ، سوچ، اڪيلائي ۽ پنهنجي سڃاڻپ جي ڳولا جو نشان آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي سبق ڪهڙي صنف آهي ۽ ڪنهن جو آهي؟</strong><br/>جواب: هي شيخ اياز جو ادبي خط آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: شيخ اياز جي شاعريءَ ۾ ڪهڙي محبت ملي ٿي؟</strong><br/>جواب: سندس شاعريءَ ۾ سنڌ جي ڌرتي، ماڻهن ۽ فطرت سان گهري محبت ملي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: چانڊوڪي شاعر سان ڇا ڪري ٿي؟</strong><br/>جواب: چانڊوڪي کيس رات جو جاڳائي ٿي ۽ سوچن ۾ وجهي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: چنڊ شاعر کي سڀ کان پيارو ڇو آهي؟</strong><br/>جواب: ڇاڪاڻ ته سندس شاعريءَ ۾ هر هنڌ چانڊوڪيءَ جو ذڪر آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: شاعر پاڻ کي ڇا سمجهي ٿو؟</strong><br/>جواب: شاعر پاڻ کي پنهنجي اصل گهر جي ڳولا ۾ نڪتل مسافر سمجهي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. ”چانڊوڪي ۽ مان“ ڪنهن جو ادبي خط آهي؟</strong><br/>الف) شيخ اياز جو<br/>ب) هڪ واپاريءَ جو<br/>ج) هڪ راجا جو<br/>د) هڪ هاريءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. ادبي خط عام خط کان ڪيئن مختلف آهي؟</strong><br/>الف) ان ۾ رڳو حساب هوندو آهي<br/>ب) ان ۾ احساس ۽ مشاهدو ادبي ٻوليءَ ۾ بيان ٿئي ٿو<br/>ج) ان ۾ رڳو خبرون هونديون آهن<br/>د) ان ۾ ڪجهه به ناهي هوندو</p>
+<p style="line-height:2;font-size:18px;"><strong>3. چانڊوڪي شاعر کي رات جو ڇا ڪري ٿي؟</strong><br/>الف) سمهاري ٿي<br/>ب) واپار ڪرائي ٿي<br/>ج) جاڳائي ٿي<br/>د) راند ڪرائي ٿي</p>
+<p style="line-height:2;font-size:18px;"><strong>4. چنڊ شاعر کي ڪهڙي شيءِ وانگر لڳي ٿو؟</strong><br/>الف) درياهه وانگر<br/>ب) ٻيڙيءَ وانگر<br/>ج) محل وانگر<br/>د) اک وانگر</p>
+<p style="line-height:2;font-size:18px;"><strong>5. چانڊوڪي شاعر لاءِ ڇا جو نشان آهي؟</strong><br/>الف) جاڳ، سوچ، اڪيلائي ۽ سڃاڻپ جي ڳولا جو<br/>ب) دولت جو<br/>ج) واپار جو<br/>د) راند جو</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

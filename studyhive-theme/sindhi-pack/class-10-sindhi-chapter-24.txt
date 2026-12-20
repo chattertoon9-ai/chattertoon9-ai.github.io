@@ -1,0 +1,28 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>بڻايون سک جو ڪو سنسار</strong></p>
+<p style="line-height:2;font-size:18px;">هي نظم اهڙي دنيا بڻائڻ جي خواهش بابت آهي جتي سک، امن ۽ محبت هجي. شاعر چاهي ٿو ته سڀ ماڻهو ڀائرن وانگر رهن.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">شاعر اهڙي دنيا بڻائڻ جي خواهش رکي ٿو جتي سک، امن ۽ محبت هجي. هو چاهي ٿو ته نفرت ۽ جهيڙا ختم ٿين ۽ سڀ ماڻهو ڀائرن وانگر رهن.</p>
+<p style="line-height:2;font-size:18px;">هي نظم شاگردن کي امن، محبت ۽ ڀائيچاري واري سماج لاءِ ڪم ڪرڻ جي ترغيب ڏئي ٿو. اهڙي دنيا ئي سک جو سنسار آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">نظم ۾ سک، امن ۽ محبت واري دنيا جي خواهش آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">شاعر نفرت ۽ جهيڙن جو خاتمو چاهي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سڀني ماڻهن کي ڀائرن وانگر رهڻ گهرجي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">نظم امن، محبت ۽ ڀائيچاري واري سماج لاءِ ڪم ڪرڻ جي ترغيب ڏئي ٿو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">امن، محبت ۽ ڀائيچاري واري دنيا ئي سک جو سنسار آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي نظم ڪهڙي خواهش بابت آهي؟</strong><br/>جواب: هي نظم اهڙي دنيا بڻائڻ جي خواهش بابت آهي جتي سک، امن ۽ محبت هجي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: شاعر ڪهڙين ڳالهين جو خاتمو چاهي ٿو؟</strong><br/>جواب: شاعر نفرت ۽ جهيڙن جو خاتمو چاهي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: شاعر ماڻهن کي ڪيئن رهڻ چاهي ٿو؟</strong><br/>جواب: شاعر چاهي ٿو ته سڀ ماڻهو ڀائرن وانگر رهن.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: هي نظم شاگردن کي ڪهڙي ترغيب ڏئي ٿو؟</strong><br/>جواب: هي نظم شاگردن کي امن، محبت ۽ ڀائيچاري واري سماج لاءِ ڪم ڪرڻ جي ترغيب ڏئي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. شاعر ڪهڙي دنيا بڻائڻ چاهي ٿو؟</strong><br/>الف) سک، امن ۽ محبت واري دنيا<br/>ب) نفرت واري دنيا<br/>ج) جهيڙن واري دنيا<br/>د) خاموش دنيا</p>
+<p style="line-height:2;font-size:18px;"><strong>2. شاعر ڪهڙي ڳالهه جو خاتمو چاهي ٿو؟</strong><br/>الف) نفرت ۽ جهيڙن جو<br/>ب) محبت جو<br/>ج) امن جو<br/>د) ڀائيچاري جو</p>
+<p style="line-height:2;font-size:18px;"><strong>3. ماڻهن کي ڪيئن رهڻ گهرجي؟</strong><br/>الف) ڀائرن وانگر<br/>ب) دشمنن وانگر<br/>ج) اڪيلا<br/>د) پري پري</p>
+<p style="line-height:2;font-size:18px;"><strong>4. نظم شاگردن کي ڪهڙي سماج لاءِ ڪم ڪرڻ جي ترغيب ڏئي ٿو؟</strong><br/>الف) امن، محبت ۽ ڀائيچاري واري سماج لاءِ<br/>ب) نفرت واري سماج لاءِ<br/>ج) جهيڙن واري سماج لاءِ<br/>د) خاموش سماج لاءِ</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سک جو سنسار ڪهڙي دنيا آهي؟</strong><br/>الف) امن، محبت ۽ ڀائيچاري واري دنيا<br/>ب) نفرت واري دنيا<br/>ج) ڪاوڙ واري دنيا<br/>د) ضد واري دنيا</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-الف، 3-الف، 4-الف، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

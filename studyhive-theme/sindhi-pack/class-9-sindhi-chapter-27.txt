@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>سچل سرمست</strong></p>
+<p style="line-height:2;font-size:18px;">سچل سرمست سنڌ جو وڏو صوفي شاعر هو. کيس ستن ٻولين جو شاعر چيو وڃي ٿو. هن سبق ۾ مارئيءَ جي آواز ۾ چيل سندس بيت شامل آهن.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">بيتن ۾ مارئي، جيڪا عمر سومري جي قيد ۾ آهي، پنهنجي وطن ۽ پنهنجن ماڻهن کي ياد ڪري ٿي. محل جي آرام هوندي به سندس دل پنهنجي سادي زندگي ۽ پنهنجي ڌرتيءَ سان لڳل آهي.</p>
+<p style="line-height:2;font-size:18px;">هوءَ آزادي ۽ وطن واپسيءَ جي آس رکي ٿي. ڪنهن به لالچ آڏو هوءَ پنهنجي سڃاڻپ نٿي وڃائي. قيد ۾ به سندس حوصلو ۽ آس ختم نٿي ٿئي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سچل سرمست کي ستن ٻولين جو شاعر چيو وڃي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن سبق ۾ مارئيءَ جي آواز ۾ چيل بيت شامل آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">مارئي عمر سومري جي قيد ۾ آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">محل جي آرام هوندي به مارئيءَ جي دل وطن سان لڳل آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">مارئي وفاداري ۽ وطن دوستيءَ جو نشان آهي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">وطن سان محبت ۽ پنهنجي سڃاڻپ جي حفاظت هر آرام ۽ لالچ کان وڏي آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: سچل سرمست کي ڇا چيو وڃي ٿو؟</strong><br/>جواب: سچل سرمست کي ستن ٻولين جو شاعر چيو وڃي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هن سبق ۾ ڪنهن جي آواز ۾ چيل بيت شامل آهن؟</strong><br/>جواب: هن سبق ۾ مارئيءَ جي آواز ۾ چيل بيت شامل آهن.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: مارئي ڪنهن جي قيد ۾ آهي؟</strong><br/>جواب: مارئي عمر سومري جي قيد ۾ آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: محل جي آرام هوندي به مارئيءَ جي دل ڪٿي لڳل آهي؟</strong><br/>جواب: سندس دل پنهنجي سادي زندگي ۽ پنهنجي ڌرتيءَ سان لڳل آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: مارئي ڪهڙي آس رکي ٿي؟</strong><br/>جواب: مارئي آزادي ۽ وطن واپسيءَ جي آس رکي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. سچل سرمست ڪيترين ٻولين جو شاعر چيو وڃي ٿو؟</strong><br/>الف) ستن ٻولين جو<br/>ب) ٻن ٻولين جو<br/>ج) ٽن ٻولين جو<br/>د) هڪ ٻوليءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. مارئي ڪنهن جي قيد ۾ آهي؟</strong><br/>الف) راءِ ڏياچ جي<br/>ب) عمر سومري جي<br/>ج) ٻيجل جي<br/>د) هڪ واپاريءَ جي</p>
+<p style="line-height:2;font-size:18px;"><strong>3. مارئي ڇا جو نشان آهي؟</strong><br/>الف) دولت جو<br/>ب) واپار جو<br/>ج) وفاداري ۽ وطن دوستيءَ جو<br/>د) راند جو</p>
+<p style="line-height:2;font-size:18px;"><strong>4. مارئي لالچ آڏو ڇا نٿي وڃائي؟</strong><br/>الف) آرام<br/>ب) محل<br/>ج) قيد<br/>د) پنهنجي سڃاڻپ</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سچل سرمست لوڪ ڪهاڻيءَ کي ڪهڙي معنيٰ ڏئي ٿو؟</strong><br/>الف) روحاني ۽ اخلاقي معنيٰ<br/>ب) واپاري معنيٰ<br/>ج) راند واري معنيٰ<br/>د) سفر واري معنيٰ</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

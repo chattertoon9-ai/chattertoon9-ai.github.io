@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>غلام احمد نظامي</strong></p>
+<p style="line-height:2;font-size:18px;">غلام احمد نظامي لاڙڪاڻي سان لاڳاپيل شاعر ۽ ليکڪ هو. هن سبق ۾ سندس نظم ”سچائيءَ جو انعام“ شامل آهي، جنهن ۾ سچائيءَ ۽ قوم جي خدمت جو پيغام ڏنل آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">نظم ۾ شاعر ٻڌائي ٿو ته سچائي ڳولهيندڙ جو رستو آهي ۽ ان جو انعام جنت جو باغ آهي. ڏکيائيءَ جي وقت ۾ الله سچي ماڻهوءَ جو مددگار ٿئي ٿو، جڏهن ته غافل ماڻهو مصيبت ۾ پئجي وڃي ٿو.</p>
+<p style="line-height:2;font-size:18px;">شاعر اهو به چوي ٿو ته قوم جي خدمت ڪرڻ سان عزت ملي ٿي. آخر ۾ هو الله تي ڀروسي ۽ آخرت جي ڪاميابيءَ جي اميد ظاهر ڪري ٿو، ۽ نوجوانن کي جاڳڻ ۽ خدمت ڪرڻ جو سبق ڏئي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سچائي ڳولهيندڙ جو رستو آهي ۽ ان جو انعام جنت جو باغ آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڏکيائيءَ ۾ الله سچي ماڻهوءَ جو مددگار ٿئي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">غفلت انسان کي تڪليف ۽ مصيبت ۾ وجهي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">قوم جي خدمت ڪرڻ سان عزت ملي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">نوجوانن کي جاڳڻ ۽ خدمت ڪرڻ جو سبق ملي ٿو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سچائي، الله تي ڀروسو ۽ قوم جي خدمت انسان کي دنيا ۽ آخرت ۾ ڪامياب ڪري ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: غلام احمد نظامي ڪهڙي هنڌ سان لاڳاپيل هو؟</strong><br/>جواب: غلام احمد نظامي لاڙڪاڻي سان لاڳاپيل شاعر ۽ ليکڪ هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هن سبق ۾ شامل نظم جو نالو ڇا آهي؟</strong><br/>جواب: هن سبق ۾ سندس نظم ”سچائيءَ جو انعام“ شامل آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: نظم موجب سچائيءَ جو انعام ڇا آهي؟</strong><br/>جواب: نظم موجب سچائي ڳولهيندڙ جو رستو آهي ۽ ان جو انعام جنت جو باغ آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: غافل ماڻهوءَ سان ڇا ٿئي ٿو؟</strong><br/>جواب: غافل ماڻهو مصيبت ۾ پئجي وڃي ٿو، جڏهن ته ڏکيائيءَ ۾ الله سچي ماڻهوءَ جو مددگار ٿئي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: قوم جي خدمت ڪرڻ سان ڇا ملي ٿو؟</strong><br/>جواب: قوم جي خدمت ڪرڻ سان عزت ملي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. غلام احمد نظامي ڪهڙي هنڌ سان لاڳاپيل هو؟</strong><br/>الف) لاڙڪاڻي سان<br/>ب) ڪنهن ٻئي شهر سان<br/>ج) ڪنهن ڳوٺ سان<br/>د) ڪنهن ٻيٽ سان</p>
+<p style="line-height:2;font-size:18px;"><strong>2. سبق ۾ شامل نظم جو نالو ڇا آهي؟</strong><br/>الف) خوشحالي<br/>ب) سچائيءَ جو انعام<br/>ج) وطن جو گيت<br/>د) وقت جو سفر</p>
+<p style="line-height:2;font-size:18px;"><strong>3. نظم موجب سچائيءَ جو انعام ڇا آهي؟</strong><br/>الف) دولت<br/>ب) شهرت<br/>ج) جنت جو باغ<br/>د) وڏو عهدو</p>
+<p style="line-height:2;font-size:18px;"><strong>4. ڏکيائيءَ ۾ سچي ماڻهوءَ جو مددگار ڪير ٿئي ٿو؟</strong><br/>الف) غافل ماڻهو<br/>ب) الله<br/>ج) مصيبت<br/>د) غفلت</p>
+<p style="line-height:2;font-size:18px;"><strong>5. قوم جي خدمت ڪرڻ سان ڇا ملي ٿو؟</strong><br/>الف) عزت<br/>ب) مصيبت<br/>ج) غفلت<br/>د) تڪليف</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-ب، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

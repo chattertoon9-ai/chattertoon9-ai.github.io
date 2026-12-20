@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>ڪشنچند بيوس</strong></p>
+<p style="line-height:2;font-size:18px;">ڪشنچند بيوس لاڙڪاڻي جو شاعر ۽ استاد هو. هن سادي ۽ مٺي سنڌيءَ ۾ عام ماڻهوءَ جي زندگيءَ بابت شاعري ڪئي. هن سبق ۾ سندس نظم ”غريب جي جهوپڙي“ شامل آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">نظم ۾ شاعر غريب جي ننڍڙي جهوپڙيءَ جو منظر پيش ڪري ٿو، جتي دولت ناهي، پر حسد، لالچ ۽ خوف به ناهي. اتي سادو کاڌو، سادا ڪپڙا، محنت، ايمان ۽ قناعت آهي، تنهن ڪري دل کي سڪون ملي ٿو.</p>
+<p style="line-height:2;font-size:18px;">ان جي ابتڙ امير جي محل ۾ دولت هوندي به پريشاني رهي ٿي. شاعر جي نظر ۾ جهوپڙي محل کان بهتر آهي، ڇاڪاڻ ته اصل خوشي دولت ۾ ناهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڪشنچند بيوس لاڙڪاڻي جو شاعر ۽ استاد هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن سادي ۽ مٺي سنڌيءَ ۾ شاعري ڪئي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن سبق ۾ نظم ”غريب جي جهوپڙي“ شامل آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">جهوپڙيءَ ۾ حسد، لالچ ۽ خوف ناهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">قناعت جو مطلب آهي جيڪو ملي ان تي راضي رهڻ.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">اصل خوشي دولت ۾ ناهي؛ سادي زندگي، قناعت، ايمان ۽ دل جو سڪون ئي سچي دولت آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: ڪشنچند بيوس ڪٿي جو شاعر هو؟</strong><br/>جواب: ڪشنچند بيوس لاڙڪاڻي جو شاعر ۽ استاد هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هن ڪهڙي ٻوليءَ ۾ شاعري ڪئي؟</strong><br/>جواب: هن سادي ۽ مٺي سنڌيءَ ۾ شاعري ڪئي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: هن سبق ۾ سندس ڪهڙو نظم شامل آهي؟</strong><br/>جواب: هن سبق ۾ سندس نظم ”غريب جي جهوپڙي“ شامل آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: جهوپڙيءَ ۾ ڇا ناهي؟</strong><br/>جواب: جهوپڙيءَ ۾ دولت ناهي، پر حسد، لالچ ۽ خوف به ناهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: قناعت جو مطلب ڇا آهي؟</strong><br/>جواب: قناعت جو مطلب آهي جيڪو ملي ان تي راضي رهڻ.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. ڪشنچند بيوس ڪٿي جو هو؟</strong><br/>الف) لاڙڪاڻي جو<br/>ب) هڪ ٻئي شهر جو<br/>ج) هڪ ڳوٺ جو<br/>د) هڪ ٻيٽ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. بيوس ڪنهن جي زندگيءَ کي شاعريءَ جو موضوع بڻايو؟</strong><br/>الف) راجا جي<br/>ب) عام ماڻهوءَ جي<br/>ج) واپاريءَ جي<br/>د) پهلوان جي</p>
+<p style="line-height:2;font-size:18px;"><strong>3. هن سبق جو نظم ڪهڙو آهي؟</strong><br/>الف) مينهن بابت نظم<br/>ب) درياهه بابت نظم<br/>ج) غريب جي جهوپڙي<br/>د) چنڊ بابت نظم</p>
+<p style="line-height:2;font-size:18px;"><strong>4. امير جي محل ۾ دولت هوندي به ڇا رهي ٿي؟</strong><br/>الف) سڪون<br/>ب) قناعت<br/>ج) ايمان<br/>د) پريشاني</p>
+<p style="line-height:2;font-size:18px;"><strong>5. شاعر جي نظر ۾ ڪهڙي شيءِ بهتر آهي؟</strong><br/>الف) جهوپڙي<br/>ب) محل<br/>ج) دولت<br/>د) ڏيکاءُ</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

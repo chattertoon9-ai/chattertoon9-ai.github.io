@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>جمشيد نوشيروانجي</strong></p>
+<p style="line-height:2;font-size:18px;">هن سبق ۾ جمشيد نوشيروانجيءَ جي زندگي بيان ڪئي وئي آهي. هو ڪراچي ميونسپالٽيءَ جو پهريون صدر هو ۽ هن شهر لاءِ وڏيون رٿائون ٺاهيون. سبق جو پيغام آهي ته فرض کي عبادت سمجهي خدمت ڪرڻ ئي وڏي ڳالهه آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">جمشيد نوشيروانجي ڪراچي ميونسپالٽيءَ جو پهريون صدر هو. هن ڪراچيءَ کي جديد شهر بڻائڻ لاءِ وڏيون رٿائون ٺاهيون: ويڪرا رستا، اسڪول، اسپتالون، پاڻي ۽ صفائيءَ جو بندوبست. اهڙيءَ طرح هن شهر جي بهتريءَ لاءِ ڪم ڪيو.</p>
+<p style="line-height:2;font-size:18px;">هو پنهنجي دولت غريبن تي لڪ ڇپ ۾ خرچ ڪندو هو ۽ فرض جي معاملي ۾ دوستيءَ کي به نه ڏسندو هو. هڪ باهه واري واقعي ۾ هن غفلت ڪندڙ آفيسر کي هٽايو، پر سندس گهر وارن جي مدد به ڪئي. سبق جو پيغام آهي ته فرض کي عبادت سمجهي خدمت ڪرڻ ئي وڏي ڳالهه آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">جمشيد نوشيروانجي ڪراچي ميونسپالٽيءَ جو پهريون صدر هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن ڪراچيءَ کي جديد شهر بڻائڻ لاءِ وڏيون رٿائون ٺاهيون.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">رٿائن ۾ ويڪرا رستا، اسڪول، اسپتالون، پاڻي ۽ صفائي شامل هئا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هو دولت غريبن تي لڪ ڇپ ۾ خرچ ڪندو هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">فرض جي معاملي ۾ هو دوستيءَ کي به نه ڏسندو هو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سبق جو مرڪزي خيال اهو آهي ته فرض کي عبادت سمجهي خدمت ڪرڻ ئي وڏي ڳالهه آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: جمشيد نوشيروانجي ڪير هو؟</strong><br/>جواب: هو ڪراچي ميونسپالٽيءَ جو پهريون صدر هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هن ڪراچيءَ لاءِ ڪهڙيون رٿائون ٺاهيون؟</strong><br/>جواب: ويڪرا رستا، اسڪول، اسپتالون، پاڻي ۽ صفائيءَ جو بندوبست.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: هو پنهنجي دولت ڪيئن خرچ ڪندو هو؟</strong><br/>جواب: هو پنهنجي دولت غريبن تي لڪ ڇپ ۾ خرچ ڪندو هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: فرض جي معاملي ۾ سندس رويو ڪهڙو هو؟</strong><br/>جواب: فرض جي معاملي ۾ هو دوستيءَ کي به نه ڏسندو هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: باهه واري واقعي ۾ هن ڇا ڪيو؟</strong><br/>جواب: هن غفلت ڪندڙ آفيسر کي هٽايو، پر سندس گهر وارن جي مدد به ڪئي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. جمشيد نوشيروانجي ڪراچي ميونسپالٽيءَ جو ڇا هو؟</strong><br/>الف) پهريون صدر<br/>ب) آفيسر<br/>ج) مهمان<br/>د) شاگرد</p>
+<p style="line-height:2;font-size:18px;"><strong>2. هن ڪراچيءَ کي ڪهڙو شهر بڻائڻ لاءِ رٿائون ٺاهيون؟</strong><br/>الف) ننڍو شهر<br/>ب) جديد شهر<br/>ج) ساڳيو شهر<br/>د) ڳوٺ</p>
+<p style="line-height:2;font-size:18px;"><strong>3. سندس رٿائن ۾ ڇا شامل هو؟</strong><br/>الف) رڳو رستا<br/>ب) رڳو اسڪول<br/>ج) ويڪرا رستا، اسڪول، اسپتالون، پاڻي ۽ صفائي<br/>د) ڪجهه به نه</p>
+<p style="line-height:2;font-size:18px;"><strong>4. هو دولت غريبن تي ڪيئن خرچ ڪندو هو؟</strong><br/>الف) ڏيکاءُ سان<br/>ب) دوستيءَ لاءِ<br/>ج) فرض کان بچڻ لاءِ<br/>د) لڪ ڇپ ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق جو پيغام ڇا آهي؟</strong><br/>الف) فرض کي عبادت سمجهي خدمت ڪرڻ وڏي ڳالهه آهي<br/>ب) دوستي فرض کان وڏي آهي<br/>ج) دولت ڏيکاءُ لاءِ آهي<br/>د) غفلت ٺيڪ آهي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

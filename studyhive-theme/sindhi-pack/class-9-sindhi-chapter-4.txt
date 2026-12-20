@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>گنجي ٽڪر جو سير</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق سيد ميران محمد شاهه جو مضمون آهي، جنهن ۾ گنجي ٽڪر جي سير جو منظر بيان ڪيو ويو آهي. ليکڪ دوستن سان صبح سوير ٽڪر تي چڙهي ٿو ۽ قدرت جو حسن ڏسي ٿو. سبق ٻڌائي ٿو ته قدرت جا منظر انسان کي تازگي ۽ خوشي ڏين ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">هي مضمون حيدرآباد ويجهو گنجي ٽڪر جي سير بابت آهي. ليکڪ پنهنجن دوستن سان صبح سوير ٽڪر تي چڙهي ٿو. مينهن کان پوءِ ٽڪر سائو ٿي ويو آهي، گل ٽڙيا آهن ۽ ٿڌي هوا لڳي رهي آهي.</p>
+<p style="line-height:2;font-size:18px;">ٽڪر جي دامن ۾ بزرگ جي درگاهه جو به ذڪر آهي. ليکڪ قدرت جي حسن کي ڏسي دل جي ٿڪاوٽ دور ٿيندي محسوس ڪري ٿو. سبق جو مرڪزي خيال اهو آهي ته قدرت جا منظر انسان کي تازگي ۽ خوشي ڏين ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي سبق سيد ميران محمد شاهه جو مضمون آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">گنجو ٽڪر حيدرآباد ويجهو آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ليکڪ دوستن سان صبح سوير ٽڪر تي چڙهي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">مينهن کان پوءِ ٽڪر سائو ٿيو، گل ٽڙيا ۽ ٿڌي هوا لڳي رهي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ٽڪر جي دامن ۾ بزرگ جي درگاهه جو ذڪر آهي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سبق جو مرڪزي خيال اهو آهي ته قدرت جا منظر انسان کي تازگي ۽ خوشي ڏين ٿا ۽ دل جي ٿڪاوٽ دور ڪن ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي سبق ڪنهن جو مضمون آهي ۽ ڪهڙي هنڌ بابت آهي؟</strong><br/>جواب: هي سيد ميران محمد شاهه جو مضمون آهي ۽ حيدرآباد ويجهو گنجي ٽڪر جي سير بابت آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: ليکڪ ٽڪر تي ڪڏهن ۽ ڪنهن سان چڙهي ٿو؟</strong><br/>جواب: ليکڪ پنهنجن دوستن سان صبح سوير ٽڪر تي چڙهي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: مينهن کان پوءِ ٽڪر جو منظر ڪيئن آهي؟</strong><br/>جواب: ٽڪر سائو ٿي ويو آهي، گل ٽڙيا آهن ۽ ٿڌي هوا لڳي رهي آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: ٽڪر جي دامن ۾ ڇا جو ذڪر آهي؟</strong><br/>جواب: ٽڪر جي دامن ۾ بزرگ جي درگاهه جو ذڪر آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: قدرت جو حسن ڏسي ليکڪ ڇا محسوس ڪري ٿو؟</strong><br/>جواب: ليکڪ دل جي ٿڪاوٽ دور ٿيندي محسوس ڪري ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي مضمون ڪنهن جو آهي؟</strong><br/>الف) سيد ميران محمد شاهه جو<br/>ب) هڪ دوست جو<br/>ج) درگاهه جي بزرگ جو<br/>د) نامعلوم ماڻهوءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. گنجو ٽڪر ڪٿي ويجهو آهي؟</strong><br/>الف) ٽڪر جي دامن ۾<br/>ب) حيدرآباد ويجهو<br/>ج) درگاهه جي اندر<br/>د) گلن جي وچ ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>3. ليکڪ ٽڪر تي ڪڏهن چڙهي ٿو؟</strong><br/>الف) رات جو<br/>ب) منجهند جو<br/>ج) صبح سوير<br/>د) شام جو دير سان</p>
+<p style="line-height:2;font-size:18px;"><strong>4. مينهن کان پوءِ ڇا ٿيو؟</strong><br/>الف) ٽڪر سڪي ويو<br/>ب) هوا گرم ٿي وئي<br/>ج) گل ختم ٿي ويا<br/>د) ٽڪر سائو ٿيو ۽ گل ٽڙيا</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق موجب قدرت جا منظر انسان کي ڇا ڏين ٿا؟</strong><br/>الف) تازگي ۽ خوشي<br/>ب) ٿڪاوٽ<br/>ج) اداسي<br/>د) ڪجهه به نه</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>بدتميز</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق جمال ابڙي جي ڪهاڻي آهي، جيڪا هڪ ڊاڪٽر جي ڪلينڪ ۾ ٿئي ٿي. ڪهاڻيءَ ۾ امير ۽ غريب مريض سان ڊاڪٽر جو الڳ رويو ڏيکاريو ويو آهي. ان جو مرڪزي خيال سماج جي ٻٽي معيار تي طنز آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">هڪ غريب ماءُ پنهنجي بيمار ٻار کي ڊاڪٽر جي ڪلينڪ ۾ وٺي اچي ٿي. ڊاڪٽر امير مريض سان نرمي ۽ غريب ماءُ سان سختي ڪري ٿو. هو اهڙي دوا ۽ کاڌو ٻڌائي ٿو، جيڪو غريب ماءُ جي وس کان ٻاهر آهي.</p>
+<p style="line-height:2;font-size:18px;">آخر ۾ ڊاڪٽر پاڻ کي بدتميز سڏي ٿو. ڪهاڻي پڇي ٿي ته اصل بدتميز ڪير آهي: غريب عورت يا طاقتور ماڻهو؟ سبق جو مرڪزي خيال سماج جي ٻٽي معيار تي طنز آهي ۽ غريبن سان انصاف جي گهر آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي سبق جمال ابڙي جي ڪهاڻي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڪهاڻي هڪ ڊاڪٽر جي ڪلينڪ ۾ ٿئي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">غريب ماءُ پنهنجي بيمار ٻار کي وٺي اچي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڊاڪٽر امير مريض سان نرمي ۽ غريب ماءُ سان سختي ڪري ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">آخر ۾ ڊاڪٽر پاڻ کي بدتميز سڏي ٿو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سبق جو مرڪزي خيال سماج جي ٻٽي معيار تي طنز آهي ۽ غريبن سان انصاف جي گهر آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي سبق ڪنهن جي ڪهاڻي آهي ۽ ڪٿي ٿئي ٿي؟</strong><br/>جواب: هي جمال ابڙي جي ڪهاڻي آهي ۽ هڪ ڊاڪٽر جي ڪلينڪ ۾ ٿئي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: غريب ماءُ ڪلينڪ ۾ ڇو اچي ٿي؟</strong><br/>جواب: هوءَ پنهنجي بيمار ٻار کي وٺي اچي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: ڊاڪٽر امير ۽ غريب مريض سان ڪيئن پيش اچي ٿو؟</strong><br/>جواب: ڊاڪٽر امير مريض سان نرمي ۽ غريب ماءُ سان سختي ڪري ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: ڊاڪٽر غريب ماءُ کي ڇا ٻڌائي ٿو؟</strong><br/>جواب: هو اهڙي دوا ۽ کاڌو ٻڌائي ٿو، جيڪو غريب ماءُ جي وس کان ٻاهر آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: آخر ۾ ڊاڪٽر پاڻ کي ڇا سڏي ٿو ۽ ڪهاڻي ڇا پڇي ٿي؟</strong><br/>جواب: ڊاڪٽر پاڻ کي بدتميز سڏي ٿو. ڪهاڻي پڇي ٿي ته اصل بدتميز ڪير آهي: غريب عورت يا طاقتور ماڻهو؟</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي ڪهاڻي ڪنهن جي آهي؟</strong><br/>الف) ڊاڪٽر جي<br/>ب) جمال ابڙي جي<br/>ج) غريب ماءُ جي<br/>د) امير مريض جي</p>
+<p style="line-height:2;font-size:18px;"><strong>2. ڪهاڻي ڪٿي ٿئي ٿي؟</strong><br/>الف) گهر ۾<br/>ب) اسڪول ۾<br/>ج) ڊاڪٽر جي ڪلينڪ ۾<br/>د) رستي ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>3. ڊاڪٽر غريب ماءُ سان ڪيئن پيش اچي ٿو؟</strong><br/>الف) نرميءَ سان<br/>ب) محبت سان<br/>ج) سختيءَ سان<br/>د) خاموشيءَ سان</p>
+<p style="line-height:2;font-size:18px;"><strong>4. ڊاڪٽر جي ٻڌايل دوا ۽ کاڌو غريب ماءُ لاءِ ڪيئن آهي؟</strong><br/>الف) آسان آهي<br/>ب) سستو آهي<br/>ج) وس ۾ آهي<br/>د) وس کان ٻاهر آهي</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق جو مرڪزي خيال ڇا آهي؟</strong><br/>الف) سماج جي ٻٽي معيار تي طنز ۽ غريبن سان انصاف جي گهر<br/>ب) امير سان نرمي ٺيڪ آهي<br/>ج) غريب سان سختي ٺيڪ آهي<br/>د) دوا مهانگي هجڻ گهرجي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-ج، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

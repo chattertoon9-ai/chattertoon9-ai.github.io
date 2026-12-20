@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>عبدالڪريم گدائي</strong></p>
+<p style="line-height:2;font-size:18px;">عبدالڪريم گدائي سنڌ جو مزاحمتي ۽ وطن دوست شاعر هو. هن غريب ۽ هاريءَ جي حق ۾ آواز اٿاريو. هن سبق ۾ وطن جي اڏاوت بابت سندس نظم شامل آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">نظم ۾ شاعر قوم کي غفلت جي ننڊ مان جاڳڻ جو سڏ ڏئي ٿو. هو چوي ٿو ته وطن علم، محنت ۽ ٻڌيءَ سان اڏبو. جڏهن اڻڄاڻائي ختم ٿيندي، اسڪول کلندا ۽ ماڻهو گڏجي ڪم ڪندا ته امن ۽ خوشحالي ايندي.</p>
+<p style="line-height:2;font-size:18px;">اهڙي طرح نظم رڳو شڪايت ناهي، پر عمل ۽ تعمير جو پيغام آهي. گدائيءَ جي شاعريءَ ۾ غريب جي حق ۽ وطن جي محبت گڏ ملي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">عبدالڪريم گدائي مزاحمتي ۽ وطن دوست شاعر هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن غريب ۽ هاريءَ جي حق ۾ آواز اٿاريو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن سبق ۾ وطن جي اڏاوت بابت نظم شامل آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">غفلت قوم کي پوئتي رکي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">علم اڻڄاڻائيءَ جو علاج آهي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">وطن جي ترقي جاڳ، علم، محنت ۽ ٻڌيءَ سان ٿيندي آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: عبدالڪريم گدائي ڪهڙو شاعر هو؟</strong><br/>جواب: هو سنڌ جو مزاحمتي ۽ وطن دوست شاعر هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هن ڪنهن جي حق ۾ آواز اٿاريو؟</strong><br/>جواب: هن غريب ۽ هاريءَ جي حق ۾ آواز اٿاريو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: هن سبق ۾ ڪهڙي موضوع تي نظم شامل آهي؟</strong><br/>جواب: هن سبق ۾ وطن جي اڏاوت بابت نظم شامل آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: شاعر قوم کي ڪهڙو سڏ ڏئي ٿو؟</strong><br/>جواب: شاعر قوم کي غفلت جي ننڊ مان جاڳڻ جو سڏ ڏئي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: وطن ڪيئن اڏبو؟</strong><br/>جواب: وطن علم، محنت ۽ ٻڌيءَ سان اڏبو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. گدائي ڪهڙو شاعر هو؟</strong><br/>الف) مزاحمتي ۽ وطن دوست<br/>ب) واپاري<br/>ج) پهلوان<br/>د) موچي</p>
+<p style="line-height:2;font-size:18px;"><strong>2. هن ڪنهن جي حق ۾ آواز اٿاريو؟</strong><br/>الف) امير جي<br/>ب) غريب ۽ هاريءَ جي<br/>ج) راجا جي<br/>د) واپاريءَ جي</p>
+<p style="line-height:2;font-size:18px;"><strong>3. غفلت قوم کي ڇا ڪري ٿي؟</strong><br/>الف) اڳتي وڌائي ٿي<br/>ب) خوشحال ڪري ٿي<br/>ج) پوئتي رکي ٿي<br/>د) پڙهائي ٿي</p>
+<p style="line-height:2;font-size:18px;"><strong>4. علم ڪهڙي شيءِ جو علاج آهي؟</strong><br/>الف) بک جو<br/>ب) اڃ جو<br/>ج) گرميءَ جو<br/>د) اڻڄاڻائيءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>5. نظم ڪهڙو پيغام آهي؟</strong><br/>الف) عمل ۽ تعمير جو<br/>ب) شڪايت جو<br/>ج) راند جو<br/>د) سفر جو</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

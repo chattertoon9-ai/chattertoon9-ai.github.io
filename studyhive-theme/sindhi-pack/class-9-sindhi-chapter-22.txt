@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>سنگاپور ۾ ست ڏينهن</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق الطاف شيخ جو سفرنامو آهي. هن ۾ سنگاپور جي ستن ڏينهن جي رهائش جو ذڪر آهي. سبق ٻڌائي ٿو ته محنت ۽ سٺي حيثيت ننڍي ملڪ کي به وڏو بڻائي سگهي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">ليکڪ پورٽ ڪلانگ کان سمنڊ رستي سنگاپور پهچي ٿو. رات جو شهر جون روشنيون ۽ پاڻيءَ ۾ جهازن جا عڪس خوبصورت منظر پيش ڪن ٿا. سنگاپور هڪ ننڍو ٻيٽ ملڪ آهي، پر پنهنجي جاگرافيائي حيثيت سبب دنيا جي واپار جو وڏو مرڪز آهي.</p>
+<p style="line-height:2;font-size:18px;">هر جهاز کي اتان گذرڻو پوي ٿو ۽ اها هڪ آزاد بندرگاهه آهي. اتي ڪيترين قومن جا ماڻهو رهن ٿا. سبق جو مرڪزي خيال اهو آهي ته محنت ۽ سٺي حيثيت ننڍي ملڪ کي به وڏو بڻائي سگهي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي سبق الطاف شيخ جو سفرنامو آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن ۾ سنگاپور جي ستن ڏينهن جي رهائش جو ذڪر آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ليکڪ پورٽ ڪلانگ کان سمنڊ رستي سنگاپور پهچي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سنگاپور ننڍو ٻيٽ ملڪ آهي، پر دنيا جي واپار جو وڏو مرڪز آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سنگاپور هڪ آزاد بندرگاهه آهي ۽ اتي ڪيترين قومن جا ماڻهو رهن ٿا.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">محنت ۽ سٺي حيثيت ننڍي ملڪ کي به وڏو بڻائي سگهي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: ”سنگاپور ۾ ست ڏينهن“ ڪنهن جو سفرنامو آهي؟</strong><br/>جواب: هي الطاف شيخ جو سفرنامو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: ليکڪ سنگاپور ڪيئن پهچي ٿو؟</strong><br/>جواب: ليکڪ پورٽ ڪلانگ کان سمنڊ رستي سنگاپور پهچي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: رات جو سنگاپور جو منظر ڪهڙو لڳي ٿو؟</strong><br/>جواب: رات جو شهر جون روشنيون ۽ پاڻيءَ ۾ جهازن جا عڪس خوبصورت منظر پيش ڪن ٿا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: سنگاپور واپار جو وڏو مرڪز ڇو آهي؟</strong><br/>جواب: سنگاپور پنهنجي جاگرافيائي حيثيت سبب دنيا جي واپار جو وڏو مرڪز آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: سنگاپور ۾ ڪير رهن ٿا؟</strong><br/>جواب: سنگاپور ۾ ڪيترين قومن جا ماڻهو رهن ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي سفرنامو ڪنهن لکيو آهي؟</strong><br/>الف) الطاف شيخ<br/>ب) هڪ راجا<br/>ج) هڪ پهلوان<br/>د) هڪ موچي</p>
+<p style="line-height:2;font-size:18px;"><strong>2. ليکڪ پورٽ ڪلانگ کان سنگاپور ڪهڙي رستي پهچي ٿو؟</strong><br/>الف) زمين رستي<br/>ب) سمنڊ رستي<br/>ج) هوا رستي<br/>د) ريل رستي</p>
+<p style="line-height:2;font-size:18px;"><strong>3. سنگاپور ڪهڙو ملڪ آهي؟</strong><br/>الف) وڏو جابلو ملڪ<br/>ب) ريگستاني ملڪ<br/>ج) ننڍو ٻيٽ ملڪ<br/>د) برف وارو ملڪ</p>
+<p style="line-height:2;font-size:18px;"><strong>4. سنگاپور ڪهڙي بندرگاهه آهي؟</strong><br/>الف) بند بندرگاهه<br/>ب) ننڍي بندرگاهه<br/>ج) پرائيويٽ بندرگاهه<br/>د) آزاد بندرگاهه</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق جو مرڪزي خيال ڪهڙو آهي؟</strong><br/>الف) محنت ۽ سٺي حيثيت ننڍي ملڪ کي به وڏو بڻائي سگهي ٿي<br/>ب) وڏو ملڪ ئي وڏو ٿي سگهي ٿو<br/>ج) سفر ڪرڻ ڏکيو آهي<br/>د) واپار بيڪار آهي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

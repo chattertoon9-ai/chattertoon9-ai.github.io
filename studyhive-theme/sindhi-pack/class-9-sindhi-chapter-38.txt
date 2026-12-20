@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>نياز همايوني</strong></p>
+<p style="line-height:2;font-size:18px;">نياز همايوني شڪارپور ضلعي جي ڳوٺ همايون شريف سان لاڳاپيل شاعر، عالم ۽ محقق هو. هن سبق ۾ وطن جي محبت بابت سندس گيت شامل آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">گيت ۾ شاعر چوي ٿو ته وطن هر شيءِ کان پيارو آهي. وطن جي ويراني به کيس باغ وانگر لڳي ٿي، درياهه ڳائين ٿا، فصل ۽ چانڊوڪي چمڪن ٿا.</p>
+<p style="line-height:2;font-size:18px;">هو وطن لاءِ قربانيءَ جي تياريءَ جو جذبو به ظاهر ڪري ٿو. اهڙي طرح گيت ٻڌائي ٿو ته پنهنجي ڌرتيءَ سان محبت انسان جي سڃاڻپ جو حصو آهي، ۽ ڌرتيءَ جي خوشحالي ماڻهن جي خوشي آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">نياز همايوني همايون شريف سان لاڳاپيل شاعر، عالم ۽ محقق هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سبق ۾ وطن جي محبت بابت سندس گيت شامل آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">شاعر لاءِ وطن هر شيءِ کان پيارو آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">وطن جي ويراني به کيس باغ وانگر لڳي ٿي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هو وطن لاءِ قربانيءَ جي تياريءَ جو جذبو ظاهر ڪري ٿو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">وطن سان محبت ۽ ان لاءِ قربانيءَ جو جذبو هر شهريءَ جو فرض آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: نياز همايوني ڪهڙي ڳوٺ سان لاڳاپيل هو؟</strong><br/>جواب: نياز همايوني شڪارپور ضلعي جي ڳوٺ همايون شريف سان لاڳاپيل هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هن سبق ۾ سندس ڪهڙي صنف شامل آهي ۽ ان جو موضوع ڇا آهي؟</strong><br/>جواب: هن سبق ۾ وطن جي محبت بابت سندس گيت شامل آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: شاعر لاءِ وطن ڪيترو پيارو آهي؟</strong><br/>جواب: شاعر چوي ٿو ته وطن هر شيءِ کان پيارو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: وطن جي ويراني شاعر کي ڪيئن لڳي ٿي؟</strong><br/>جواب: وطن جي ويراني به کيس باغ وانگر لڳي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: گيت ۾ شاعر ڪهڙي جذبي جو اظهار ڪري ٿو؟</strong><br/>جواب: هو وطن لاءِ قربانيءَ جي تياريءَ جو جذبو ظاهر ڪري ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. نياز همايوني ڪهڙي ضلعي سان لاڳاپيل هو؟</strong><br/>الف) بدين ضلعي سان<br/>ب) خيرپور ضلعي سان<br/>ج) شڪارپور ضلعي سان<br/>د) سجاول ضلعي سان</p>
+<p style="line-height:2;font-size:18px;"><strong>2. سبق ۾ شامل گيت جو موضوع ڇا آهي؟</strong><br/>الف) وقت ۽ جدائي<br/>ب) وطن جي محبت<br/>ج) خوشحالي<br/>د) خودداري</p>
+<p style="line-height:2;font-size:18px;"><strong>3. شاعر کي وطن جي ويراني ڪيئن لڳي ٿي؟</strong><br/>الف) باغ وانگر<br/>ب) درياهه وانگر<br/>ج) جبل وانگر<br/>د) رڻ وانگر</p>
+<p style="line-height:2;font-size:18px;"><strong>4. گيت موجب درياهه ڇا ڪن ٿا؟</strong><br/>الف) سڪي وڃن ٿا<br/>ب) ڳائين ٿا<br/>ج) لڪي وڃن ٿا<br/>د) بيهي رهن ٿا</p>
+<p style="line-height:2;font-size:18px;"><strong>5. ڌرتيءَ جي خوشحالي ڪنهن جي خوشي آهي؟</strong><br/>الف) رڳو شاعر جي<br/>ب) ماڻهن جي<br/>ج) رڳو فصلن جي<br/>د) رڳو چانڊوڪيءَ جي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ج، 2-ب، 3-الف، 4-ب، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

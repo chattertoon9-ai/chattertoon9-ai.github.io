@@ -1,0 +1,29 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>حضرت امام جعفر صادق رضه</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق حضرت امام جعفر صادق رضه جي علمي ۽ اخلاقي زندگيءَ بابت آهي. هو مديني منوره ۾ ڄاوا ۽ اتي ئي علم سيکاريندا رهيا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">وڏا وڏا عالم ۽ امام سندن شاگردن مان هئا. سندن سچائيءَ جي ڪري کين ”صادق“ چيو ويندو آهي.</p>
+<p style="line-height:2;font-size:18px;">هو علم سان گڏ سٺي اخلاق، نرمي ۽ انسانن سان ڀلائيءَ تي زور ڏيندا هئا. اهڙي طرح سبق ٻڌائي ٿو ته علم سان گڏ سچائي ۽ سٺو اخلاق ئي اصل وڏائي آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">حضرت امام جعفر صادق رضه مديني منوره ۾ ڄاوا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هو اتي ئي علم سيکاريندا رهيا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">وڏا عالم ۽ امام سندن شاگرد هئا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سچائيءَ ڪري ”صادق“ سڏيا ويا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هو سٺي اخلاق، نرمي ۽ ڀلائيءَ تي زور ڏيندا هئا.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">علم سان گڏ سچائي ۽ سٺو اخلاق ئي اصل وڏائي آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: حضرت امام جعفر صادق رضه ڪٿي ڄاوا؟</strong><br/>جواب: هو مديني منوره ۾ ڄاوا ۽ اتي ئي علم سيکاريندا رهيا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: سندن شاگرد ڪير هئا؟</strong><br/>جواب: وڏا وڏا عالم ۽ امام سندن شاگردن مان هئا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: کين ”صادق“ ڇو چيو ويندو آهي؟</strong><br/>جواب: سندن سچائيءَ جي ڪري کين ”صادق“ چيو ويندو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: هو علم سان گڏ ڪهڙين ڳالهين تي زور ڏيندا هئا؟</strong><br/>جواب: هو علم سان گڏ سٺي اخلاق، نرمي ۽ انسانن سان ڀلائيءَ تي زور ڏيندا هئا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. حضرت امام جعفر صادق رضه ڪٿي ڄاوا؟</strong><br/>الف) مديني منوره ۾<br/>ب) ايران ۾<br/>ج) شام ۾<br/>د) يمن ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>2. هو ڪٿي علم سيکاريندا رهيا؟</strong><br/>الف) ڪنهن ٻئي شهر ۾<br/>ب) مديني منوره ۾<br/>ج) ڳوٺ ۾<br/>د) سفر دوران</p>
+<p style="line-height:2;font-size:18px;"><strong>3. کين ”صادق“ ڇو چيو ويندو آهي؟</strong><br/>الف) علم جي ڪري<br/>ب) سچائيءَ جي ڪري<br/>ج) نرميءَ جي ڪري<br/>د) خدمت جي ڪري</p>
+<p style="line-height:2;font-size:18px;"><strong>4. سندن شاگردن مان ڪير هئا؟</strong><br/>الف) رڳو ٻار<br/>ب) وڏا عالم ۽ امام<br/>ج) رڳو واپاري<br/>د) رڳو هاري</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق موجب اصل وڏائي ڇا آهي؟</strong><br/>الف) رڳو علم<br/>ب) علم سان گڏ سچائي ۽ سٺو اخلاق<br/>ج) رڳو شهرت<br/>د) رڳو دولت</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ب، 4-ب، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

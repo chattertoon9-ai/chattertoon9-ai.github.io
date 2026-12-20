@@ -1,0 +1,28 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>مولانا دين محمد وفائي رحه</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق مولانا دين محمد وفائي رحه جي زندگي ۽ خدمتن بابت آهي. هو عالم، اديب ۽ صحافي هئا ۽ سنڌي ٻوليءَ ۽ ادب جي خدمت ڪيائون.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">سندن لکڻين ۽ تقريرن جو مرڪزي پيغام توحيد، سچائي ۽ قوم جي سجاڳي هو.</p>
+<p style="line-height:2;font-size:18px;">سبق ٻڌائي ٿو ته علم ۽ قلم سان به قوم جي وڏي خدمت ڪري سگهجي ٿي. علم ۽ قلم قوم جي سجاڳيءَ جا وڏا وسيلا آهن.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">مولانا دين محمد وفائي رحه عالم، اديب ۽ صحافي هئا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن سنڌي ٻولي ۽ ادب جي خدمت ڪئي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سندن پيغام توحيد، سچائي ۽ سجاڳي هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">علم ۽ قلم سان قوم جي وڏي خدمت ڪري سگهجي ٿي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">علم ۽ قلم قوم جي سجاڳيءَ جا وڏا وسيلا آهن.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: مولانا دين محمد وفائي رحه ڪير هئا؟</strong><br/>جواب: هو عالم، اديب ۽ صحافي هئا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هن ڪهڙي خدمت ڪئي؟</strong><br/>جواب: هن سنڌي ٻوليءَ ۽ ادب جي خدمت ڪئي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: سندن لکڻين ۽ تقريرن جو مرڪزي پيغام ڇا هو؟</strong><br/>جواب: سندن لکڻين ۽ تقريرن جو مرڪزي پيغام توحيد، سچائي ۽ قوم جي سجاڳي هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: سبق مان ڪهڙو سبق ملي ٿو؟</strong><br/>جواب: علم ۽ قلم سان به قوم جي وڏي خدمت ڪري سگهجي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. مولانا دين محمد وفائي رحه ڪير هئا؟</strong><br/>الف) عالم، اديب ۽ صحافي<br/>ب) رڳو شاعر<br/>ج) رڳو استاد<br/>د) رڳو واپاري</p>
+<p style="line-height:2;font-size:18px;"><strong>2. هن ڪهڙي ٻوليءَ ۽ ادب جي خدمت ڪئي؟</strong><br/>الف) اردوءَ جي<br/>ب) سنڌي ٻوليءَ ۽ ادب جي<br/>ج) انگريزيءَ جي<br/>د) فارسيءَ جي</p>
+<p style="line-height:2;font-size:18px;"><strong>3. سندن پيغام ۾ ڪهڙيون ڳالهيون شامل هيون؟</strong><br/>الف) توحيد، سچائي ۽ سجاڳي<br/>ب) دولت ۽ شهرت<br/>ج) آرام ۽ جذبو<br/>د) خاموشي ۽ انتظار</p>
+<p style="line-height:2;font-size:18px;"><strong>4. قوم جي سجاڳيءَ جا وڏا وسيلا ڪهڙا آهن؟</strong><br/>الف) علم ۽ قلم<br/>ب) دولت ۽ طاقت<br/>ج) شهرت ۽ عهدو<br/>د) سفر ۽ آرام</p>
+<p style="line-height:2;font-size:18px;"><strong>5. علم ۽ قلم سان ڇا ڪري سگهجي ٿو؟</strong><br/>الف) رڳو لکي سگهجي ٿو<br/>ب) قوم جي وڏي خدمت ڪري سگهجي ٿي<br/>ج) رڳو پڙهي سگهجي ٿو<br/>د) ڪجهه به نه</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-الف، 4-الف، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>سچائي</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق مرزا قليچ بيگ جو مضمون آهي، جنهن ۾ سچائيءَ جي اهميت بيان ڪئي وئي آهي. سبق ۾ سچي ۽ ڪوڙي ماڻهوءَ جو فرق سمجهايو ويو آهي. ان جو پيغام آهي ته زندگي سچائيءَ سان گذارڻ گهرجي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">سچو ماڻهو عزت، ايمان، دل جو سڪون ۽ بهادري ماڻي ٿو، ڇاڪاڻ ته سندس دل ۽ زبان هڪ هوندا آهن. هو ڳالهائڻ کان اڳ سوچي ٿو، دوستن کي سچي صلاح ڏئي ٿو ۽ واعدو پورو ڪري ٿو. اهڙي ماڻهوءَ جي ڳالهه تي ڀروسو ڪري سگهجي ٿو.</p>
+<p style="line-height:2;font-size:18px;">ان جي ابتڙ ڪوڙي ماڻهوءَ جي دل ۽ زبان ۾ فرق هوندو آهي. سندس ڪوڙ ڪجهه وقت لڪي سگهي ٿو، پر آخر ۾ ظاهر ٿي وڃي ٿو ۽ کيس شرمندگي ملي ٿي. تنهن ڪري سبق جو پيغام آهي ته زندگي سچائيءَ سان گذارڻ گهرجي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي سبق مرزا قليچ بيگ جو مضمون آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سچو ماڻهو عزت، ايمان، دل جو سڪون ۽ بهادري ماڻي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سچي ماڻهوءَ جي دل ۽ زبان هڪ هوندا آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سچو ماڻهو ڳالهائڻ کان اڳ سوچي ٿو، سچي صلاح ڏئي ٿو ۽ واعدو پورو ڪري ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڪوڙ آخر ۾ ظاهر ٿي وڃي ٿو ۽ ڪوڙي کي شرمندگي ملي ٿي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سبق جو مرڪزي خيال اهو آهي ته زندگي سچائيءَ سان گذارڻ گهرجي، ڇاڪاڻ ته سچ عزت ۽ سڪون ڏئي ٿو ۽ ڪوڙ آخر ۾ شرمندگي آڻي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي سبق ڪنهن جو مضمون آهي ۽ ان ۾ ڇا بيان ڪيو ويو آهي؟</strong><br/>جواب: هي مرزا قليچ بيگ جو مضمون آهي، جنهن ۾ سچائيءَ جي اهميت بيان ڪئي وئي آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: سچو ماڻهو ڇا ماڻي ٿو؟</strong><br/>جواب: سچو ماڻهو عزت، ايمان، دل جو سڪون ۽ بهادري ماڻي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: سچي ماڻهوءَ جون عادتون ڪهڙيون آهن؟</strong><br/>جواب: هو ڳالهائڻ کان اڳ سوچي ٿو، دوستن کي سچي صلاح ڏئي ٿو ۽ واعدو پورو ڪري ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: ڪوڙي ماڻهوءَ جي دل ۽ زبان ۾ ڇا هوندو آهي؟</strong><br/>جواب: ڪوڙي ماڻهوءَ جي دل ۽ زبان ۾ فرق هوندو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: ڪوڙ جو آخر ۾ ڇا نتيجو نڪري ٿو؟</strong><br/>جواب: ڪوڙ ڪجهه وقت لڪي سگهي ٿو، پر آخر ۾ ظاهر ٿي وڃي ٿو ۽ ڪوڙي کي شرمندگي ملي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي مضمون ڪنهن جو آهي؟</strong><br/>الف) هڪ دوست جو<br/>ب) مرزا قليچ بيگ جو<br/>ج) ڪوڙي ماڻهوءَ جو<br/>د) نامعلوم ماڻهوءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. سچي ماڻهوءَ جي دل ۽ زبان ڪيئن هوندا آهن؟</strong><br/>الف) ٻئي الڳ<br/>ب) ٻئي خاموش<br/>ج) هڪ<br/>د) ٻئي بدلجندڙ</p>
+<p style="line-height:2;font-size:18px;"><strong>3. سچو ماڻهو ڳالهائڻ کان اڳ ڇا ڪري ٿو؟</strong><br/>الف) سوچي ٿو<br/>ب) ڪوڙ ڳالهائي ٿو<br/>ج) واعدو ٽوڙي ٿو<br/>د) صلاح لڪائي ٿو</p>
+<p style="line-height:2;font-size:18px;"><strong>4. ڪوڙ آخر ۾ ڇا ٿئي ٿو؟</strong><br/>الف) هميشه لڪي رهي ٿو<br/>ب) عزت ڏئي ٿو<br/>ج) سڪون ڏئي ٿو<br/>د) ظاهر ٿي وڃي ٿو</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق جو پيغام ڇا آهي؟</strong><br/>الف) زندگي ڪوڙ سان گذارجي<br/>ب) زندگي سچائيءَ سان گذارڻ گهرجي<br/>ج) واعدو پورو نه ڪجي<br/>د) دوستن کي غلط صلاح ڏجي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-ج، 3-الف، 4-د، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

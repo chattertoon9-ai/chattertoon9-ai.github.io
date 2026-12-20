@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>تنوير عباسي</strong></p>
+<p style="line-height:2;font-size:18px;">تنوير عباسي خيرپور ضلعي جي سوبهوديري سان لاڳاپيل جديد سنڌي شاعر ۽ محقق هو. هن شاهه لطيف ۽ سچل سرمست جي ڪلام تي به تحقيق ڪئي. هن سبق ۾ انسان جي عظمت بابت سندس گيت شامل آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">گيت ۾ شاعر چوي ٿو ته هر انسان قيمتي آهي؛ هر ماڻهو موتيءَ وانگر آهي، هر دل ۾ هيرن جي کاڻ لڪل آهي ۽ هر چهرو چنڊ وانگر چمڪي ٿو.</p>
+<p style="line-height:2;font-size:18px;">ڪنهن کي به ٻاهرين صورت، رنگ يا ڪپڙن مان نه پرکڻ گهرجي، ڇاڪاڻ ته انسان جي اصل قيمت سندس دل، ڪردار ۽ اندر جي خوبين ۾ آهي. ٻاهرين ڏيک مان ماڻهوءَ جو فيصلو ڪرڻ غلط آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">تنوير عباسي سوبهوديري سان لاڳاپيل جديد سنڌي شاعر ۽ محقق هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن شاهه لطيف ۽ سچل سرمست جي ڪلام تي تحقيق ڪئي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">گيت جو موضوع انسان جي عظمت آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هر ماڻهو موتيءَ وانگر قيمتي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">اصل قيمت صورت ۾ نه، دل ۽ ڪردار ۾ آهي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">هر انسان عزت جي لائق آهي؛ اصل قيمت صورت ۾ نه، دل ۽ ڪردار ۾ آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: تنوير عباسي ڪهڙي هنڌ سان لاڳاپيل هو؟</strong><br/>جواب: تنوير عباسي خيرپور ضلعي جي سوبهوديري سان لاڳاپيل هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هن ڪنهن جي ڪلام تي تحقيق ڪئي؟</strong><br/>جواب: هن شاهه لطيف ۽ سچل سرمست جي ڪلام تي تحقيق ڪئي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: گيت جو موضوع ڇا آهي؟</strong><br/>جواب: گيت جو موضوع انسان جي عظمت آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: شاعر هر ماڻهوءَ کي ڪهڙي شيءِ سان ڀيٽي ٿو؟</strong><br/>جواب: شاعر چوي ٿو ته هر ماڻهو موتيءَ وانگر آهي ۽ هر دل ۾ هيرن جي کاڻ لڪل آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: انسان جي اصل قيمت ڪٿي آهي؟</strong><br/>جواب: انسان جي اصل قيمت سندس دل، ڪردار ۽ اندر جي خوبين ۾ آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. تنوير عباسي ڪهڙي ضلعي سان لاڳاپيل هو؟</strong><br/>الف) بدين ضلعي سان<br/>ب) خيرپور ضلعي سان<br/>ج) سجاول ضلعي سان<br/>د) شڪارپور ضلعي سان</p>
+<p style="line-height:2;font-size:18px;"><strong>2. هن ڪنهن جي ڪلام تي تحقيق ڪئي؟</strong><br/>الف) رڳو پنهنجي ڪلام تي<br/>ب) شاهه لطيف ۽ سچل سرمست جي ڪلام تي<br/>ج) ڪنهن به ڪلام تي نه<br/>د) رڳو گيتن تي</p>
+<p style="line-height:2;font-size:18px;"><strong>3. گيت موجب هر ماڻهو ڪهڙي شيءِ وانگر آهي؟</strong><br/>الف) پٿر وانگر<br/>ب) موتيءَ وانگر<br/>ج) وڻ وانگر<br/>د) درياهه وانگر</p>
+<p style="line-height:2;font-size:18px;"><strong>4. هر دل ۾ ڇا لڪل آهي؟</strong><br/>الف) هيرن جي کاڻ<br/>ب) خوف<br/>ج) غفلت<br/>د) ويراني</p>
+<p style="line-height:2;font-size:18px;"><strong>5. ماڻهوءَ کي ڪهڙي ڳالهه مان نه پرکڻ گهرجي؟</strong><br/>الف) دل مان<br/>ب) ڪردار مان<br/>ج) ٻاهرين صورت، رنگ يا ڪپڙن مان<br/>د) اندر جي خوبين مان</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-ب، 3-ب، 4-الف، 5-ج</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

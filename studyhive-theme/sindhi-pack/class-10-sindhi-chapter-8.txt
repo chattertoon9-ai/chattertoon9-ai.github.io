@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>هنر دولت آهي</strong></p>
+<p style="line-height:2;font-size:18px;">هن سبق جو مرڪزي خيال آهي ته هنر ئي اصل دولت آهي. پئسو ختم ٿي سگهي ٿو، پر سکيل هنر سڄي عمر ڪم اچي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">سکيل هنر انسان کي روزگار ۽ خودداري ڏئي ٿو. سبق شاگردن کي ڪو نه ڪو هنر سکڻ جي ترغيب ڏئي ٿو.</p>
+<p style="line-height:2;font-size:18px;">هنرمند ماڻهو ٻين جو محتاج نه رهندو آهي، ڇاڪاڻ ته هنر اهڙي دولت آهي جيڪا ڪڏهن ختم نٿي ٿئي. تنهن ڪري هر شاگرد کي هنر سکڻ گهرجي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هنر ئي اصل دولت آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">پئسو ختم ٿي سگهي ٿو، هنر نه.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هنر روزگار ۽ خودداري ڏئي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هنرمند ماڻهو ٻين جو محتاج نه رهندو آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هر شاگرد کي ڪو نه ڪو هنر سکڻ گهرجي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">هنر اهڙي دولت آهي جيڪا ڪڏهن ختم نٿي ٿئي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: سبق جو مرڪزي خيال ڇا آهي؟</strong><br/>جواب: سبق جو مرڪزي خيال آهي ته هنر ئي اصل دولت آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: پئسي ۽ هنر ۾ ڪهڙو فرق آهي؟</strong><br/>جواب: پئسو ختم ٿي سگهي ٿو، پر سکيل هنر سڄي عمر ڪم اچي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: هنر انسان کي ڇا ڏئي ٿو؟</strong><br/>جواب: هنر انسان کي روزگار ۽ خودداري ڏئي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: هنرمند ماڻهو ڪيئن هوندو آهي؟</strong><br/>جواب: هنرمند ماڻهو ٻين جو محتاج نه رهندو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: سبق شاگردن کي ڪهڙي ترغيب ڏئي ٿو؟</strong><br/>جواب: سبق شاگردن کي ڪو نه ڪو هنر سکڻ جي ترغيب ڏئي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. سبق موجب اصل دولت ڇا آهي؟</strong><br/>الف) پئسو<br/>ب) هنر<br/>ج) شهرت<br/>د) عهدو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. ڪهڙي شيءِ ختم ٿي سگهي ٿي؟</strong><br/>الف) هنر<br/>ب) پئسو<br/>ج) خودداري<br/>د) روزگار جو هنر</p>
+<p style="line-height:2;font-size:18px;"><strong>3. هنر انسان کي ڇا ڏئي ٿو؟</strong><br/>الف) روزگار ۽ خودداري<br/>ب) محتاجي<br/>ج) غفلت<br/>د) خوف</p>
+<p style="line-height:2;font-size:18px;"><strong>4. هنرمند ماڻهو ڪنهن جو محتاج نه رهندو آهي؟</strong><br/>الف) پنهنجو<br/>ب) ٻين جو<br/>ج) هنر جو<br/>د) ڪم جو</p>
+<p style="line-height:2;font-size:18px;"><strong>5. هر شاگرد کي ڇا ڪرڻ گهرجي؟</strong><br/>الف) رڳو انتظار<br/>ب) ڪو نه ڪو هنر سکڻ<br/>ج) رڳو پئسو گڏ ڪرڻ<br/>د) ڪجهه به نه</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-ب، 3-الف، 4-ب، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

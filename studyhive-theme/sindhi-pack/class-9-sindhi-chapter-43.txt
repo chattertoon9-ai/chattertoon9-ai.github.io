@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>ساوڻ فقير (لوڪ شاعري)</strong></p>
+<p style="line-height:2;font-size:18px;">ساوڻ فقير بدين ضلعي سان لاڳاپيل سنڌ جو مشهور لوڪ شاعر هو. سندس تڙ بيت محفلن ۾ ڳايا ويندا هئا. هن سبق ۾ مورڙي بابت سندس تڙ بيت شامل آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">بيت ۾ هڪ عام ماڻهو مورڙي جي بهادريءَ جي ڪهاڻي بيان ٿئي ٿي، جيڪو ڪلاچيءَ جي ڪناري تي رهندڙ وڏي ماڻهو کائيندڙ مڇيءَ جو مقابلو ڪري ٿو ۽ پنهنجي ڳوٺ کي بچائي ٿو.</p>
+<p style="line-height:2;font-size:18px;">ڪهاڻي ٻڌائي ٿي ته بهادري ۽ سمجهه سان عام ماڻهو به وڏي خطري کي منهن ڏئي سگهي ٿو ۽ پنهنجن ماڻهن جي حفاظت ڪري سگهي ٿو. لوڪ ڪهاڻيون قوم جي ياد ۽ سڃاڻپ کي زنده رکن ٿيون.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ساوڻ فقير بدين ضلعي سان لاڳاپيل مشهور لوڪ شاعر هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سندس تڙ بيت محفلن ۾ ڳايا ويندا هئا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">بيت ۾ مورڙي جي بهادريءَ جي ڪهاڻي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">مورڙو وڏي ماڻهو کائيندڙ مڇيءَ جو مقابلو ڪري ڳوٺ بچائي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">لوڪ ڪهاڻيون قوم جي ياد ۽ سڃاڻپ کي زنده رکن ٿيون.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">بهادري ۽ حوصلو عام ماڻهوءَ کي به وڏي خطري آڏو ڪامياب ڪري ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: ساوڻ فقير ڪير هو؟</strong><br/>جواب: ساوڻ فقير بدين ضلعي سان لاڳاپيل سنڌ جو مشهور لوڪ شاعر هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: سندس تڙ بيت ڪٿي ڳايا ويندا هئا؟</strong><br/>جواب: سندس تڙ بيت محفلن ۾ ڳايا ويندا هئا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: هن سبق ۾ ڪنهن بابت تڙ بيت شامل آهي؟</strong><br/>جواب: هن سبق ۾ مورڙي بابت سندس تڙ بيت شامل آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: مورڙي ڪنهن جو مقابلو ڪيو؟</strong><br/>جواب: مورڙي ڪلاچيءَ جي ڪناري تي رهندڙ وڏي ماڻهو کائيندڙ مڇيءَ جو مقابلو ڪيو ۽ پنهنجي ڳوٺ کي بچايو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: ڪهاڻي مان ڪهڙو سبق ملي ٿو؟</strong><br/>جواب: بهادري ۽ سمجهه سان عام ماڻهو به وڏي خطري کي منهن ڏئي سگهي ٿو ۽ پنهنجن ماڻهن جي حفاظت ڪري سگهي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. ساوڻ فقير ڪهڙي ضلعي سان لاڳاپيل هو؟</strong><br/>الف) سجاول ضلعي سان<br/>ب) بدين ضلعي سان<br/>ج) خيرپور ضلعي سان<br/>د) شڪارپور ضلعي سان</p>
+<p style="line-height:2;font-size:18px;"><strong>2. ساوڻ فقير ڪهڙي قسم جو شاعر هو؟</strong><br/>الف) لوڪ شاعر<br/>ب) رڳو غزل جو شاعر<br/>ج) رڳو گيت جو شاعر<br/>د) رڳو ڪافيءَ جو شاعر</p>
+<p style="line-height:2;font-size:18px;"><strong>3. تڙ بيت ڪٿي ڳايا ويندا هئا؟</strong><br/>الف) اسڪول ۾<br/>ب) محفلن ۾<br/>ج) بازار ۾<br/>د) درياهه تي</p>
+<p style="line-height:2;font-size:18px;"><strong>4. مورڙي ڪنهن جو مقابلو ڪيو؟</strong><br/>الف) وڏي مڇيءَ جو<br/>ب) جبل جو<br/>ج) درياهه جو<br/>د) ويرانيءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>5. مورڙو ڪهڙي ڳالهه جو نشان آهي؟</strong><br/>الف) غفلت جو<br/>ب) بهادري ۽ قربانيءَ جو<br/>ج) خوف جو<br/>د) جدائيءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-الف، 3-ب، 4-الف، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

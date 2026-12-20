@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>شمشير الحيدري</strong></p>
+<p style="line-height:2;font-size:18px;">شمشير الحيدري بدين ضلعي سان لاڳاپيل شاعر، ليکڪ، صحافي ۽ ڊراما نويس هو. هن سبق ۾ سندس غزل شامل آهي، جنهن جو موضوع وقت ۽ جدائي آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">غزل ۾ شاعر زندگيءَ کي سفر سان ڀيٽي ٿو. رهنما، محبوب، جواني ۽ دوست سڀ گذري وڃن ٿا ۽ آخر ۾ رڳو يادون رهجي وڃن ٿيون. منزل ملي به وڃي ته وقت واپس نٿو اچي.</p>
+<p style="line-height:2;font-size:18px;">تنهن ڪري شاعر سيکاري ٿو ته وقت، دوستن ۽ زندگيءَ جي مقصد جي قدر ڪرڻ گهرجي، ڇاڪاڻ ته گذريل گهڙي واپس نٿي اچي. يادون انسان جي زندگيءَ جو سرمايو آهن.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">شمشير الحيدري بدين ضلعي سان لاڳاپيل شاعر، ليکڪ، صحافي ۽ ڊراما نويس هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">غزل جو موضوع وقت ۽ جدائي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">شاعر زندگيءَ کي سفر سان ڀيٽي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">آخر ۾ رڳو يادون رهجي وڃن ٿيون.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">گذريل گهڙي واپس نٿي اچي، تنهن ڪري وقت جي قدر ڪرڻ گهرجي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">وقت گذري وڃي ٿو ۽ رڳو يادون رهن ٿيون؛ تنهن ڪري وقت ۽ ساٿين جي قدر ڪرڻ گهرجي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: شمشير الحيدري ڪهڙي ضلعي سان لاڳاپيل هو؟</strong><br/>جواب: شمشير الحيدري بدين ضلعي سان لاڳاپيل هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هو ڪهڙن شعبن سان لاڳاپيل هو؟</strong><br/>جواب: هو شاعر، ليکڪ، صحافي ۽ ڊراما نويس هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: غزل جو موضوع ڇا آهي؟</strong><br/>جواب: غزل جو موضوع وقت ۽ جدائي آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: شاعر زندگيءَ کي ڪنهن سان ڀيٽي ٿو؟</strong><br/>جواب: شاعر زندگيءَ کي سفر سان ڀيٽي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: آخر ۾ ڇا رهجي وڃي ٿو؟</strong><br/>جواب: رهنما، محبوب، جواني ۽ دوست سڀ گذري وڃن ٿا ۽ آخر ۾ رڳو يادون رهجي وڃن ٿيون.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. شمشير الحيدري ڪهڙي ضلعي سان لاڳاپيل هو؟</strong><br/>الف) شڪارپور ضلعي سان<br/>ب) بدين ضلعي سان<br/>ج) خيرپور ضلعي سان<br/>د) سجاول ضلعي سان</p>
+<p style="line-height:2;font-size:18px;"><strong>2. غزل جو موضوع ڇا آهي؟</strong><br/>الف) وطن جي محبت<br/>ب) خوشحالي<br/>ج) وقت ۽ جدائي<br/>د) سچائيءَ جو انعام</p>
+<p style="line-height:2;font-size:18px;"><strong>3. شاعر زندگيءَ کي ڪنهن سان ڀيٽي ٿو؟</strong><br/>الف) باغ سان<br/>ب) سفر سان<br/>ج) درياهه سان<br/>د) جبل سان</p>
+<p style="line-height:2;font-size:18px;"><strong>4. منزل ملي وڃڻ کان پوءِ به ڇا واپس نٿو اچي؟</strong><br/>الف) يادون<br/>ب) وقت<br/>ج) دوست<br/>د) جوانيءَ جو نالو</p>
+<p style="line-height:2;font-size:18px;"><strong>5. يادون انسان جي زندگيءَ جو ڇا آهن؟</strong><br/>الف) بار<br/>ب) سرمايو<br/>ج) رڪاوٽ<br/>د) خوف</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-ج، 3-ب، 4-ب، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

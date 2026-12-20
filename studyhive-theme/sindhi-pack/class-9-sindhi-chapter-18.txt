@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>سورٺ ۽ راءِ ڏياچ</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق سنڌ جي مشهور لوڪ ڪهاڻي سورٺ ۽ راءِ ڏياچ تي ٻڌل آهي. هن ڪهاڻيءَ کي شاهه لطيف سر سورٺ ۾ ڳايو آهي. ڪهاڻيءَ ۾ واعدي جي پابندي، سخاوت ۽ قربانيءَ جو وڏو سبق ملي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">جوناڳڙهه جو راجا راءِ ڏياچ بي اولاد هو. هڪ فقير کيس دعا ڪئي، پر گڏوگڏ خبردار به ڪيو ته ٻار پنهنجو سر ڏيندو. ٻيجل ۽ سورٺ صندوقن ۾ درياهه ۾ وهيا ۽ ڌار ڌار گهرن ۾ وڏا ٿيا. وڏي ٿيڻ کان پوءِ سورٺ راءِ ڏياچ سان پرڻي.</p>
+<p style="line-height:2;font-size:18px;">ٻيجل پنهنجي ساز سان راجا کي موهي وڌو ۽ انعام ۾ سندس سر گهريو. راجا پنهنجو واعدو نڀائي سر ڏئي ڇڏيو. اهڙي طرح هي ڪهاڻي واعدي جي پابندي، سخاوت ۽ قربانيءَ جو سبق ڏئي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي ڪهاڻي شاهه لطيف سر سورٺ ۾ ڳائي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">راءِ ڏياچ جوناڳڙهه جو راجا هو ۽ بي اولاد هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ٻيجل ۽ سورٺ صندوقن ۾ درياهه ۾ وهيا ۽ ڌار ڌار گهرن ۾ وڏا ٿيا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سورٺ راءِ ڏياچ سان پرڻي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ٻيجل انعام ۾ راجا جو سر گهريو ۽ راجا واعدو نڀائي سر ڏئي ڇڏيو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">واعدي جي پابندي، سخاوت ۽ قرباني انسان کي وڏو بڻائي ٿي، جيئن راءِ ڏياچ پنهنجو واعدو نڀائي ڏيکاريو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي ڪهاڻي ڪهڙي سر ۾ ڳايل آهي؟</strong><br/>جواب: هي ڪهاڻي شاهه لطيف سر سورٺ ۾ ڳائي آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: راءِ ڏياچ ڪٿي جو راجا هو؟</strong><br/>جواب: راءِ ڏياچ جوناڳڙهه جو راجا هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: فقير راجا کي دعا سان گڏ ڪهڙي خبرداري ڪئي؟</strong><br/>جواب: فقير خبردار ڪيو ته ٻار پنهنجو سر ڏيندو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: ٻيجل ۽ سورٺ ڪيئن وڏا ٿيا؟</strong><br/>جواب: ٻيجل ۽ سورٺ صندوقن ۾ درياهه ۾ وهيا ۽ ڌار ڌار گهرن ۾ وڏا ٿيا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: ٻيجل انعام ۾ ڇا گهريو ۽ راجا ڇا ڪيو؟</strong><br/>جواب: ٻيجل انعام ۾ راجا جو سر گهريو ۽ راجا واعدو نڀائي سر ڏئي ڇڏيو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. سورٺ ۽ راءِ ڏياچ جي ڪهاڻي ڪهڙي سر ۾ ڳايل آهي؟</strong><br/>الف) سر سورٺ<br/>ب) ڪو ٻيو سر<br/>ج) هڪ نظم<br/>د) هڪ غزل</p>
+<p style="line-height:2;font-size:18px;"><strong>2. راءِ ڏياچ ڪٿي جو راجا هو؟</strong><br/>الف) هڪ ڳوٺ<br/>ب) جوناڳڙهه<br/>ج) هڪ ٻيٽ<br/>د) هڪ ٻيو شهر</p>
+<p style="line-height:2;font-size:18px;"><strong>3. ٻيجل ۽ سورٺ صندوقن ۾ ڪٿي وهيا؟</strong><br/>الف) سمنڊ ۾<br/>ب) ڍنڍ ۾<br/>ج) درياهه ۾<br/>د) واهه ۾</p>
+<p style="line-height:2;font-size:18px;"><strong>4. سورٺ ڪنهن سان پرڻي؟</strong><br/>الف) ٻيجل سان<br/>ب) فقير سان<br/>ج) هڪ واپاريءَ سان<br/>د) راءِ ڏياچ سان</p>
+<p style="line-height:2;font-size:18px;"><strong>5. ڪهاڻيءَ جو مکيه سبق ڪهڙو آهي؟</strong><br/>الف) واعدي جي پابندي، سخاوت ۽ قرباني<br/>ب) دولت گڏ ڪرڻ<br/>ج) سفر ڪرڻ<br/>د) واپار ڪرڻ</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

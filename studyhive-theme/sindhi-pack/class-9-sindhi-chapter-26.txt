@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>ميان سرفراز ڪلهوڙو</strong></p>
+<p style="line-height:2;font-size:18px;">ميان سرفراز ڪلهوڙو ڪلهوڙا دور جو حاڪم ۽ شاعر هو. هو ميان غلام شاهه ڪلهوڙي جو فرزند هو. هن سبق ۾ سندس مدح جا چونڊ بند شامل آهن، جيڪي هن قيد جي ڏينهن ۾ لکيا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">مدح ۾ شاعر الله ۽ رسول ﷺ جي تعريف ڪري ٿو. هو پنهنجي بيوسي ۽ ڪمزوريءَ جو اعتراف ڪري ٿو ۽ رحمت ۽ نجات جي دعا گهري ٿو. حاڪم هوندي به هو پاڻ کي الله آڏو محتاج سمجهي ٿو.</p>
+<p style="line-height:2;font-size:18px;">اهڙي طرح هي ڪلام ٻڌائي ٿو ته طاقت ۽ حڪومت عارضي آهي. اصل سهارو رڳو الله جي رحمت آهي، تنهن ڪري دنيا جي طاقت تي ڀروسو ڪرڻ بدران الله تي ڀروسو ڪرڻ گهرجي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ميان سرفراز ڪلهوڙو ڪلهوڙا دور جو حاڪم ۽ شاعر هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هو ميان غلام شاهه ڪلهوڙي جو فرزند هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن سبق ۾ قيد جي ڏينهن ۾ لکيل مدح جا بند شامل آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">مدح تعريف واري شاعريءَ کي چئبو آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">طاقت ۽ حڪومت عارضي آهي، اصل سهارو الله جي رحمت آهي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">انسان ڪيترو به طاقتور هجي، الله آڏو بيوس آهي؛ نجات عاجزي ۽ دعا سان ملي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: ميان سرفراز ڪلهوڙو ڪير هو؟</strong><br/>جواب: ميان سرفراز ڪلهوڙو ڪلهوڙا دور جو حاڪم ۽ شاعر هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هو ڪنهن جو فرزند هو؟</strong><br/>جواب: هو ميان غلام شاهه ڪلهوڙي جو فرزند هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: هن سبق ۾ شامل مدح ڪڏهن لکي وئي؟</strong><br/>جواب: هي مدح هن قيد جي ڏينهن ۾ لکي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: مدح ڇا کي چئبو آهي؟</strong><br/>جواب: مدح تعريف واري شاعريءَ کي چئبو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: شاعر دعا ۾ ڇا گهري ٿو؟</strong><br/>جواب: شاعر رحمت ۽ نجات جي دعا گهري ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. ميان سرفراز ڪلهوڙو ڪهڙي دور جو حاڪم هو؟</strong><br/>الف) ڪلهوڙا دور جو<br/>ب) اڄ جي دور جو<br/>ج) ڪنهن به دور جو نه<br/>د) راند جي دور جو</p>
+<p style="line-height:2;font-size:18px;"><strong>2. هو ڪنهن جو فرزند هو؟</strong><br/>الف) هڪ واپاريءَ جو<br/>ب) ميان غلام شاهه ڪلهوڙي جو<br/>ج) هڪ هاريءَ جو<br/>د) هڪ موچيءَ جو</p>
+<p style="line-height:2;font-size:18px;"><strong>3. مدح ڪهڙي شاعري آهي؟</strong><br/>الف) مزاحيه شاعري<br/>ب) سفر واري شاعري<br/>ج) تعريف واري شاعري<br/>د) راند واري شاعري</p>
+<p style="line-height:2;font-size:18px;"><strong>4. قيد جي حالت شاعر کي ڪيڏانهن وٺي وڃي ٿي؟</strong><br/>الف) واپار ڏانهن<br/>ب) راند ڏانهن<br/>ج) سفر ڏانهن<br/>د) عاجزي ۽ دعا ڏانهن</p>
+<p style="line-height:2;font-size:18px;"><strong>5. ڪلام موجب اصل سهارو ڪهڙو آهي؟</strong><br/>الف) الله جي رحمت<br/>ب) طاقت<br/>ج) حڪومت<br/>د) دولت</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

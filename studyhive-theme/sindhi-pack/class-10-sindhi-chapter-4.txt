@@ -1,0 +1,29 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>قائداعظم رحه جا ارشاد</strong></p>
+<p style="line-height:2;font-size:18px;">هن سبق ۾ قائداعظم محمد علي جناح رحه جي هدايتن جو مرڪزي پيغام ڏنل آهي. سندن ارشادن ۾ اتحاد، ايمانداري، محنت، قانون جي پابندي ۽ ملڪ جي خدمت تي زور آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">هو چاهيندا هئا ته هر شهري پنهنجو فرض سچائيءَ سان ادا ڪري ۽ ذاتي فائدي کان ملڪي فائدي کي اڳتي رکي.</p>
+<p style="line-height:2;font-size:18px;">سبق شاگردن کي نظم ۽ ذميواريءَ واري زندگيءَ جو رستو ڏيکاري ٿو. اتحاد، ايمانداري ۽ فرض شناسي سان ئي ملڪ اڳتي وڌي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">قائداعظم رحه جي ارشادن ۾ اتحاد ۽ نظم تي زور آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ايمانداري ۽ قانون جي پابندي ضروري آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">محنت ۽ ملڪ جي خدمت تي زور ڏنل آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هر شهري پنهنجو فرض سچائيءَ سان ادا ڪري.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ذاتي فائدي کان ملڪي خدمت اڳتي رکڻ گهرجي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">اتحاد، ايمانداري ۽ فرض شناسي سان ئي ملڪ اڳتي وڌي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هن سبق ۾ ڪنهن جي هدايتن جو پيغام ڏنل آهي؟</strong><br/>جواب: هن سبق ۾ قائداعظم محمد علي جناح رحه جي هدايتن جو مرڪزي پيغام ڏنل آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: سندن ارشادن ۾ ڪهڙين ڳالهين تي زور آهي؟</strong><br/>جواب: سندن ارشادن ۾ اتحاد، ايمانداري، محنت، قانون جي پابندي ۽ ملڪ جي خدمت تي زور آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: هر شهريءَ کي ڇا ڪرڻ گهرجي؟</strong><br/>جواب: هر شهري پنهنجو فرض سچائيءَ سان ادا ڪري ۽ ذاتي فائدي کان ملڪي فائدي کي اڳتي رکي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: سبق شاگردن کي ڪهڙو رستو ڏيکاري ٿو؟</strong><br/>جواب: سبق شاگردن کي نظم ۽ ذميواريءَ واري زندگيءَ جو رستو ڏيکاري ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. سبق ۾ ڪنهن جا ارشاد ڏنل آهن؟</strong><br/>الف) قائداعظم محمد علي جناح رحه جا<br/>ب) ڪنهن شاعر جا<br/>ج) ڪنهن استاد جا<br/>د) ڪنهن عالم جا</p>
+<p style="line-height:2;font-size:18px;"><strong>2. ارشادن ۾ ڪهڙي ڳالهه تي زور آهي؟</strong><br/>الف) ذاتي فائدي تي<br/>ب) اتحاد ۽ ايمانداريءَ تي<br/>ج) آرام تي<br/>د) شهرت تي</p>
+<p style="line-height:2;font-size:18px;"><strong>3. قانون بابت ڇا چيو ويو آهي؟</strong><br/>الف) قانون ٽوڙڻ گهرجي<br/>ب) قانون جي پابندي ڪرڻ گهرجي<br/>ج) قانون کي وسارڻ گهرجي<br/>د) قانون رڳو ٻين لاءِ آهي</p>
+<p style="line-height:2;font-size:18px;"><strong>4. ذاتي فائدي کان اڳتي ڇا رکڻ گهرجي؟</strong><br/>الف) ملڪي فائدو<br/>ب) آرام<br/>ج) شهرت<br/>د) دولت</p>
+<p style="line-height:2;font-size:18px;"><strong>5. ملڪ ڪيئن اڳتي وڌي ٿو؟</strong><br/>الف) رڳو جذبي سان<br/>ب) اتحاد، ايمانداري ۽ فرض شناسيءَ سان<br/>ج) رڳو دولت سان<br/>د) رڳو ڳالهين سان</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ب، 4-الف، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

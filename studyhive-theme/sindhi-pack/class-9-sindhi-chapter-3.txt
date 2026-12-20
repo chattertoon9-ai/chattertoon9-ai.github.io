@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>علامه آءِ. آءِ. قاضي</strong></p>
+<p style="line-height:2;font-size:18px;">هن سبق ۾ علامه آءِ. آءِ. قاضيءَ جي زندگي بيان ڪئي وئي آهي. سبق ۾ سندن تعليم، ڪم ۽ سنڌ يونيورسٽيءَ جي قيام جو ذڪر آهي. ان مان سکجي ٿو ته علم ۽ محنت سان قوم جي وڏي خدمت ڪري سگهجي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">علامه آءِ. آءِ. قاضيءَ جو پورو نالو امداد علي انصاري هو ۽ پاڻ پاٽ شريف سان تعلق رکندا هئا. پاڻ ننڍپڻ ۾ خانگي تعليم حاصل ڪئي، پوءِ لنڊن مان قانون جي تعليم ورتي. اهڙيءَ طرح علم حاصل ڪرڻ سندن زندگيءَ جو اهم حصو رهيو.</p>
+<p style="line-height:2;font-size:18px;">پاڻ ڪجهه وقت مئجسٽريٽ رهيا، لنڊن ۾ اسلام جي تبليغ به ڪئي ۽ ڪراچيءَ ۾ خطبا ڏنا. سندن سڀ کان وڏو ڪم سنڌ يونيورسٽيءَ جو قيام آهي، جتي پاڻ پهريان وائس چانسلر ٿيا. سبق مان سکجي ٿو ته علم ۽ محنت سان انسان پنهنجي قوم جي وڏي خدمت ڪري سگهي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">علامه آءِ. آءِ. قاضيءَ جو پورو نالو امداد علي انصاري هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">پاڻ پاٽ شريف سان تعلق رکندا هئا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ننڍپڻ ۾ خانگي تعليم حاصل ڪئي ۽ لنڊن مان قانون جي تعليم ورتي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">پاڻ مئجسٽريٽ رهيا، لنڊن ۾ اسلام جي تبليغ ڪئي ۽ ڪراچيءَ ۾ خطبا ڏنا.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سندن سڀ کان وڏو ڪم سنڌ يونيورسٽيءَ جو قيام آهي، جتي پاڻ پهريان وائس چانسلر ٿيا.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سبق جو مرڪزي خيال اهو آهي ته علم ۽ محنت سان انسان پنهنجي قوم جي وڏي خدمت ڪري سگهي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: علامه آءِ. آءِ. قاضيءَ جو پورو نالو ڇا هو ۽ پاڻ ڪٿان سان تعلق رکندا هئا؟</strong><br/>جواب: سندن پورو نالو امداد علي انصاري هو ۽ پاڻ پاٽ شريف سان تعلق رکندا هئا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: پاڻ تعليم ڪيئن حاصل ڪئي؟</strong><br/>جواب: پاڻ ننڍپڻ ۾ خانگي تعليم حاصل ڪئي، پوءِ لنڊن مان قانون جي تعليم ورتي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: پاڻ ڪهڙا ڪم ڪيا؟</strong><br/>جواب: پاڻ ڪجهه وقت مئجسٽريٽ رهيا، لنڊن ۾ اسلام جي تبليغ ڪئي ۽ ڪراچيءَ ۾ خطبا ڏنا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: سندن سڀ کان وڏو ڪم ڪهڙو آهي؟</strong><br/>جواب: سندن سڀ کان وڏو ڪم سنڌ يونيورسٽيءَ جو قيام آهي، جتي پاڻ پهريان وائس چانسلر ٿيا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: هن سبق مان ڇا سکجي ٿو؟</strong><br/>جواب: علم ۽ محنت سان انسان پنهنجي قوم جي وڏي خدمت ڪري سگهي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. علامه آءِ. آءِ. قاضيءَ جو پورو نالو ڇا هو؟</strong><br/>الف) رڳو قاضي<br/>ب) امداد علي انصاري<br/>ج) پاٽ شريف<br/>د) وائس چانسلر</p>
+<p style="line-height:2;font-size:18px;"><strong>2. پاڻ ڪٿان سان تعلق رکندا هئا؟</strong><br/>الف) ڪراچيءَ سان<br/>ب) لنڊن سان<br/>ج) پاٽ شريف سان<br/>د) سنڌ يونيورسٽيءَ سان</p>
+<p style="line-height:2;font-size:18px;"><strong>3. پاڻ لنڊن مان ڪهڙي تعليم ورتي؟</strong><br/>الف) قانون جي<br/>ب) خانگي تعليم<br/>ج) رڳو خطبن جي<br/>د) ڪا به نه</p>
+<p style="line-height:2;font-size:18px;"><strong>4. پاڻ ڪراچيءَ ۾ ڇا ڪيو؟</strong><br/>الف) قانون پڙهيو<br/>ب) خانگي تعليم ورتي<br/>ج) يونيورسٽيءَ ۾ پڙهيو<br/>د) خطبا ڏنا</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سنڌ يونيورسٽيءَ ۾ پاڻ ڇا ٿيا؟</strong><br/>الف) شاگرد<br/>ب) پهريان وائس چانسلر<br/>ج) مئجسٽريٽ<br/>د) مهمان</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-ج، 3-الف، 4-د، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

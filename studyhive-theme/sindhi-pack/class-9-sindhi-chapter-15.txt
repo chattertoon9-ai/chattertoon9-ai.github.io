@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>چريائي</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق امر جليل جي ننڍي ڪهاڻي آهي. ڪهاڻيءَ ۾ هڪ چيني ماڻهو رڍن کان رڍون چارڻ جي ڪوشش ڪري ٿو. ان مان سماج جي هڪ عادت تي طنز ڪيو ويو آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">راوي هڪ چيني ماڻهوءَ کي ڏسي ٿو، جيڪو رڍن کان رڍون چارڻ جي ڪوشش ڪري رهيو آهي. پڇڻ تي هو چوي ٿو ته هو ثابت ڪري رهيو آهي ته رڍون رڍون نٿيون چاري سگهن، پر دنيا اڃا به اها ئي چريائي ڪري رهي آهي.</p>
+<p style="line-height:2;font-size:18px;">مطلب اهو آهي ته ماڻهو ٻين کان اهي اميدون ۽ مطالبا رکن ٿا، جيڪي پورا ٿي ئي نٿا سگهن. ڪهاڻي سماج جي ان عادت تي طنز آهي. سبق جو مرڪزي خيال اهو آهي ته ناممڪن ڳالهين جي پٺيان لڳڻ ئي اصل چريائي آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي سبق امر جليل جي ننڍي ڪهاڻي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">راوي هڪ چيني ماڻهوءَ کي ڏسي ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">چيني ماڻهو رڍن کان رڍون چارڻ جي ڪوشش ڪري ٿو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">رڍون رڍون نٿيون چاري سگهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ناممڪن ڳالهين جي پٺيان لڳڻ اصل چريائي آهي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سبق جو مرڪزي خيال اهو آهي ته ناممڪن ڳالهين جي پٺيان لڳڻ ۽ ٻين کان ناممڪن اميدون رکڻ ئي اصل چريائي آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي سبق ڪنهن جي ڪهاڻي آهي؟</strong><br/>جواب: هي سبق امر جليل جي ننڍي ڪهاڻي آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: راوي ڪنهن کي ۽ ڇا ڪندي ڏسي ٿو؟</strong><br/>جواب: راوي هڪ چيني ماڻهوءَ کي رڍن کان رڍون چارڻ جي ڪوشش ڪندي ڏسي ٿو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: پڇڻ تي چيني ماڻهو ڇا چوي ٿو؟</strong><br/>جواب: هو چوي ٿو ته هو ثابت ڪري رهيو آهي ته رڍون رڍون نٿيون چاري سگهن، پر دنيا اڃا به اها ئي چريائي ڪري رهي آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: ڪهاڻيءَ جو مطلب ڇا آهي؟</strong><br/>جواب: ماڻهو ٻين کان اهي اميدون ۽ مطالبا رکن ٿا، جيڪي پورا ٿي ئي نٿا سگهن.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: ڪهاڻي ڪهڙي ڳالهه تي طنز آهي؟</strong><br/>جواب: ڪهاڻي سماج جي ان عادت تي طنز آهي ته ماڻهو ناممڪن اميدون ۽ مطالبا رکن ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي ڪهاڻي ڪنهن جي آهي؟</strong><br/>الف) راويءَ جي<br/>ب) امر جليل جي<br/>ج) چيني ماڻهوءَ جي<br/>د) نامعلوم ماڻهوءَ جي</p>
+<p style="line-height:2;font-size:18px;"><strong>2. چيني ماڻهو ڇا ڪرڻ جي ڪوشش ڪري ٿو؟</strong><br/>الف) رڍون وڪڻڻ جي<br/>ب) رڍون ڳڻڻ جي<br/>ج) رڍن کان رڍون چارڻ جي<br/>د) رڍون لڪائڻ جي</p>
+<p style="line-height:2;font-size:18px;"><strong>3. چيني ماڻهو ڇا ثابت ڪري رهيو آهي؟</strong><br/>الف) رڍون رڍون نٿيون چاري سگهن<br/>ب) رڍون رڍون چاري سگهن ٿيون<br/>ج) دنيا چريائي نٿي ڪري<br/>د) اميدون هميشه پوريون ٿين ٿيون</p>
+<p style="line-height:2;font-size:18px;"><strong>4. ماڻهو ٻين کان ڪهڙيون اميدون رکن ٿا؟</strong><br/>الف) آسان اميدون<br/>ب) ممڪن اميدون<br/>ج) ننڍيون اميدون<br/>د) ناممڪن اميدون ۽ مطالبا</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق موجب اصل چريائي ڇا آهي؟</strong><br/>الف) رڍون چارڻ<br/>ب) ناممڪن ڳالهين جي پٺيان لڳڻ<br/>ج) سوال پڇڻ<br/>د) ڪهاڻي لکڻ</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-ب، 2-ج، 3-الف، 4-د، 5-ب</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

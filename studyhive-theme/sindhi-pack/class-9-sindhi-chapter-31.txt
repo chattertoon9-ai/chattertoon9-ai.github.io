@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>محمد صديق مسافر</strong></p>
+<p style="line-height:2;font-size:18px;">محمد صديق مسافر ٽنڊي باگي سان لاڳاپيل استاد، شاعر، ليکڪ ۽ صحافي هو. هن سبق ۾ سندس نظم ”برسات“ شامل آهي. نظم ۾ برسات کي الله جي رحمت طور پيش ڪيو ويو آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">نظم ۾ شاعر پهريان ويساک جي سخت گرمي، سڪل ڌرتي ۽ هارين جي دعائن جو منظر ڏيکاري ٿو. پوءِ جڏهن مينهن وسي ٿو ته نديون ڀرجي وڃن ٿيون، ڌرتي سائي ٿي وڃي ٿي ۽ مايوسي خوشيءَ ۾ بدلجي وڃي ٿي.</p>
+<p style="line-height:2;font-size:18px;">آخر ۾ شاعر الله جي قدرت ۽ وحدت تي غور ڪري ٿو ۽ پنهنجي لاءِ به رحمت جي دعا گهري ٿو. هاريءَ جي زندگي مينهن سان ڳنڍيل آهي ۽ ڏک کان پوءِ سک، مايوسيءَ کان پوءِ اميد اچي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">محمد صديق مسافر ٽنڊي باگي سان لاڳاپيل هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هو استاد، شاعر، ليکڪ ۽ صحافي هو.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هن سبق ۾ سندس نظم ”برسات“ شامل آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">نظم ۾ ويساک جي گرمي ۽ هارين جي دعائن جو منظر آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">مينهن سان نديون ڀرجن ٿيون ۽ ڌرتي سائي ٿي وڃي ٿي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">برسات الله جي رحمت آهي، جيڪا مايوس دلين ۾ اميد ۽ ڌرتيءَ ۾ زندگي آڻي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: محمد صديق مسافر ڪٿان سان لاڳاپيل هو؟</strong><br/>جواب: هو ٽنڊي باگي سان لاڳاپيل هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: هو ڪهڙن ڪمن سان لاڳاپيل هو؟</strong><br/>جواب: هو استاد، شاعر، ليکڪ ۽ صحافي هو.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: هن سبق ۾ سندس ڪهڙو نظم شامل آهي؟</strong><br/>جواب: هن سبق ۾ سندس نظم ”برسات“ شامل آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: نظم جي شروع ۾ ڪهڙو منظر آهي؟</strong><br/>جواب: شروع ۾ ويساک جي سخت گرمي، سڪل ڌرتي ۽ هارين جي دعائن جو منظر آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: مينهن وسڻ سان ڇا ٿئي ٿو؟</strong><br/>جواب: نديون ڀرجي وڃن ٿيون، ڌرتي سائي ٿي وڃي ٿي ۽ مايوسي خوشيءَ ۾ بدلجي وڃي ٿي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. محمد صديق مسافر ڪٿان سان لاڳاپيل هو؟</strong><br/>الف) ٽنڊي باگي سان<br/>ب) هڪ ٻئي شهر سان<br/>ج) هڪ ڳوٺ سان<br/>د) هڪ ٻيٽ سان</p>
+<p style="line-height:2;font-size:18px;"><strong>2. هن سبق ۾ ڪهڙو نظم شامل آهي؟</strong><br/>الف) گرميءَ بابت نظم<br/>ب) برسات<br/>ج) سفر بابت نظم<br/>د) راند بابت نظم</p>
+<p style="line-height:2;font-size:18px;"><strong>3. نظم ۾ ڪهڙي مهيني جي سخت گرميءَ جو ذڪر آهي؟</strong><br/>الف) سياري جي<br/>ب) بهار جي<br/>ج) ويساک جي<br/>د) سرءُ جي</p>
+<p style="line-height:2;font-size:18px;"><strong>4. هاريءَ جي زندگي ڪهڙي شيءِ سان ڳنڍيل آهي؟</strong><br/>الف) واپار سان<br/>ب) راند سان<br/>ج) سفر سان<br/>د) مينهن سان</p>
+<p style="line-height:2;font-size:18px;"><strong>5. شاعر آخر ۾ ڇا تي غور ڪري ٿو؟</strong><br/>الف) الله جي قدرت ۽ وحدت تي<br/>ب) دولت تي<br/>ج) واپار تي<br/>د) راند تي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

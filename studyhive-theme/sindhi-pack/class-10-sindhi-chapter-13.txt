@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>ڪينجهر ڍنڍ</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق ڪينجهر ڍنڍ بابت آهي، جيڪا سنڌ جي مشهور ۽ پراڻي ڍنڍ آهي. سبق ۾ ڍنڍ جي سونهن، ان سان جڙيل قصي ۽ ماڻهن لاءِ ان جي اهميت بيان ڪئي وئي آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">ڪينجهر سنڌ جي مشهور ۽ پراڻي ڍنڍ آهي. هيءَ ڍنڍ پاڻي، مڇي ۽ قدرتي سونهن جي ڪري اهم آهي، ۽ نوري ۽ ڄام تماچيءَ جي مشهور قصي سان به جڙيل آهي.</p>
+<p style="line-height:2;font-size:18px;">سبق ٻڌائي ٿو ته ڍنڍون رڳو سير جي جاءِ ناهن؛ اهي ماڻهن جي روزگار ۽ ماحول لاءِ به ضروري آهن. تنهن ڪري ڍنڍن جي حفاظت ڪرڻ اسان سڀني جو فرض آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڪينجهر سنڌ جي مشهور ۽ پراڻي ڍنڍ آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هيءَ ڍنڍ پاڻي، مڇي ۽ قدرتي سونهن جي ڪري اهم آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">نوري ۽ ڄام تماچيءَ جو مشهور قصو ڪينجهر سان جڙيل آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڍنڍون ماڻهن جي روزگار ۽ ماحول لاءِ ضروري آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڍنڍن جي حفاظت ڪرڻ گهرجي.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">ڪينجهر ڍنڍ سونهن، قصي ۽ روزگار ٽنهي جي ڪري اهم آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: ڪينجهر ڍنڍ ڪهڙي ڍنڍ آهي؟</strong><br/>جواب: ڪينجهر سنڌ جي مشهور ۽ پراڻي ڍنڍ آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: ڪينجهر ڍنڍ ڪهڙين ڳالهين جي ڪري اهم آهي؟</strong><br/>جواب: ڪينجهر ڍنڍ پاڻي، مڇي ۽ قدرتي سونهن جي ڪري اهم آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: ڪينجهر ڍنڍ سان ڪهڙو مشهور قصو جڙيل آهي؟</strong><br/>جواب: ڪينجهر ڍنڍ سان نوري ۽ ڄام تماچيءَ جو مشهور قصو جڙيل آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: سبق موجب ڍنڍون رڳو سير جي جاءِ ڇو ناهن؟</strong><br/>جواب: ڍنڍون ماڻهن جي روزگار ۽ ماحول لاءِ به ضروري آهن، تنهن ڪري اهي رڳو سير جي جاءِ ناهن.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: ڍنڍن بابت اسان کي ڇا ڪرڻ گهرجي؟</strong><br/>جواب: اسان کي ڍنڍن جي حفاظت ڪرڻ گهرجي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. ڪينجهر ڇا آهي؟</strong><br/>الف) سنڌ جي مشهور پراڻي ڍنڍ<br/>ب) هڪ جبل<br/>ج) هڪ بازار<br/>د) هڪ اسڪول</p>
+<p style="line-height:2;font-size:18px;"><strong>2. ڪينجهر ڍنڍ سان ڪهڙو قصو جڙيل آهي؟</strong><br/>الف) نوري ۽ ڄام تماچيءَ جو<br/>ب) هاريءَ جو<br/>ج) اجرڪ جو<br/>د) دعا جو</p>
+<p style="line-height:2;font-size:18px;"><strong>3. ڪينجهر ڍنڍ ڪهڙي ڪري اهم آهي؟</strong><br/>الف) پاڻي، مڇي ۽ قدرتي سونهن جي ڪري<br/>ب) شور جي ڪري<br/>ج) ڀت جي ڪري<br/>د) رستي جي ڪري</p>
+<p style="line-height:2;font-size:18px;"><strong>4. ڍنڍون ماڻهن لاءِ ڇو ضروري آهن؟</strong><br/>الف) روزگار ۽ ماحول لاءِ<br/>ب) رڳو راند لاءِ<br/>ج) رڳو تصوير لاءِ<br/>د) ڪنهن ڪم لاءِ نه</p>
+<p style="line-height:2;font-size:18px;"><strong>5. ڍنڍن بابت سبق ڇا سيکاري ٿو؟</strong><br/>الف) انهن جي حفاظت ڪرڻ گهرجي<br/>ب) انهن کي وسارڻ گهرجي<br/>ج) انهن کان پري رهڻ گهرجي<br/>د) انهن کي گندو ڪرڻ گهرجي</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-الف، 3-الف، 4-الف، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

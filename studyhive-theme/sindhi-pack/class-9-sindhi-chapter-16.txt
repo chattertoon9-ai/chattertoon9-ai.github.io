@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>موڪلاڻي</strong></p>
+<p style="line-height:2;font-size:18px;">هي سبق مهتاب محبوب جي ڪهاڻي آهي، جنهن ۾ هڪ ڇوڪريءَ جي ماءُ پيءُ جي گهر مان موڪلاڻيءَ جو منظر بيان ڪيو ويو آهي. ڪهاڻيءَ ۾ گهر وارن جا احساس ڏيکاريا ويا آهن. ان ۾ خوشي ۽ وڇوڙي جو ڏک گڏ گڏ هلن ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">ڇوڪري ارڙهن سال ان گهر ۾ رهي آهي ۽ هاڻي رڳو ٻه ڏينهن باقي آهن. پيءُ فڪر ۾ ٻڏل آهي ۽ ماءُ کيس پياري مهمان وانگر رکي ٿي. ڪمري جون شيون، ڪتاب ۽ ڪپڙا اوچتو کيس ڏاڍا پيارا لڳڻ لڳن ٿا.</p>
+<p style="line-height:2;font-size:18px;">ننڍو ڀاءُ سومر در جي شيشي مان ڳوڙهن ڀريل اکين سان کيس ڏسي ٿو. اهڙيءَ طرح هر گهر وارو پنهنجي نموني موڪلاڻيءَ جو ڏک محسوس ڪري ٿو. ڪهاڻيءَ ۾ خوشي ۽ وڇوڙي جو ڏک گڏ گڏ هلن ٿا.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">هي سبق مهتاب محبوب جي ڪهاڻي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ڇوڪري ارڙهن سال ماءُ پيءُ جي گهر ۾ رهي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">موڪلاڻيءَ ۾ رڳو ٻه ڏينهن باقي آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ماءُ کيس پياري مهمان وانگر رکي ٿي ۽ پيءُ فڪر ۾ ٻڏل آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">ننڍو ڀاءُ سومر ڳوڙهن ڀريل اکين سان کيس ڏسي ٿو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">ڪهاڻيءَ جو مرڪزي خيال اهو آهي ته موڪلاڻيءَ ۾ خوشي ۽ وڇوڙي جو ڏک گڏ گڏ هلن ٿا ۽ گهر جون عام شيون به پياريون لڳڻ لڳن ٿيون.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هي سبق ڪنهن جي ڪهاڻي آهي ۽ ان ۾ ڇا بيان ڪيو ويو آهي؟</strong><br/>جواب: هي مهتاب محبوب جي ڪهاڻي آهي، جنهن ۾ هڪ ڇوڪريءَ جي ماءُ پيءُ جي گهر مان موڪلاڻيءَ جو منظر بيان ڪيو ويو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: ڇوڪري گهر ۾ ڪيترا سال رهي آهي ۽ ڪيترا ڏينهن باقي آهن؟</strong><br/>جواب: ڇوڪري ارڙهن سال ان گهر ۾ رهي آهي ۽ هاڻي رڳو ٻه ڏينهن باقي آهن.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: پيءُ ۽ ماءُ جو حال ڪيئن آهي؟</strong><br/>جواب: پيءُ فڪر ۾ ٻڏل آهي ۽ ماءُ کيس پياري مهمان وانگر رکي ٿي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: ڇوڪريءَ کي ڪهڙيون شيون پياريون لڳڻ لڳن ٿيون؟</strong><br/>جواب: ڪمري جون شيون، ڪتاب ۽ ڪپڙا اوچتو کيس ڏاڍا پيارا لڳڻ لڳن ٿا.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: ننڍو ڀاءُ سومر ڇا ڪري ٿو؟</strong><br/>جواب: سومر در جي شيشي مان ڳوڙهن ڀريل اکين سان کيس ڏسي ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي ڪهاڻي ڪنهن جي آهي؟</strong><br/>الف) مهتاب محبوب جي<br/>ب) ڇوڪريءَ جي<br/>ج) سومر جي<br/>د) ماءُ جي</p>
+<p style="line-height:2;font-size:18px;"><strong>2. ڇوڪري گهر ۾ ڪيترا سال رهي آهي؟</strong><br/>الف) ٻه سال<br/>ب) ارڙهن سال<br/>ج) ڪجهه ڏينهن<br/>د) هڪ سال</p>
+<p style="line-height:2;font-size:18px;"><strong>3. موڪلاڻيءَ ۾ ڪيترا ڏينهن باقي آهن؟</strong><br/>الف) ارڙهن ڏينهن<br/>ب) گهڻا ڏينهن<br/>ج) ٻه ڏينهن<br/>د) ڪو به ڏينهن نه</p>
+<p style="line-height:2;font-size:18px;"><strong>4. ماءُ ڇوڪريءَ کي ڪيئن رکي ٿي؟</strong><br/>الف) عام نموني<br/>ب) پري رکي ٿي<br/>ج) ڪم ۾ لڳائي ٿي<br/>د) پياري مهمان وانگر</p>
+<p style="line-height:2;font-size:18px;"><strong>5. ڪهاڻيءَ ۾ ڪهڙا احساس گڏ هلن ٿا؟</strong><br/>الف) خوشي ۽ وڇوڙي جو ڏک<br/>ب) رڳو خوشي<br/>ج) رڳو غصو<br/>د) ڪو به احساس نه</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-ب، 3-ج، 4-د، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>

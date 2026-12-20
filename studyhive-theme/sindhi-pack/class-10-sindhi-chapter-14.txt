@@ -1,0 +1,30 @@
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;text-align:right;">
+<p style="line-height:2;font-size:18px;"><strong>سنڌي ادب جي مختصر تاريخ</strong></p>
+<p style="line-height:2;font-size:18px;">هن سبق ۾ سنڌي ادب جي مختصر تاريخ بيان ڪئي وئي آهي. سبق ٻڌائي ٿو ته سنڌي پراڻي ٻولي آهي ۽ ان جو ادب صدين کان وڌندو رهيو آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">خلاصو</h2>
+<p style="line-height:2;font-size:18px;">سنڌي ٻولي پراڻي ٻولي آهي ۽ ان جو ادب صدين کان وڌندو رهيو آهي. صوفي شاعرن، جهڙوڪ شاهه عبداللطيف ڀٽائي، سچل سرمست ۽ سامي، سنڌي شاعريءَ کي وڏي اوچائي ڏني.</p>
+<p style="line-height:2;font-size:18px;">شاعريءَ کان پوءِ نثر، ڪهاڻي ۽ جديد ادب به ترقي ڪئي. هي سبق شاگردن کي پنهنجي ٻوليءَ ۽ ادب تي فخر ڪرڻ سيکاري ٿو.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">اهم نڪتا</h2><ul>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سنڌي پراڻي ٻولي آهي ۽ ان جو ادب صدين کان وڌيو آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">شاهه عبداللطيف ڀٽائي، سچل سرمست ۽ سامي وڏا صوفي شاعر آهن.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">صوفي شاعرن سنڌي شاعريءَ کي وڏي اوچائي ڏني.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">نثر، ڪهاڻي ۽ جديد ادب به ترقي ڪئي آهي.</li>
+<li style="line-height:2;font-size:18px;margin-bottom:6px;">سبق پنهنجي ٻوليءَ ۽ ادب تي فخر ڪرڻ سيکاري ٿو.</li>
+</ul>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">مرڪزي خيال</h2>
+<p style="line-height:2;font-size:18px;">سنڌي ادب صدين جي محنت ۽ صوفي شاعرن جي ڪري مالا مال آهي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">سوال جواب</h2>
+<p style="line-height:2;font-size:18px;"><strong>سوال 1: هن سبق ۾ ڇا بيان ڪيو ويو آهي؟</strong><br/>جواب: هن سبق ۾ سنڌي ادب جي مختصر تاريخ بيان ڪئي وئي آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 2: سنڌي ٻولي ۽ ان جي ادب بابت سبق ڇا ٻڌائي ٿو؟</strong><br/>جواب: سبق ٻڌائي ٿو ته سنڌي پراڻي ٻولي آهي ۽ ان جو ادب صدين کان وڌندو رهيو آهي.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 3: سبق ۾ ڪهڙن صوفي شاعرن جا نالا آيا آهن؟</strong><br/>جواب: سبق ۾ شاهه عبداللطيف ڀٽائي، سچل سرمست ۽ سامي جا نالا آيا آهن.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 4: صوفي شاعرن سنڌي شاعريءَ لاءِ ڇا ڪيو؟</strong><br/>جواب: صوفي شاعرن سنڌي شاعريءَ کي وڏي اوچائي ڏني.</p>
+<p style="line-height:2;font-size:18px;"><strong>سوال 5: شاعريءَ کان پوءِ ادب جي ڪهڙن شعبن ترقي ڪئي؟</strong><br/>جواب: نثر، ڪهاڻي ۽ جديد ادب به ترقي ڪئي.</p>
+<h2 style="color:#0F766E;border-bottom:2px solid #F59E0B;padding-bottom:4px;">MCQs</h2>
+<p style="line-height:2;font-size:18px;"><strong>1. هي سبق ڪهڙي موضوع بابت آهي؟</strong><br/>الف) سنڌي ادب جي مختصر تاريخ بابت<br/>ب) راندين بابت<br/>ج) موسم بابت<br/>د) واپار بابت</p>
+<p style="line-height:2;font-size:18px;"><strong>2. سنڌي ٻولي ڪهڙي ٻولي آهي؟</strong><br/>الف) پراڻي ٻولي<br/>ب) نئين ٻولي<br/>ج) رڳو ڳالهائڻ واري ٻولي<br/>د) ڪتابن کان سواءِ ٻولي</p>
+<p style="line-height:2;font-size:18px;"><strong>3. هيٺين مان ڪير صوفي شاعر آهي؟</strong><br/>الف) شاهه عبداللطيف ڀٽائي<br/>ب) هاري<br/>ج) مهمان<br/>د) واپاري</p>
+<p style="line-height:2;font-size:18px;"><strong>4. صوفي شاعرن سنڌي شاعريءَ کي ڇا ڏنو؟</strong><br/>الف) وڏي اوچائي<br/>ب) خاموشي<br/>ج) وسار<br/>د) رڪاوٽ</p>
+<p style="line-height:2;font-size:18px;"><strong>5. سبق شاگردن کي ڇا سيکاري ٿو؟</strong><br/>الف) پنهنجي ٻوليءَ ۽ ادب تي فخر ڪرڻ<br/>ب) ٻولي وسارڻ<br/>ج) ادب کان پري رهڻ<br/>د) ڪتاب نه پڙهڻ</p>
+<p style="line-height:2;font-size:18px;"><strong>جوابن جي ڪنجي:</strong> 1-الف، 2-الف، 3-الف، 4-الف، 5-الف</p>
+<p style="line-height:2;font-size:18px;">هي نوٽس سنڌ ٽيڪسٽ بڪ بورڊ جي ڪتاب جي سبق تي ٻڌل آهن، پنهنجن لفظن ۾ لکيل آهن. PDF jald aa raha hai.</p>
+</div>
