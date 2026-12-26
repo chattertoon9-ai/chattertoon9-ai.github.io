@@ -1,0 +1,66 @@
+<p>Assalam-o-Alaikum! Class 1 Drawing mein hum lines banana, basic shapes banana aur un mein saaf rang bharna seekhenge. Drawing se bachay ka haath mazboot hota hai aur likhai bhi behtar hoti hai. Pencil, rubber aur rangon ki copy tayyar kar lein!</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Seedhi, khari aur terchhi lines banana</li>
+<li>Circle, square, triangle aur rectangle banana</li>
+<li>Shapes mila kar asaan tasveer banana — ghar, sooraj, darakht</li>
+<li>Line ke andar saaf rang bharna</li>
+<li>Pencil sahi tareeqe se pakarna</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+
+<h3>1. Lines Banana</h3>
+<ul>
+<li><b>Khari line (standing line):</b> Upar se neeche seedhi line — jaise | </li>
+<li><b>Leti line (sleeping line):</b> Baayein se daayein seedhi line — jaise —</li>
+<li><b>Terchhi line (slanting line):</b> Jhuki hui line — jaise / aur \</li>
+<li><b>Gol line (curved line):</b> Ghoomti hui line, jaise leher ~</li>
+</ul>
+<p><b>Tareeqa:</b> Pehle nuqton (dots) ko mila kar line banayein, phir baghair nuqton ke koshish karein. Pencil halka pakrein, zor se na dabayein.</p>
+
+<h3>2. Shapes Banana</h3>
+<ul>
+<li><b>Circle (Gola):</b> Ek nuqte se shuru kar ke gol ghoom kar wapas wahi aayein.</li>
+<li><b>Square (Murabba):</b> Chaar barabar lines — do khari, do leti.</li>
+<li><b>Triangle (Musallas):</b> Teen lines mila kar band shakl.</li>
+<li><b>Rectangle (Mustateel):</b> Do lambi aur do chhoti lines.</li>
+</ul>
+<p>Har shape 3 martaba banayein. Pehli martaba bara, phir chhota — haath saaf hota jayega.</p>
+
+<h3>3. Shapes Mila Kar Tasveer</h3>
+<p><b>Ghar banana:</b> Neeche ek square (deewarein), upar ek triangle (chhat), darmiyan mein chhota rectangle (darwaza) aur ek chhota square (khirki).</p>
+<p><b>Sooraj banana:</b> Ek circle banayein, us ke gird chhoti chhoti lines (kirnein) lagayein.</p>
+<p><b>Darakht banana:</b> Neeche do khari lines (tana), upar bara gola (patte), golon mein chhote chhote circle (phal).</p>
+
+<h3>4. Rang Bharna</h3>
+<ul>
+<li>Rang hamesha line ke andar bharein, bahar na nikle.</li>
+<li>Ek hi simt mein halka halka rang chalaye, safed jagah na chhore.</li>
+<li>Sooraj peela, patte hare, aasman halka neela rakhein.</li>
+<li>Rang bharne ke baad tasveer ko naam dein, jaise "Mera Ghar".</li>
+</ul>
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Copy ke ek safhe par 5 khari, 5 leti aur 5 terchhi lines banayein.</li>
+<li>Circle, square, triangle aur rectangle bana kar har ek mein alag rang bhare.</li>
+<li>Shapes mila kar ek ghar aur ek sooraj banayein aur rang bhare.</li>
+<li>Apni pasandeeda cheez — phal ya janwar — ki tasveer banane ki koshish karein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><b>Sawal 1:</b> Triangle ki kitni sides hoti hain?<br>
+<b>Jawab:</b> Teen sides.</p>
+<p><b>Sawal 2:</b> Ghar ki chhat kis shape se banti hai?<br>
+<b>Jawab:</b> Triangle se.</p>
+<p><b>Sawal 3:</b> Rang kahan bharna chahiye?<br>
+<b>Jawab:</b> Line ke andar, bahar nahi nikalna chahiye.</p>
+<p><b>Sawal 4:</b> Sooraj kis shape ka hota hai?<br>
+<b>Jawab:</b> Circle (gol) shape ka.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay ki drawing par hamesha tareef karein, chahe line terchhi hi kyun na ho — hosla afzai se haath saaf hota hai. Motay rang (crayons) chhote haathon ke liye asaan hote hain. Deewar par drawing ki jagah alag copy dein, aur bani hui tasveer ghar mein laga kar bachay ko khush karein.</p>
+
+<p><b>PDF jald aa raha hai.</b></p>

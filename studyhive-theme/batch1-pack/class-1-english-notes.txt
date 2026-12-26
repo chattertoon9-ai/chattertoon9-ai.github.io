@@ -1,0 +1,77 @@
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 1 English! In this post, children will learn the English alphabet, the sounds of letters (phonics), simple words and the names of colours. Learn a few letters every day, say the sound loudly and enjoy learning with pictures and games.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Capital and small letters A to Z</li>
+<li>Phonics sounds of letters, like A says "a" and B says "b"</li>
+<li>Simple words for each letter</li>
+<li>Names of common colours</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Alphabet and Phonics Sounds</h3>
+<p style="font-size:22px;text-align:center;line-height:2;">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm<br />Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz</p>
+<ul>
+<li><strong>Aa</strong> — sound "a" — Apple, Ant</li>
+<li><strong>Bb</strong> — sound "b" — Ball, Bat</li>
+<li><strong>Cc</strong> — sound "k" — Cat, Cup</li>
+<li><strong>Dd</strong> — sound "d" — Dog, Door</li>
+<li><strong>Ee</strong> — sound "e" — Egg, Elephant</li>
+<li><strong>Ff</strong> — sound "f" — Fish, Fan</li>
+<li><strong>Gg</strong> — sound "g" — Goat, Girl</li>
+<li><strong>Hh</strong> — sound "h" — Hen, Hat</li>
+<li><strong>Ii</strong> — sound "i" — Ink, Ice</li>
+<li><strong>Jj</strong> — sound "j" — Jug, Jam</li>
+<li><strong>Kk</strong> — sound "k" — Kite, Key</li>
+<li><strong>Ll</strong> — sound "l" — Lion, Leaf</li>
+<li><strong>Mm</strong> — sound "m" — Mango, Moon</li>
+<li><strong>Nn</strong> — sound "n" — Nest, Nose</li>
+<li><strong>Oo</strong> — sound "o" — Orange, Ox</li>
+<li><strong>Pp</strong> — sound "p" — Parrot, Pen</li>
+<li><strong>Qq</strong> — sound "kw" — Queen, Quilt</li>
+<li><strong>Rr</strong> — sound "r" — Rabbit, Rose</li>
+<li><strong>Ss</strong> — sound "s" — Sun, Snake</li>
+<li><strong>Tt</strong> — sound "t" — Tiger, Table</li>
+<li><strong>Uu</strong> — sound "u" — Umbrella, Up</li>
+<li><strong>Vv</strong> — sound "v" — Van, Violin</li>
+<li><strong>Ww</strong> — sound "w" — Watch, Water</li>
+<li><strong>Xx</strong> — sound "ks" — Box, Fox</li>
+<li><strong>Yy</strong> — sound "y" — Yak, Yellow</li>
+<li><strong>Zz</strong> — sound "z" — Zebra, Zip</li>
+</ul>
+<h3 style="color:#0F766E">Simple Words to Read</h3>
+<p>cat, bat, hat, mat, dog, log, sun, run, cup, bus, egg, hen, pen, red, big, sit, top, box</p>
+<p>Read each word slowly by joining the sounds. For example: c-a-t = cat, s-u-n = sun.</p>
+<h3 style="color:#0F766E">Colours</h3>
+<ul>
+<li><span style="color:#DC2626"><strong>Red</strong></span> — apple, rose</li>
+<li><span style="color:#2563EB"><strong>Blue</strong></span> — sky, sea</li>
+<li><span style="color:#16A34A"><strong>Green</strong></span> — leaf, grass</li>
+<li><span style="color:#CA8A04"><strong>Yellow</strong></span> — banana, sun</li>
+<li><strong>Black</strong> — crow, hair</li>
+<li><strong>White</strong> — milk, cloud</li>
+<li><span style="color:#EA580C"><strong>Orange</strong></span> — orange, carrot</li>
+<li><span style="color:#DB2777"><strong>Pink</strong></span> — flower, dress</li>
+</ul>
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Write Aa to Zz in your notebook, one line daily.</li>
+<li>Say the sound and one word for each letter loudly.</li>
+<li>Circle the letter that starts the word: (c / b / s) — cat.</li>
+<li>Find five things at home and say their colours in English.</li>
+<li>Match the capital letter with its small letter: A–a, B–b, C–c.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1:</strong> How many letters are there in the English alphabet?<br /><strong>Ans:</strong> There are 26 letters in the English alphabet.</p>
+<p><strong>Q2:</strong> What is the sound of the letter B?<br /><strong>Ans:</strong> B says "b", like in Ball.</p>
+<p><strong>Q3:</strong> Name two words that start with S.<br /><strong>Ans:</strong> Sun and Snake.</p>
+<p><strong>Q4:</strong> What is the colour of a leaf?<br /><strong>Ans:</strong> A leaf is green.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Practice for 15 to 20 minutes daily. First teach sounds, then simple words. Do not force spelling of long words in Class 1. Praise the child, read together and point at letters on boards, books and packets at home.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

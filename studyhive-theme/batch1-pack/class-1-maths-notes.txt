@@ -1,0 +1,86 @@
+<p>Assalam-o-Alaikum! Class 1 Maths mein hum numbers ko pehchanna, 1 se 100 tak counting, asaan addition (jama) aur subtraction (tafreeq), aur basic shapes seekhenge. Yeh notes chhote bachon ke liye asaan zuban mein hain, misalon ke saath, taake ghar par practice bhi mazay se ho sake.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>1 se 100 tak counting bolna aur likhna</li>
+<li>Numbers se pehle (before), baad (after) aur darmiyan (between) wala number</li>
+<li>Asaan addition — do numbers ko jama karna</li>
+<li>Asaan subtraction — ek number mein se dusra kam karna</li>
+<li>Basic shapes: circle, square, triangle aur rectangle pehchanna</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+
+<h3>1. Counting 1 se 100</h3>
+<p>Pehle 1 se 10 tak yaad karein: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. Phir har das ke baad aage barhein:</p>
+<ul>
+<li>11, 12, 13, 14, 15, 16, 17, 18, 19, 20</li>
+<li>21, 22, 23, 24, 25, 26, 27, 28, 29, 30</li>
+<li>31, 32, 33, 34, 35, 36, 37, 38, 39, 40</li>
+<li>41, 42, 43, 44, 45, 46, 47, 48, 49, 50</li>
+<li>51, 52, 53, 54, 55, 56, 57, 58, 59, 60</li>
+<li>61, 62, 63, 64, 65, 66, 67, 68, 69, 70</li>
+<li>71, 72, 73, 74, 75, 76, 77, 78, 79, 80</li>
+<li>81, 82, 83, 84, 85, 86, 87, 88, 89, 90</li>
+<li>91, 92, 93, 94, 95, 96, 97, 98, 99, 100</li>
+</ul>
+<p><b>Tareeqa:</b> Roz ungliyon par ya cheezon ko gin kar counting bole. Misal: 5 pencils ginein — 1, 2, 3, 4, 5.</p>
+<p><b>Before / After / Between:</b> 7 se pehle 6 aata hai, 7 ke baad 8 aata hai, aur 6 aur 8 ke darmiyan 7 hai.</p>
+
+<h3>2. Addition (Jama Karna)</h3>
+<p>Addition ka matlab hai do cheezon ko mila kar kul kitni ho gayin. Nishan hai <b>+</b> aur jawab ke liye <b>=</b> lagta hai.</p>
+<p><b>Misal 1:</b><br>
+Given: 3 + 2 = ?<br>
+Tareeqa: 3 ungliyan kholein, phir 2 aur kholein, sab gin lein.<br>
+Answer: 3 + 2 = 5</p>
+<p><b>Misal 2:</b><br>
+Given: Ali ke paas 4 aam hain, ammi ne 3 aur diye. Kul kitne hue?<br>
+Answer: 4 + 3 = 7 aam</p>
+<p><b>Misal 3:</b><br>
+Given: 6 + 4 = ?<br>
+Answer: 6 + 4 = 10</p>
+
+<h3>3. Subtraction (Kam Karna)</h3>
+<p>Subtraction ka matlab hai kuch cheezein nikaal dena, phir kitni bachein. Nishan hai <b>-</b>.</p>
+<p><b>Misal 1:</b><br>
+Given: 5 - 2 = ?<br>
+Tareeqa: 5 ungliyan kholein, 2 band kar dein, baqi gin lein.<br>
+Answer: 5 - 2 = 3</p>
+<p><b>Misal 2:</b><br>
+Given: Sara ke paas 8 toffiyan thein, 3 dost ko de dein. Kitni bachein?<br>
+Answer: 8 - 3 = 5 toffiyan</p>
+<p><b>Misal 3:</b><br>
+Given: 10 - 4 = ?<br>
+Answer: 10 - 4 = 6</p>
+
+<h3>4. Shapes (Shaklein)</h3>
+<ul>
+<li><b>Circle (Gola):</b> gol shakl, jaise giend ya sooraj.</li>
+<li><b>Square (Murabba):</b> chaar barabar side wali shakl, jaise khirki ka sheesha.</li>
+<li><b>Triangle (Musallas):</b> teen side wali shakl, jaise samosa.</li>
+<li><b>Rectangle (Mustateel):</b> lambi shakl, jaise kitaab ya darwaza.</li>
+</ul>
+<p>Ghar mein har shakl ki ek cheez dhoondh kar naam bole — yeh sab se mazaydar tareeqa hai.</p>
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>1 se 50 tak counting zor se bole, phir copy par likhe.</li>
+<li>Yeh sawal hal karein: 2 + 3, 5 + 4, 7 + 2, 9 - 3, 6 - 1, 10 - 5.</li>
+<li>Copy par ek circle, ek square, ek triangle aur ek rectangle bana kar rang bhare.</li>
+<li>10 se pehle aur 10 ke baad wala number likhe.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><b>Sawal 1:</b> 15 ke baad konsa number aata hai?<br>
+<b>Jawab:</b> 16</p>
+<p><b>Sawal 2:</b> 4 + 5 kitne hote hain?<br>
+<b>Jawab:</b> 9</p>
+<p><b>Sawal 3:</b> 9 - 4 kitne bachte hain?<br>
+<b>Jawab:</b> 5</p>
+<p><b>Sawal 4:</b> Samosa kis shape jaisa hota hai?<br>
+<b>Jawab:</b> Triangle (musallas) jaisa.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Roz sirf 10 minute practice kaafi hai. Bachay ko cheezon se ginna sikhayein — pencils, phal, seedhiyan. Ghalti par daantein nahi, dobara ginne ka kahein. Counting pehle bolna, phir likhna sikhayein, aur addition/subtraction ungliyon se shuru karein.</p>
+
+<p><b>PDF jald aa raha hai.</b></p>
