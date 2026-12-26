@@ -1,0 +1,45 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#065F46,#34D399 60%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🏛️</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 7 Social Study Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 7 · Social Study · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 7 Social Study! Is post mein hum Sindh ki tareekh ka taaruf aur Pakistan ki aabadi aur bare shehron ko samjhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Mohenjo-daro: qadeem tehzeeb</li>
+<li>Sindh mein Islam ki aamad ka taaruf</li>
+<li>Pakistan ki aabadi aur bare sheher</li>
+<li>Dehi aur shehri zindagi ka farq</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Mohenjo-daro</h3>
+<p>Mohenjo-daro Sindh mein waqe duniya ki qadeem tareen tehzeebon mein se ek hai. Wahan pakki eenton ke ghar, naaliyan aur ek bara talaab (Great Bath) mila hai, jo us daur ki taraqqi ko zahir karta hai.</p>
+<h3 style="color:#0F766E">Sindh ki Tareekh ka Taaruf</h3>
+<p>Sindh ko "Bab-ul-Islam" kaha jata hai kyunke bar-e-sagheer mein Islam ki roshni yahin se phaili. Muhammad bin Qasim 712 eisvi mein Sindh aaye. Baad mein Sindh ke mashhoor buzurgon aur shairon ne is sarzameen ko ilmi markaz banaya.</p>
+<h3 style="color:#0F766E">Aabadi aur Sheher</h3>
+<ul>
+<li>Pakistan duniya ke zyada aabadi walay mulkon mein se hai.</li>
+<li>Bare sheher: Karachi, Lahore, Faisalabad, Rawalpindi, Hyderabad.</li>
+<li>Shehron mein rozgaar aur sahulatain zyada, dehaat mein zaraat ahem hai.</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Mohenjo-daro par paanch jumlay likhein.</li>
+<li>Sindh ko Bab-ul-Islam kyun kehte hain?</li>
+<li>Pakistan ke paanch bare shehron ke naam likhein.</li>
+<li>Dehi aur shehri zindagi ke teen farq likhein.</li>
+<li>Apne sheher ya gaon par paragraph likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Mohenjo-daro kahan hai?</strong><br />Ans: Sindh mein, Larkana ke qareeb.</p>
+<p><strong>Q2: Muhammad bin Qasim kab Sindh aaye?</strong><br />Ans: 712 eisvi mein.</p>
+<p><strong>Q3: Pakistan ka sab se bara sheher konsa hai?</strong><br />Ans: Karachi.</p>
+<p><strong>Q4: Dehaat mein ahem pesha kya hai?</strong><br />Ans: Zaraat (kheti baari).</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay ko tareekhi maqamat ki tasaveer dikhayein. Apne ilaqay ki tareekh baron se sunwayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

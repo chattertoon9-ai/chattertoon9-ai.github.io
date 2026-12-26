@@ -1,0 +1,49 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#115E59,#0D9488 60%,#F97316);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🌿</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 6 Sindhi Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 6 · Sindhi · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;line-height:2;font-size:18px;text-align:right;">
+<p>ڪلاس 6 سنڌي ۾ ڀلي ڪري آيا! هاڻي اسان اسم ۽ فعل جا قسم، درخواست لکڻ ۽ خلاصو لکڻ سکنداسين.</p>
+
+<h2 style="color:#0F766E">هن پوسٽ ۾ ڇا سکندا</h2>
+<ul>
+<li>اسم جا قسم: اسم عام ۽ اسم خاص</li>
+<li>فعل جا قسم: فعل لازم ۽ فعل متعدي</li>
+<li>درخواست لکڻ جو طريقو</li>
+<li>خلاصو لکڻ جي بنياد</li>
+</ul>
+
+<h2 style="color:#0F766E">اهم نڪتا / سکڻ جو طريقو</h2>
+<h3 style="color:#0F766E">اسم جا قسم</h3>
+<ul>
+<li><strong>اسم عام</strong> — عام نالو: ڇوڪرو، شهر، ڪتاب</li>
+<li><strong>اسم خاص</strong> — خاص نالو: علي، ڪراچي، قرآن مجيد</li>
+</ul>
+<h3 style="color:#0F766E">فعل جا قسم</h3>
+<ul>
+<li><strong>فعل لازم</strong> — جنهن کي مفعول جي ضرورت نه هجي: ٻار سمهي ٿو.</li>
+<li><strong>فعل متعدي</strong> — جنهن کي مفعول گهرجي: ٻار ڪتاب پڙهي ٿو.</li>
+</ul>
+<h3 style="color:#0F766E">درخواست</h3>
+<p>درخواست جا حصا: بخدمت جناب پرنسپل صاحب، اسڪول جو نالو، عنوان، مضمون (سبب)، العارض، نالو، ڪلاس ۽ تاريخ. ٻولي مختصر ۽ ادب واري رکو.</p>
+<h3 style="color:#0F766E">خلاصو لکڻ</h3>
+<p>خلاصو اصل عبارت جو مختصر بيان آهي. اهم نڪتا پنهنجن لفظن ۾ لکو، مثالون ۽ تفصيل ڇڏي ڏيو. خلاصو اصل جو لڳ ڀڳ هڪ ٽيون حصو هجڻ گهرجي.</p>
+
+
+<h2 style="color:#0F766E">مشق جي سرگرمي</h2>
+<ol>
+<li>اسم عام ۽ اسم خاص جون پنج پنج مثالون لکو.</li>
+<li>فعل لازم ۽ متعدي جا ٻه ٻه جملا ٺاهيو.</li>
+<li>بيماري جي موڪل جي درخواست لکو.</li>
+<li>هڪ پيراگراف جو خلاصو ٽن جملن ۾ لکو.</li>
+<li>پنهنجي پسند جي ڪتاب تي پيراگراف لکو.</li>
+</ol>
+
+<h2 style="color:#0F766E">سوال جواب</h2>
+<p><strong>سوال 1: اسم خاص ڪنهن کي چئبو آهي؟</strong><br />جواب: ڪنهن خاص شخص، جاءِ يا شيءِ جي نالي کي.</p>
+<p><strong>سوال 2: ”ٻار ڪتاب پڙهي ٿو“ ۾ فعل ڪهڙو آهي؟</strong><br />جواب: فعل متعدي، ڇاڪاڻ ته مفعول ”ڪتاب“ موجود آهي.</p>
+<p><strong>سوال 3: درخواست ۾ عنوان ڇو لکبو آهي؟</strong><br />جواب: ته جيئن پڙهندڙ کي هڪدم موضوع معلوم ٿي وڃي.</p>
+<p><strong>سوال 4: خلاصو اصل عبارت جو ڪيترو هجڻ گهرجي؟</strong><br />جواب: لڳ ڀڳ هڪ ٽيون حصو.</p>
+
+<h2 style="color:#0F766E">والدين لاءِ نوٽ</h2>
+<p>ٻار کي اخبار يا ڪهاڻي جو هڪ پيراگراف پڙهي خلاصو لکڻ جي عادت وجهو.</p>
+
+<p><em>هن پوسٽ جي پي ڊي ايف جلد اچي رهي آهي.</em></p>
+</div>

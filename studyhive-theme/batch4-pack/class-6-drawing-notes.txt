@@ -1,0 +1,49 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0D9488,#5EEAD4 60%,#FB923C);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🎨</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 6 Drawing Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 6 · Drawing · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 6 Drawing! Ab hum insani chehra sahi tanasub se banana aur ek asar-daar poster design karna seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Chehre ka tanasub: aankhein darmiyan mein</li>
+<li>Naak, munh aur kaan ki jagah</li>
+<li>Poster: bara title, saaf paigham</li>
+<li>Rangon se tawajjo kheenchna</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Chehra Banana</h3>
+<ul>
+<li>Chehre ko lambay gol (oval) se shuru karein.</li>
+<li>Aankhein chehre ke bilkul darmiyan wali line par hoti hain.</li>
+<li>Naak aankhon aur thuddi ke darmiyan, munh naak ke neeche.</li>
+<li>Kaan aankhon se naak ki line tak hote hain.</li>
+</ul>
+<h3 style="color:#0F766E">Poster Design</h3>
+<ul>
+<li>Title bare aur saaf haroof mein likhein.</li>
+<li>Paigham mukhtasar rakhein — ek poster, ek baat.</li>
+<li>Tasveer aur rang paigham se milte julte hon.</li>
+<li>Khali jagah bhi design ka hissa hai, har jagah na bharein.</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Tanasub ki lines ke saath chehra banayein.</li>
+<li>Safai par ek poster design karein.</li>
+<li>Darakht lagane par poster banayein.</li>
+<li>Apne dost ka chehra dekh kar banayein.</li>
+<li>Ek hi poster do rangon ke mel se bana kar farq dekhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Aankhein chehre mein kahan hoti hain?</strong><br />Ans: Bilkul darmiyan wali line par.</p>
+<p><strong>Q2: Poster ka title kaisa hona chahiye?</strong><br />Ans: Bara aur saaf.</p>
+<p><strong>Q3: Ek poster mein kitne paigham hon?</strong><br />Ans: Ek wazeh paigham.</p>
+<p><strong>Q4: Chehra kis shape se shuru karte hain?</strong><br />Ans: Lambay gol (oval) se.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay ko aaine mein apna chehra dekh kar tanasub samajhne dein. Poster school ki taqreeb ke liye banwayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

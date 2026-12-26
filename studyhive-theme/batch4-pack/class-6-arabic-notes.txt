@@ -1,0 +1,43 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#14B8A6 60%,#FDE68A);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🕋</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 6 Arabic Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 6 · Arabic · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="ar" style="font-family:'Noto Naskh Arabic',serif;line-height:2;font-size:18px;text-align:right;">
+<p>Class 6 Arabic mein khush aamdeed! Noon sakin ke baad ab hum meem sakin ke qawaid seekhein ge aur Surah An-Nasr tarjumay ke saath parhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Meem sakin ki pehchan: مْ</li>
+<li>Ikhfa-e-shafawi, idgham-e-shafawi, izhar-e-shafawi</li>
+<li>Surah An-Nasr tarjumay ke saath</li>
+<li>Masnoon duayein</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Meem Sakin ke Qawaid</h3>
+<ul>
+<li><strong>Ikhfa-e-shafawi</strong> — meem sakin ke baad ب aaye to meem chhupa kar ghunna se parhte hain: تَرْمِيهِمْ بِحِجَارَةٍ</li>
+<li><strong>Idgham-e-shafawi</strong> — meem sakin ke baad م aaye to dono mil jate hain: لَهُمْ مَا</li>
+<li><strong>Izhar-e-shafawi</strong> — baqi hurf par meem saaf parha jata hai: عَلَيْهِمْ وَلَا</li>
+</ul>
+<h3 style="color:#0F766E">Surah An-Nasr</h3>
+<p>إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ ۞ وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا ۞ فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ ۚ إِنَّهُ كَانَ تَوَّابًا</p><p>Tarjuma: Jab Allah ki madad aur fatah aa jaye, aur aap logon ko Allah ke deen mein jhund dar jhund dakhil hota dekhein, to apne Rab ki hamd ke saath tasbeeh karein aur us se maghfirat mangein, beshak woh bara tauba qubool karne wala hai.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Meem sakin ke teen qawaid misaal ke saath dohrayein.</li>
+<li>Surah An-Nasr yaad kar ke sunayein.</li>
+<li>Tilawat mein meem sakin ki jaghein nishan lagayein.</li>
+<li>Sone se pehle ki dua dohrayein.</li>
+<li>Roz paanch minute tilawat karein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Meem sakin ke baad ب aaye to kya hota hai?</strong><br />Ans: Ikhfa-e-shafawi — meem chhupa kar ghunna se parhte hain.</p>
+<p><strong>Q2: Idgham-e-shafawi kab hota hai?</strong><br />Ans: Meem sakin ke baad م aane par.</p>
+<p><strong>Q3: Surah An-Nasr mein kis cheez ki khushkhabri hai?</strong><br />Ans: Allah ki madad aur fatah ki.</p>
+<p><strong>Q4: Izhar-e-shafawi mein meem kaise parha jata hai?</strong><br />Ans: Saaf aur wazeh.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Tajweed sun kar seekhi jati hai. Bachay ki tilawat roz sunein aur narmi se durust karein.</p>
+
+<p><em>Is post ki PDF jald aa rahi hai.</em></p>
+</div>

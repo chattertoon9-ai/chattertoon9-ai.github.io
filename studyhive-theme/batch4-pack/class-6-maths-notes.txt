@@ -1,0 +1,55 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#14B8A6 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">📐</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 6 Maths Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 6 · Maths · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 6 Maths! Ab hum manfi numbers (integers), ratio aur proportion, aur algebra ki bunyad seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Integers: musbat aur manfi numbers</li>
+<li>Number line par jama tafreeq</li>
+<li>Ratio aur proportion</li>
+<li>Algebra: x ki qeemat nikaalna</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Integers</h3>
+<ul>
+<li>Integers: ... −3, −2, −1, 0, 1, 2, 3 ...</li>
+<li>5 + (−3) = 2</li>
+<li>−4 + 7 = 3</li>
+<li>−6 − 2 = −8</li>
+<li>Manfi number garam/sard darja hararat aur qarz mein istemal hota hai.</li>
+</ul>
+<h3 style="color:#0F766E">Ratio aur Proportion</h3>
+<p>Ratio do miqdaron ka muqabla hai. Class mein 20 larkay aur 15 larkiyan hon to ratio 20:15 = 4:3 hai.</p><ul>
+<li>Agar 3 kitaabein 300 rupay ki hain to 5 kitaabein 500 rupay ki hongi.</li>
+<li>2:5 = 6:15, ye proportion hai.</li>
+</ul>
+<h3 style="color:#0F766E">Algebra ki Bunyad</h3>
+<ul>
+<li>x + 5 = 12, to x = 7</li>
+<li>3x = 21, to x = 7</li>
+<li>x − 4 = 9, to x = 13</li>
+<li>Barabar ke dono taraf ek jaisa amal karein.</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Hal karein: −8 + 5, 6 − 10, −3 − 4.</li>
+<li>Ratio sada karein: 12:18, 25:35.</li>
+<li>x nikaalein: x + 9 = 20, 4x = 36, x − 7 = 11.</li>
+<li>Agar 4 pen 120 rupay ke hain to 7 pen kitne ke?</li>
+<li>Number line par −5 se 3 tak gin kar dikhayein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: −7 + 4 = ?</strong><br />Ans: −3.</p>
+<p><strong>Q2: 15:20 ka sada ratio kya hai?</strong><br />Ans: 3:4.</p>
+<p><strong>Q3: x + 6 = 14 mein x kya hai?</strong><br />Ans: 8.</p>
+<p><strong>Q4: Sab se bara manfi integer konsa hota hai?</strong><br />Ans: −1, kyunke ye zero ke sab se qareeb hai.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Manfi numbers ko darja hararat aur lift ki manzilon se samjhayein. Algebra ko "ghaib number" ka khel bana kar sikhayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

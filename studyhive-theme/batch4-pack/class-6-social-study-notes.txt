@@ -1,0 +1,49 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#164E63,#14B8A6 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🗺️</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 6 Social Study Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 6 · Social Study · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 6 Social Study! Is post mein hum Pakistan ki geography — pahar, darya, mausam aur zaraat — ko samjhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Pakistan ke pahari silsilay</li>
+<li>Darya-e-Sindh aur us ke maawin darya</li>
+<li>Mausam ki aqsaam</li>
+<li>Ahem faslein: gandum, kapas, chawal</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Pahar</h3>
+<ul>
+<li>Shumal mein Himalaya, Karakoram aur Hindukush ke silsilay hain.</li>
+<li>K2 duniya ki dusri sab se unchi choti hai, Pakistan mein hai.</li>
+<li>Maghrib mein Koh-e-Sulaiman aur Kirthar ke pahar hain.</li>
+</ul>
+<h3 style="color:#0F766E">Darya</h3>
+<p>Darya-e-Sindh Pakistan ka sab se bara darya hai. Punjab ke paanch darya — Jhelum, Chenab, Ravi, Beas aur Sutlej — is mein milte hain. Daryaon se nehron ke zariye kheton ko paani milta hai.</p>
+<h3 style="color:#0F766E">Mausam aur Faslein</h3>
+<ul>
+<li>Pakistan mein chaar mausam hote hain: bahar, garmi, khizaan, sardi.</li>
+<li><strong>Rabi faslein</strong> sardi mein: gandum, sarson.</li>
+<li><strong>Kharif faslein</strong> garmi mein: kapas, chawal, ganna.</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Pakistan ke naqshay mein Darya-e-Sindh nishan lagayein.</li>
+<li>Punjab ke paanch daryaon ke naam likhein.</li>
+<li>Rabi aur kharif faslon ki do do misaalein dein.</li>
+<li>K2 ke baare mein teen jumlay likhein.</li>
+<li>Apne ilaqay ke mausam par paragraph likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Pakistan ka sab se bara darya konsa hai?</strong><br />Ans: Darya-e-Sindh.</p>
+<p><strong>Q2: K2 duniya ki konsi unchi choti hai?</strong><br />Ans: Dusri sab se unchi.</p>
+<p><strong>Q3: Gandum konsi fasal hai?</strong><br />Ans: Rabi ki fasal.</p>
+<p><strong>Q4: Kapas kab boi jati hai?</strong><br />Ans: Garmi ke mausam mein, kharif fasal hai.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay ko Pakistan ka naqsha dekhne ki aadat dalwayein. Daryaon aur shehron ko naqshay par dhoondna sikhayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

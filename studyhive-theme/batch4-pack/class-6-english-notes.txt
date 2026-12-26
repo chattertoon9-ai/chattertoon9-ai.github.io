@@ -1,0 +1,56 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#14B8A6 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">📚</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 6 English Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 6 · English · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 6 English! Class 5 mein hum ne teen tenses seekhe thay. Ab hum parts of speech ko mukammal pehchanein ge aur continuous tense mein jumlay banana seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Parts of speech: noun, pronoun, verb, adjective, adverb</li>
+<li>Present continuous: is/am/are + verb-ing</li>
+<li>Past continuous: was/were + verb-ing</li>
+<li>Application likhne ka tareeqa</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Parts of Speech</h3>
+<ul>
+<li><strong>Noun</strong> — naam: Ali, school, book</li>
+<li><strong>Pronoun</strong> — noun ki jagah: he, she, they</li>
+<li><strong>Verb</strong> — kaam: read, play, write</li>
+<li><strong>Adjective</strong> — khoobi: big, red, happy</li>
+<li><strong>Adverb</strong> — kaam ka tareeqa: quickly, slowly, daily</li>
+</ul>
+<h3 style="color:#0F766E">Present Continuous</h3>
+<p>Jo kaam abhi ho raha ho: is/am/are + verb ke saath ing.</p><ul>
+<li>I <strong>am reading</strong> a book now.</li>
+<li>She <strong>is playing</strong> in the ground.</li>
+<li>They <strong>are going</strong> to school.</li>
+</ul>
+<h3 style="color:#0F766E">Past Continuous</h3>
+<p>Jo kaam guzre waqt mein jaari tha: was/were + verb-ing.</p><ul>
+<li>I <strong>was writing</strong> homework at 8 pm.</li>
+<li>They <strong>were playing</strong> when it rained.</li>
+</ul>
+<h3 style="color:#0F766E">Application</h3>
+<p>Application ke hisse: To, The Principal, school ka naam, subject, body (wajah), Your obediently, naam aur class. Zaban mukhtasar aur polite rakhein.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Har part of speech ki do misaalein likhein.</li>
+<li>Present continuous mein paanch jumlay banayein.</li>
+<li>Past continuous mein teen jumlay banayein.</li>
+<li>Bimari ki chhutti ke liye application likhein.</li>
+<li>Ek paragraph parh kar nouns aur verbs nishan lagayein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Adverb kise kehte hain?</strong><br />Ans: Jo word verb ke kaam ka tareeqa bataye, jaisay quickly.</p>
+<p><strong>Q2: "She is reading" konsa tense hai?</strong><br />Ans: Present continuous.</p>
+<p><strong>Q3: Past continuous mein was/were ke baad kya lagta hai?</strong><br />Ans: Verb ke saath ing.</p>
+<p><strong>Q4: Application mein subject kyun likhte hain?</strong><br />Ans: Taake parhne walay ko foran pata chale application kis baare mein hai.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Roz English ke paanch jumlay bolne ki mashq karwayein. Application aur paragraph khud likhne dein, sirf rehnumai karein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

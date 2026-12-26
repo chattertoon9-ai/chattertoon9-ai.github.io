@@ -1,0 +1,51 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#2DD4BF 60%,#FACC15);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🕌</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 6 Islamiat Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 6 · Islamiat · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;line-height:2;font-size:18px;text-align:right;">
+<p>جماعت ششم (کلاس 6) اسلامیات میں خوش آمدید! اس پوسٹ میں بچے قرآن مجید کا تعارف، نماز کی اہمیت اور معاشرتی اخلاق سیکھیں گے۔</p>
+
+<h2 style="color:#0F766E">اس پوسٹ میں کیا سیکھیں گے</h2>
+<ul>
+<li>قرآن مجید: آخری آسمانی کتاب</li>
+<li>سورتیں، آیات اور پارے</li>
+<li>نماز کی اہمیت اور فوائد</li>
+<li>معاشرتی اخلاق: سلام، صفائی، پڑوسی کے حقوق</li>
+</ul>
+
+<h2 style="color:#0F766E">اہم نکات / سیکھنے کا طریقہ</h2>
+<h3 style="color:#0F766E">قرآن مجید کا تعارف</h3>
+<p>قرآن مجید اللہ تعالیٰ کی آخری کتاب ہے جو نبی کریم ﷺ پر نازل ہوئی۔ اس میں 114 سورتیں اور 30 پارے ہیں۔ سب سے پہلی سورت الفاتحہ اور سب سے لمبی سورت البقرہ ہے۔</p>
+<h3 style="color:#0F766E">نماز کی اہمیت</h3>
+<ul>
+<li>نماز اسلام کا دوسرا رکن ہے۔</li>
+<li>دن میں پانچ نمازیں فرض ہیں: فجر، ظہر، عصر، مغرب، عشاء۔</li>
+<li>نماز بے حیائی اور برائی سے روکتی ہے۔</li>
+<li>نماز وقت کی پابندی اور نظم و ضبط سکھاتی ہے۔</li>
+</ul>
+<h3 style="color:#0F766E">معاشرتی اخلاق</h3>
+<ul>
+<li>ملاقات پر سلام کرنا</li>
+<li>اپنے اردگرد صفائی رکھنا</li>
+<li>پڑوسیوں کے حقوق کا خیال رکھنا</li>
+<li>راستے سے تکلیف دہ چیز ہٹانا بھی صدقہ ہے۔</li>
+</ul>
+
+
+<h2 style="color:#0F766E">مشق کی سرگرمی</h2>
+<ol>
+<li>قرآن مجید کی سورتوں اور پاروں کی تعداد لکھیں۔</li>
+<li>پانچ نمازوں کے نام اور اوقات لکھیں۔</li>
+<li>نماز کے تین فوائد لکھیں۔</li>
+<li>پڑوسی کے تین حقوق لکھیں۔</li>
+<li>آج سلام کرنے کی عادت پر عمل کر کے بتائیں۔</li>
+</ol>
+
+<h2 style="color:#0F766E">سوال جواب</h2>
+<p><strong>سوال 1: قرآن مجید میں کتنی سورتیں ہیں؟</strong><br />جواب: 114 سورتیں۔</p>
+<p><strong>سوال 2: سب سے لمبی سورت کون سی ہے؟</strong><br />جواب: سورہ البقرہ۔</p>
+<p><strong>سوال 3: دن میں کتنی نمازیں فرض ہیں؟</strong><br />جواب: پانچ۔</p>
+<p><strong>سوال 4: راستے سے تکلیف دہ چیز ہٹانے کا کیا اجر ہے؟</strong><br />جواب: یہ صدقہ ہے۔</p>
+
+<h2 style="color:#0F766E">والدین کے لیے نوٹ</h2>
+<p>بچے کے ساتھ نماز کی پابندی کی مشق کریں اور قرآن کی تلاوت کا روزانہ معمول بنائیں۔</p>
+
+<p><em>اس پوسٹ کی پی ڈی ایف جلد آ رہی ہے۔</em></p>
+</div>

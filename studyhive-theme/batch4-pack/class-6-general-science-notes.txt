@@ -1,0 +1,50 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#065F46,#34D399 60%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🔬</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 6 General Science Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 6 · General Science · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 6 General Science! Ab hum zinda cheezon ki sab se chhoti ikai cell, force aur motion, aur energy ki aqsaam ko samjhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Cell: zindagi ki bunyadi ikai</li>
+<li>Force: dhakka aur khenchna</li>
+<li>Motion aur raftaar ka taaruf</li>
+<li>Energy ki aqsaam: roshni, garmi, bijli</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Cell</h3>
+<p>Har zinda cheez chhote chhote cells se bani hai. Cell ke ahem hisse nucleus (markaz), cytoplasm aur cell membrane hain. Podhon ke cell mein cell wall bhi hoti hai.</p>
+<h3 style="color:#0F766E">Force aur Motion</h3>
+<ul>
+<li>Force dhakka ya khenchna hai, is se cheez chalti, rukti ya rukh badalti hai.</li>
+<li>Raftaar = faasla ÷ waqt.</li>
+<li>Ragar (friction) cheezon ko slow karti hai.</li>
+</ul>
+<h3 style="color:#0F766E">Energy</h3>
+<ul>
+<li><strong>Roshni ki energy</strong> — sooraj, bulb</li>
+<li><strong>Garmi ki energy</strong> — aag, sooraj</li>
+<li><strong>Bijli ki energy</strong> — pankha, TV chalati hai</li>
+<li><strong>Harkat ki energy</strong> — chalti gaari, behta paani</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Cell ki tasveer bana kar hisso ke naam likhein.</li>
+<li>Force ki paanch roz-marra misaalein dein.</li>
+<li>Ek gaari 100 km 2 ghantay mein jaye to raftaar kya hai?</li>
+<li>Energy ki har qisam ki ek misaal likhein.</li>
+<li>Ragar ke faiday aur nuqsan likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Zindagi ki bunyadi ikai kya hai?</strong><br />Ans: Cell.</p>
+<p><strong>Q2: Force kise kehte hain?</strong><br />Ans: Dhakka ya khenchne ko.</p>
+<p><strong>Q3: Raftaar ka formula kya hai?</strong><br />Ans: Faasla taqseem waqt.</p>
+<p><strong>Q4: Podhon ke cell mein khaas hissa konsa hai?</strong><br />Ans: Cell wall.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Chhote tajurbe karwayein — gaari dhakelna, baraf par phisalna. Sawal "kyun" poochne ki hosla afzai karein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

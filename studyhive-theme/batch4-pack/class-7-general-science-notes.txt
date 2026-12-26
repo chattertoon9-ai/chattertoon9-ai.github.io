@@ -1,0 +1,50 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0D9488,#5EEAD4 60%,#FB923C);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🔬</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 7 General Science Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 7 · General Science · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 7 General Science! Ab hum elements aur compounds, roshni ke aks (reflection) aur mahol ki hifazat ko samjhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Element aur compound ka farq</li>
+<li>Ahem elements: oxygen, hydrogen, carbon</li>
+<li>Roshni ka aks aur saaya</li>
+<li>Mahol ki aaloodgi aur hifazat</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Element aur Compound</h3>
+<ul>
+<li><strong>Element</strong> — ek hi qisam ke atoms: oxygen, loha, sona</li>
+<li><strong>Compound</strong> — do ya zyada elements ka mel: paani (H2O), namak (NaCl)</li>
+<li>Paani hydrogen aur oxygen se banta hai.</li>
+</ul>
+<h3 style="color:#0F766E">Roshni ka Aks</h3>
+<p>Roshni seedhi line mein chalti hai. Aaine par par kar wapas murti hai, ise reflection kehte hain. Jab roshni kisi cheez se ruk jaye to peeche saaya banta hai.</p>
+<h3 style="color:#0F766E">Mahol ki Hifazat</h3>
+<ul>
+<li>Darakht lagana aur un ki hifazat karna</li>
+<li>Kachra idhar udhar na phenkna</li>
+<li>Paani aur bijli zaya na karna</li>
+<li>Plastic ka istemal kam karna</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Element aur compound ki teen teen misaalein dein.</li>
+<li>Paani ka formula likh kar samjhayein.</li>
+<li>Aaine se roshni ka aks tajurbay se dikhayein.</li>
+<li>Mahol ki hifazat ke paanch tareeqay likhein.</li>
+<li>Apne school mein safai ka jaiza le kar report likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Paani element hai ya compound?</strong><br />Ans: Compound, H2O.</p>
+<p><strong>Q2: Roshni kis line mein chalti hai?</strong><br />Ans: Seedhi line mein.</p>
+<p><strong>Q3: Saaya kab banta hai?</strong><br />Ans: Jab roshni kisi cheez se ruk jaye.</p>
+<p><strong>Q4: Mahol ki hifazat ka ek tareeqa batayein.</strong><br />Ans: Darakht lagana.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Ghar par chhote tajurbe karwayein — aaina, torch aur saaya. Mahol ki hifazat par amal kar ke dikhayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

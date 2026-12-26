@@ -1,0 +1,44 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#14B8A6 60%,#FDE68A);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🎨</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 7 Drawing Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 7 · Drawing · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 7 Drawing! Ab hum manzar (landscape) ki tarkeeb — aage, darmiyan aur peeche ke hisse — aur khush khatti ki bunyad seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Manzar ke teen hisse: foreground, middle, background</li>
+<li>Aasman, zameen aur markazi cheez</li>
+<li>Khush khatti: qalam pakarna aur harf ki shaklein</li>
+<li>Rangon ki hum-ahangi</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Manzar ki Tarkeeb</h3>
+<ul>
+<li><strong>Foreground</strong> — sab se aage, bari aur wazeh cheezein</li>
+<li><strong>Middle ground</strong> — darmiyan ka hissa</li>
+<li><strong>Background</strong> — peeche, pahar aur aasman, halke rang</li>
+<li>Markazi cheez (darakht, ghar) ko ek taraf rakhein, bilkul beech mein nahi.</li>
+</ul>
+<h3 style="color:#0F766E">Khush Khatti</h3>
+<p>Qalam ko sahi zawiye par pakrein. Pehle seedhi aur gol lakeeron ki mashq karein, phir haroof ki shaklein banayein. Ek lafz ko bare aur khoobsurat andaaz mein likhna calligraphy hai.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Teen hisson wala manzar banayein.</li>
+<li>Apna naam khush khatti mein likhein.</li>
+<li>Sooraj ghuroob ka manzar garam rangon se banayein.</li>
+<li>Gaon ka manzar bana kar markazi cheez wazeh karein.</li>
+<li>Ek lafz ko teen mukhtalif andaaz mein likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Manzar ke teen hisse kon se hain?</strong><br />Ans: Foreground, middle ground aur background.</p>
+<p><strong>Q2: Background ke rang kaise hon?</strong><br />Ans: Halke.</p>
+<p><strong>Q3: Khush khatti kise kehte hain?</strong><br />Ans: Haroof ko khoobsurat andaaz mein likhne ko.</p>
+<p><strong>Q4: Markazi cheez kahan rakhein?</strong><br />Ans: Ek taraf, bilkul beech mein nahi.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay ko asal manzar dekh kar banane dein. Khush khatti ki roz thori mashq karwayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

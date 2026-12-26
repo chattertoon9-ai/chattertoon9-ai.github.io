@@ -1,0 +1,51 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#2DD4BF 60%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">📚</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 7 English Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 7 · English · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 7 English! Ab hum active aur passive voice, direct aur indirect speech ka taaruf, aur mukammal essay likhna seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Active aur passive voice ka farq</li>
+<li>Passive banana: be + past participle</li>
+<li>Direct aur indirect speech ka taaruf</li>
+<li>Essay: introduction, body, conclusion</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Active aur Passive</h3>
+<ul>
+<li><strong>Active:</strong> Ali writes a letter.</li>
+<li><strong>Passive:</strong> A letter is written by Ali.</li>
+<li><strong>Active:</strong> She cooked food.</li>
+<li><strong>Passive:</strong> Food was cooked by her.</li>
+<li>Passive mein object pehle aata hai aur verb ki teesri form lagti hai.</li>
+</ul>
+<h3 style="color:#0F766E">Direct aur Indirect</h3>
+<ul>
+<li><strong>Direct:</strong> He said, "I am busy."</li>
+<li><strong>Indirect:</strong> He said that he was busy.</li>
+<li>Indirect mein inverted commas khatm ho jate hain aur tense peeche chala jata hai.</li>
+</ul>
+<h3 style="color:#0F766E">Essay Writing</h3>
+<p>Essay ke teen hisse: introduction (topic ka taaruf), body (nukaat tafseel se) aur conclusion (khulasa). Har nukaat naya paragraph rakhein.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Paanch active jumlon ko passive mein badlein.</li>
+<li>Teen direct jumlon ko indirect mein badlein.</li>
+<li>"My Aim in Life" par essay likhein.</li>
+<li>Ek kahani parh kar us ka khulasa likhein.</li>
+<li>Verb ki teen forms ki list banayein: write, speak, break, choose.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Passive voice mein verb ki konsi form lagti hai?</strong><br />Ans: Teesri form (past participle).</p>
+<p><strong>Q2: "The door was opened by him" konsi voice hai?</strong><br />Ans: Passive voice.</p>
+<p><strong>Q3: Indirect speech mein kya khatm ho jata hai?</strong><br />Ans: Inverted commas.</p>
+<p><strong>Q4: Essay ke teen hisse kon se hain?</strong><br />Ans: Introduction, body aur conclusion.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay ko roz ek paragraph English mein likhne ki aadat dalwayein. Grammar ko jumlon mein istemal kar ke sikhayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

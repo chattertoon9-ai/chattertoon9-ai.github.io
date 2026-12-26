@@ -1,0 +1,43 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#14B8A6 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🕋</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 7 Arabic Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 7 · Arabic · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="ar" style="font-family:'Noto Naskh Arabic',serif;line-height:2;font-size:18px;text-align:right;">
+<p>Class 7 Arabic mein khush aamdeed! Ab hum madd (awaz ko lamba karna) ke bunyadi qawaid seekhein ge aur Surah Al-Asr tarjumay ke saath parhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Madd: awaz lambi karna</li>
+<li>Huroof-e-madd: ا، و، ی</li>
+<li>Madd-e-asli do harkat</li>
+<li>Surah Al-Asr tarjumay ke saath</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Madd ke Qawaid</h3>
+<ul>
+<li><strong>Huroof-e-madd</strong> teen hain: alif (ا), waw (و), ya (ی) jab ye sakin hon aur pehle mutabiq harkat ho.</li>
+<li><strong>Madd-e-asli</strong> do harkat ke barabar lamba parha jata hai: قَالَ، يَقُولُ، قِيلَ</li>
+<li>Madd ki miqdaar ustaad ki awaz sun kar seekhi jati hai.</li>
+</ul>
+<h3 style="color:#0F766E">Surah Al-Asr</h3>
+<p>وَالْعَصْرِ ۞ إِنَّ الْإِنسَانَ لَفِي خُسْرٍ ۞ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ</p><p>Tarjuma: Zamane ki qasam! Beshak insaan khasaray mein hai, siwaye un logon ke jo imaan laye, naik amal kiye, ek dusre ko haq ki talqeen ki aur sabr ki talqeen ki.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Huroof-e-madd ki misaalein tilawat se dhoondein.</li>
+<li>Madd-e-asli walay paanch alfaz parhein.</li>
+<li>Surah Al-Asr yaad kar ke sunayein.</li>
+<li>Surah Al-Asr ke chaar nukaat likhein.</li>
+<li>Roz paanch minute tilawat karein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Huroof-e-madd kon se hain?</strong><br />Ans: Alif, waw aur ya.</p>
+<p><strong>Q2: Madd-e-asli kitna lamba hota hai?</strong><br />Ans: Do harkat ke barabar.</p>
+<p><strong>Q3: Surah Al-Asr mein khasaray se bachne ki shartein kya hain?</strong><br />Ans: Imaan, naik amal, haq aur sabr ki talqeen.</p>
+<p><strong>Q4: قَالَ mein madd konsa hai?</strong><br />Ans: Madd-e-asli, alif ki wajah se.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Tilawat mein madd ki miqdaar sun kar aati hai. Bachay ko qari ki awaz ke saath dohraye ki mashq karwayein.</p>
+
+<p><em>Is post ki PDF jald aa rahi hai.</em></p>
+</div>

@@ -1,0 +1,241 @@
+{
+ "batch": 4,
+ "blog": "studyhive9.blogspot.com",
+ "note": "Class 6 ke 9 + Class 7 ke 9 subjects = 18 posts. Labels theme CLASS_SUBJECTS se exact. Har post CSS gradient banner alag, reuse nahi. Publish se pehle dedupe feed check lazmi (Class 6/7 live 0, 26 Dec).",
+ "posts": [
+  {
+   "n": 1,
+   "title": "Class 6 English Notes — Parts of Speech aur Continuous Tense",
+   "labels": [
+    "Class 6",
+    "English",
+    "StudyHive"
+   ],
+   "permalink": "class-6-english-notes",
+   "search_description": "Class 6 English notes: parts of speech, present aur past continuous tense, application likhna.",
+   "body_file": "class-6-english-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: grammar book aur qalam, text Class 6 English"
+  },
+  {
+   "n": 2,
+   "title": "Class 6 Urdu Notes — اسم و فعل کی اقسام اور درخواست",
+   "labels": [
+    "Class 6",
+    "Urdu",
+    "StudyHive"
+   ],
+   "permalink": "class-6-urdu-notes",
+   "search_description": "Class 6 Urdu notes: ism aur fail ki aqsaam, darkhwast likhna aur khulasa naweesi, Urdu script mein.",
+   "body_file": "class-6-urdu-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Urdu darkhwast aur qalam, text Class 6 Urdu"
+  },
+  {
+   "n": 3,
+   "title": "Class 6 Sindhi Notes — اسم ۽ فعل جا قسم ۽ درخواست",
+   "labels": [
+    "Class 6",
+    "Sindhi",
+    "StudyHive"
+   ],
+   "permalink": "class-6-sindhi-notes",
+   "search_description": "Class 6 Sindhi notes: ism aen fail ja qism, darkhwast likhna aen khulasa, Sindhi script mein.",
+   "body_file": "class-6-sindhi-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Sindhi darkhwast aur qalam, text Class 6 Sindhi"
+  },
+  {
+   "n": 4,
+   "title": "Class 6 Islamiat Notes — قرآن مجید کا تعارف اور نماز کی اہمیت",
+   "labels": [
+    "Class 6",
+    "Islamiat",
+    "StudyHive"
+   ],
+   "permalink": "class-6-islamiat-notes",
+   "search_description": "Class 6 Islamiat notes: Quran Majeed ka taaruf, namaz ki ahmiyat aur muasharti akhlaq, Urdu script.",
+   "body_file": "class-6-islamiat-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Quran aur masjid, text Class 6 Islamiat"
+  },
+  {
+   "n": 5,
+   "title": "Class 6 Social Study Notes — Pakistan ki Geography aur Darya",
+   "labels": [
+    "Class 6",
+    "Social Study",
+    "StudyHive"
+   ],
+   "permalink": "class-6-social-study-notes",
+   "search_description": "Class 6 Social Study notes: Pakistan ke pahar, darya, mausam aur zaraat ka taaruf.",
+   "body_file": "class-6-social-study-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Pakistan naqsha aur darya, text Class 6 Social Study"
+  },
+  {
+   "n": 6,
+   "title": "Class 6 General Science Notes — Cell, Force aur Energy",
+   "labels": [
+    "Class 6",
+    "General Science",
+    "StudyHive"
+   ],
+   "permalink": "class-6-general-science-notes",
+   "search_description": "Class 6 General Science notes: cell ka taaruf, force aur motion, energy ki aqsaam.",
+   "body_file": "class-6-general-science-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: cell aur microscope, text Class 6 General Science"
+  },
+  {
+   "n": 7,
+   "title": "Class 6 Drawing Notes — Chehra (Portrait) aur Poster Design",
+   "labels": [
+    "Class 6",
+    "Drawing",
+    "StudyHive"
+   ],
+   "permalink": "class-6-drawing-notes",
+   "search_description": "Class 6 Drawing notes: chehre ke tanasub, poster design ke usool aur rangon ka istemal.",
+   "body_file": "class-6-drawing-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: chehra aur poster rang, text Class 6 Drawing"
+  },
+  {
+   "n": 8,
+   "title": "Class 6 Arabic Notes — میم ساکن کے قواعد اور سورہ النصر",
+   "labels": [
+    "Class 6",
+    "Arabic",
+    "StudyHive"
+   ],
+   "permalink": "class-6-arabic-notes",
+   "search_description": "Class 6 Arabic notes: meem sakin ke qawaid, Surah An-Nasr tarjumay ke saath aur duayein.",
+   "body_file": "class-6-arabic-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Arabic hurf aur masjid, text Class 6 Arabic"
+  },
+  {
+   "n": 9,
+   "title": "Class 6 Maths Notes — Integers, Ratio aur Algebra ki Bunyad",
+   "labels": [
+    "Class 6",
+    "Maths",
+    "StudyHive"
+   ],
+   "permalink": "class-6-maths-notes",
+   "search_description": "Class 6 Maths notes: integers jama tafreeq, ratio proportion aur algebra ka taaruf.",
+   "body_file": "class-6-maths-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: number line aur algebra, text Class 6 Maths"
+  },
+  {
+   "n": 10,
+   "title": "Class 7 English Notes — Active Passive aur Essay Writing",
+   "labels": [
+    "Class 7",
+    "English",
+    "StudyHive"
+   ],
+   "permalink": "class-7-english-notes",
+   "search_description": "Class 7 English notes: active passive voice, direct indirect ka taaruf aur essay writing.",
+   "body_file": "class-7-english-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: essay aur grammar, text Class 7 English"
+  },
+  {
+   "n": 11,
+   "title": "Class 7 Urdu Notes — جملے کی اقسام، تشبیہ اور استعارہ",
+   "labels": [
+    "Class 7",
+    "Urdu",
+    "StudyHive"
+   ],
+   "permalink": "class-7-urdu-notes",
+   "search_description": "Class 7 Urdu notes: jumlay ki aqsaam, tashbeeh istiaara aur mazmoon naweesi, Urdu script mein.",
+   "body_file": "class-7-urdu-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Urdu adab aur qalam, text Class 7 Urdu"
+  },
+  {
+   "n": 12,
+   "title": "Class 7 Sindhi Notes — جملي جا قسم، تشبيهه ۽ استعارو",
+   "labels": [
+    "Class 7",
+    "Sindhi",
+    "StudyHive"
+   ],
+   "permalink": "class-7-sindhi-notes",
+   "search_description": "Class 7 Sindhi notes: jumlay ja qism, tashbeeh istiaaro aen mazmoon, Sindhi script mein.",
+   "body_file": "class-7-sindhi-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Sindhi adab aur qalam, text Class 7 Sindhi"
+  },
+  {
+   "n": 13,
+   "title": "Class 7 Islamiat Notes — حقوق العباد اور معاشرتی زندگی",
+   "labels": [
+    "Class 7",
+    "Islamiat",
+    "StudyHive"
+   ],
+   "permalink": "class-7-islamiat-notes",
+   "search_description": "Class 7 Islamiat notes: huqooq-ul-ibaad, walidain aur ustaad ke huqooq, Urdu script mein.",
+   "body_file": "class-7-islamiat-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: masjid aur haath dua, text Class 7 Islamiat"
+  },
+  {
+   "n": 14,
+   "title": "Class 7 Social Study Notes — Sindh ki Tareekh aur Pakistan ki Aabadi",
+   "labels": [
+    "Class 7",
+    "Social Study",
+    "StudyHive"
+   ],
+   "permalink": "class-7-social-study-notes",
+   "search_description": "Class 7 Social Study notes: Sindh ki tareekh ka taaruf, Pakistan ki aabadi aur sheher.",
+   "body_file": "class-7-social-study-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Mohenjo-daro aur naqsha, text Class 7 Social Study"
+  },
+  {
+   "n": 15,
+   "title": "Class 7 General Science Notes — Elements, Roshni aur Mahol",
+   "labels": [
+    "Class 7",
+    "General Science",
+    "StudyHive"
+   ],
+   "permalink": "class-7-general-science-notes",
+   "search_description": "Class 7 General Science notes: elements compounds, roshni ka aks, aur mahol ki hifazat.",
+   "body_file": "class-7-general-science-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: flask aur roshni, text Class 7 General Science"
+  },
+  {
+   "n": 16,
+   "title": "Class 7 Drawing Notes — Manzar ki Tarkeeb aur Khush Khatti",
+   "labels": [
+    "Class 7",
+    "Drawing",
+    "StudyHive"
+   ],
+   "permalink": "class-7-drawing-notes",
+   "search_description": "Class 7 Drawing notes: manzar ki tarkeeb, khush khatti (calligraphy) ki bunyad aur rang.",
+   "body_file": "class-7-drawing-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: manzar aur khush khatti, text Class 7 Drawing"
+  },
+  {
+   "n": 17,
+   "title": "Class 7 Arabic Notes — مد کے قواعد اور سورہ العصر",
+   "labels": [
+    "Class 7",
+    "Arabic",
+    "StudyHive"
+   ],
+   "permalink": "class-7-arabic-notes",
+   "search_description": "Class 7 Arabic notes: madd ke qawaid ka taaruf, Surah Al-Asr tarjumay ke saath.",
+   "body_file": "class-7-arabic-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Arabic hurf aur ghari, text Class 7 Arabic"
+  },
+  {
+   "n": 18,
+   "title": "Class 7 Maths Notes — Percentage, Algebra aur Triangles",
+   "labels": [
+    "Class 7",
+    "Maths",
+    "StudyHive"
+   ],
+   "permalink": "class-7-maths-notes",
+   "search_description": "Class 7 Maths notes: percentage, algebraic expressions aur triangles ke angles.",
+   "body_file": "class-7-maths-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: percentage aur triangle, text Class 7 Maths"
+  }
+ ]
+}

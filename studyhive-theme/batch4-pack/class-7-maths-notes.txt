@@ -1,0 +1,53 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#2DD4BF 60%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">📐</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 7 Maths Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 7 · Maths · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 7 Maths! Ab hum percentage, algebraic expressions aur triangles ke angles ka majmua seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Percentage: sau mein se hissa</li>
+<li>Munafa aur nuqsan ka taaruf</li>
+<li>Algebraic expressions: 3x + 5</li>
+<li>Triangle ke angles ka majmua 180 degree</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Percentage</h3>
+<ul>
+<li>50% matlab aadha, 25% matlab chothai.</li>
+<li>200 ka 10% = 20</li>
+<li>Ek talib ilm ne 80 mein se 64 number liye: 64/80 × 100 = 80%</li>
+<li>Qeemat 500, discount 20% ho to qeemat 400 reh jati hai.</li>
+</ul>
+<h3 style="color:#0F766E">Munafa aur Nuqsan</h3>
+<p>Cheez zyada qeemat par bikey to munafa, kam par bikey to nuqsan. 800 mein khareedi cheez 920 mein biki to munafa 120, yani 15%.</p>
+<h3 style="color:#0F766E">Algebraic Expressions</h3>
+<ul>
+<li>3x + 5 mein x variable hai, 3 coefficient hai.</li>
+<li>Agar x = 4 ho to 3x + 5 = 17</li>
+<li>2a + 3a = 5a</li>
+<li>5y − 2y = 3y</li>
+</ul>
+<h3 style="color:#0F766E">Triangles</h3>
+<p>Har triangle ke teenon angles ka majmua 180 degree hota hai. Agar do angles 60 aur 70 hon to teesra 50 degree hoga.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Hal karein: 300 ka 15%, 90 mein se 72 kitne percent?</li>
+<li>Ek cheez 600 mein khareed kar 540 mein biki, nuqsan percent nikaalein.</li>
+<li>x = 3 ho to 4x + 7 ki qeemat nikaalein.</li>
+<li>Sada karein: 6a + 4a − 3a.</li>
+<li>Triangle ke angles 45 aur 85 hon to teesra nikaalein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: 400 ka 25% kya hai?</strong><br />Ans: 100.</p>
+<p><strong>Q2: 3x + 5 mein coefficient konsa hai?</strong><br />Ans: 3.</p>
+<p><strong>Q3: Triangle ke angles ka majmua kitna hota hai?</strong><br />Ans: 180 degree.</p>
+<p><strong>Q4: 50% kis fraction ke barabar hai?</strong><br />Ans: 1/2 ke.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Percentage ko dukaan ke discount aur imtihan ke numberon se samjhayein. Algebra ko roz-marra sawalon mein istemal karwayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>
