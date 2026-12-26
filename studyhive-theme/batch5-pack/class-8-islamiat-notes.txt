@@ -1,0 +1,52 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#065F46,#2DD4BF 60%,#FB923C);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🌙</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 8 Islamiat Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 8 · Islamiat · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;line-height:2;font-size:18px;text-align:right;">
+<p>جماعت ہشتم (کلاس 8) اسلامیات میں خوش آمدید! میٹرک سے پہلے اس پوسٹ میں بچے ارکان اسلام — زکوٰۃ، روزہ، حج — اور سیرت نبوی ﷺ سے عملی سبق سیکھیں گے۔</p>
+
+<h2 style="color:#0F766E">اس پوسٹ میں کیا سیکھیں گے</h2>
+<ul>
+<li>اسلام کے پانچ ارکان</li>
+<li>زکوٰۃ: مال کی پاکیزگی اور معاشرتی انصاف</li>
+<li>روزے کے مقاصد اور فوائد</li>
+<li>حج: اتحاد اور قربانی کا درس</li>
+</ul>
+
+<h2 style="color:#0F766E">اہم نکات / سیکھنے کا طریقہ</h2>
+<h3 style="color:#0F766E">ارکان اسلام</h3>
+<ul>
+<li>کلمہ طیبہ</li>
+<li>نماز</li>
+<li>زکوٰۃ</li>
+<li>روزہ</li>
+<li>حج (صاحب استطاعت پر)</li>
+</ul>
+<h3 style="color:#0F766E">زکوٰۃ اور روزہ</h3>
+<p><strong>زکوٰۃ</strong> صاحب نصاب مسلمان کے مال کا مقررہ حصہ ہے جو غریبوں کا حق ہے؛ اس سے مال پاک ہوتا ہے اور دولت چند ہاتھوں میں نہیں رکتی۔ <strong>روزہ</strong> تقویٰ، صبر اور غریبوں کے احساس کی تربیت ہے۔</p>
+<h3 style="color:#0F766E">سیرت سے سبق</h3>
+<ul>
+<li>وعدے کی پابندی اور سچائی — آپ ﷺ صادق و امین کہلائے۔</li>
+<li>دشمنوں سے بھی عفو و درگزر — فتح مکہ کی عام معافی۔</li>
+<li>مشورے سے فیصلے کرنا اور ساتھیوں کی رائے کا احترام۔</li>
+<li>سادگی اور دوسروں کو اپنے اوپر ترجیح دینا۔</li>
+</ul>
+
+
+<h2 style="color:#0F766E">مشق کی سرگرمی</h2>
+<ol>
+<li>ارکان اسلام ترتیب سے لکھیں۔</li>
+<li>زکوٰۃ کے تین معاشرتی فائدے لکھیں۔</li>
+<li>روزے کے تین مقاصد لکھیں۔</li>
+<li>سیرت نبوی ﷺ سے دو عملی سبق لکھیں۔</li>
+<li>رمضان کے علاوہ ایک نفلی روزے کا اہتمام کریں۔</li>
+</ol>
+
+<h2 style="color:#0F766E">سوال جواب</h2>
+<p><strong>سوال 1: اسلام کے ارکان کتنے ہیں؟</strong><br />جواب: پانچ۔</p>
+<p><strong>سوال 2: زکوٰۃ کس پر فرض ہے؟</strong><br />جواب: صاحب نصاب مسلمان پر۔</p>
+<p><strong>سوال 3: روزے کا اصل مقصد کیا ہے؟</strong><br />جواب: تقویٰ پیدا کرنا۔</p>
+<p><strong>سوال 4: فتح مکہ پر آپ ﷺ نے دشمنوں سے کیا سلوک کیا؟</strong><br />جواب: عام معافی کا اعلان فرمایا۔</p>
+
+<h2 style="color:#0F766E">والدین کے لیے نوٹ</h2>
+<p>ارکان کی تعلیم گھر کے عمل سے جوڑیں۔ بچے کو زکوٰۃ و صدقہ دینے میں شریک کریں۔</p>
+
+<p><em>اس پوسٹ کی پی ڈی ایف جلد آ رہی ہے۔</em></p>
+</div>

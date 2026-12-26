@@ -1,0 +1,124 @@
+{
+ "batch": 5,
+ "blog": "studyhive9.blogspot.com",
+ "note": "Class 8 ke 9 subjects = 9 posts. Labels theme CLASS_SUBJECTS se exact. Har post CSS gradient banner alag, reuse nahi. Publish se pehle dedupe feed check lazmi (Class 8 live 0, 26 Dec).",
+ "posts": [
+  {
+   "n": 1,
+   "title": "Class 8 English Notes — Narration, Modals aur Comprehension",
+   "labels": [
+    "Class 8",
+    "English",
+    "StudyHive"
+   ],
+   "permalink": "class-8-english-notes",
+   "search_description": "Class 8 English notes: narration ke tamam jumlay, modal verbs, comprehension aur summary, matric ki tayyari.",
+   "body_file": "class-8-english-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: graduation cap aur grammar book, text Class 8 English"
+  },
+  {
+   "n": 2,
+   "title": "Class 8 Urdu Notes — مرکب جملہ، محاورے اور تلخیص",
+   "labels": [
+    "Class 8",
+    "Urdu",
+    "StudyHive"
+   ],
+   "permalink": "class-8-urdu-notes",
+   "search_description": "Class 8 Urdu notes: murakkab jumla, muhavray zarbul amsaal aur talkhees, matric ki tayyari, Urdu script.",
+   "body_file": "class-8-urdu-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Urdu qalam aur kitaab, text Class 8 Urdu"
+  },
+  {
+   "n": 3,
+   "title": "Class 8 Sindhi Notes — مرڪب جملو، محاورا ۽ تلخيص",
+   "labels": [
+    "Class 8",
+    "Sindhi",
+    "StudyHive"
+   ],
+   "permalink": "class-8-sindhi-notes",
+   "search_description": "Class 8 Sindhi notes: murakkab jumlo, muhavra aen talkhees, matric ji tayyari, Sindhi script mein.",
+   "body_file": "class-8-sindhi-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Sindhi kitaab aur khajoor darakht, text Class 8 Sindhi"
+  },
+  {
+   "n": 4,
+   "title": "Class 8 Islamiat Notes — ارکان اسلام اور سیرت سے سبق",
+   "labels": [
+    "Class 8",
+    "Islamiat",
+    "StudyHive"
+   ],
+   "permalink": "class-8-islamiat-notes",
+   "search_description": "Class 8 Islamiat notes: arkaan-e-Islam, zakat roza hajj aur Seerat se sabaq, Urdu script mein.",
+   "body_file": "class-8-islamiat-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: chand aur masjid, text Class 8 Islamiat"
+  },
+  {
+   "n": 5,
+   "title": "Class 8 Social Study Notes — Tehreek-e-Pakistan aur Aain ka Taaruf",
+   "labels": [
+    "Class 8",
+    "Social Study",
+    "StudyHive"
+   ],
+   "permalink": "class-8-social-study-notes",
+   "search_description": "Class 8 Social Study notes: Tehreek-e-Pakistan, Quaid-e-Azam, 1947 aur aain ka taaruf, matric tayyari.",
+   "body_file": "class-8-social-study-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Pakistan jhanda aur naqsha, text Class 8 Social Study"
+  },
+  {
+   "n": 6,
+   "title": "Class 8 General Science Notes — Atom, Bijli aur Insani Jism",
+   "labels": [
+    "Class 8",
+    "General Science",
+    "StudyHive"
+   ],
+   "permalink": "class-8-general-science-notes",
+   "search_description": "Class 8 General Science notes: atom ki sakht, bijli ka circuit aur insani jism ke nizaam, matric science base.",
+   "body_file": "class-8-general-science-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: atom aur bulb, text Class 8 General Science"
+  },
+  {
+   "n": 7,
+   "title": "Class 8 Drawing Notes — Perspective, Still Life aur Lettering",
+   "labels": [
+    "Class 8",
+    "Drawing",
+    "StudyHive"
+   ],
+   "permalink": "class-8-drawing-notes",
+   "search_description": "Class 8 Drawing notes: one point perspective, still life shading aur lettering design ke usool.",
+   "body_file": "class-8-drawing-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: perspective sarak aur pencil, text Class 8 Drawing"
+  },
+  {
+   "n": 8,
+   "title": "Class 8 Arabic Notes — وقف کی علامات اور سورہ القدر",
+   "labels": [
+    "Class 8",
+    "Arabic",
+    "StudyHive"
+   ],
+   "permalink": "class-8-arabic-notes",
+   "search_description": "Class 8 Arabic notes: waqf ki alamat, madd ki aqsaam ka taaruf aur Surah Al-Qadr tarjumay ke saath.",
+   "body_file": "class-8-arabic-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Quran aur chand, text Class 8 Arabic"
+  },
+  {
+   "n": 9,
+   "title": "Class 8 Maths Notes — Factorization, Pythagoras aur Statistics",
+   "labels": [
+    "Class 8",
+    "Maths",
+    "StudyHive"
+   ],
+   "permalink": "class-8-maths-notes",
+   "search_description": "Class 8 Maths notes: factorization, linear equations, Pythagoras theorem aur mean median mode, matric tayyari.",
+   "body_file": "class-8-maths-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: triangle aur calculator, text Class 8 Maths"
+  }
+ ]
+}

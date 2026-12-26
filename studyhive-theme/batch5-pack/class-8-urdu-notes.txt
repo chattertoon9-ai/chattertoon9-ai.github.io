@@ -1,0 +1,50 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#14B8A6 60%,#FACC15);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">✒️</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 8 Urdu Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 8 · Urdu · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;line-height:2;font-size:18px;text-align:right;">
+<p>جماعت ہشتم (کلاس 8) اردو میں خوش آمدید — میٹرک کی تیاری کا سال! اب ہم مرکب جملہ، محاورے و ضرب الامثال اور تلخیص نویسی میں مہارت حاصل کریں گے۔</p>
+
+<h2 style="color:#0F766E">اس پوسٹ میں کیا سیکھیں گے</h2>
+<ul>
+<li>سادہ اور مرکب جملے کا فرق</li>
+<li>محاورے کا جملے میں استعمال</li>
+<li>ضرب الامثال اور ان کے معنی</li>
+<li>تلخیص: عنوان اور مرکزی خیال</li>
+</ul>
+
+<h2 style="color:#0F766E">اہم نکات / سیکھنے کا طریقہ</h2>
+<h3 style="color:#0F766E">مرکب جملہ</h3>
+<ul>
+<li><strong>سادہ جملہ:</strong> بچہ اسکول گیا۔</li>
+<li><strong>مرکب جملہ:</strong> بچہ اسکول گیا اور دوستوں سے ملا۔</li>
+<li>مرکب جملے میں دو یا زیادہ جملے ”اور، لیکن، کیونکہ“ سے جڑتے ہیں۔</li>
+</ul>
+<h3 style="color:#0F766E">محاورے</h3>
+<ul>
+<li><strong>آسمان سے باتیں کرنا</strong> — بہت اونچا ہونا</li>
+<li><strong>دل باغ باغ ہونا</strong> — بہت خوش ہونا</li>
+<li><strong>آنکھوں کا تارا</strong> — بہت پیارا</li>
+<li>محاورہ ہمیشہ جملے میں استعمال کر کے سیکھیں، صرف معنی یاد نہ کریں۔</li>
+</ul>
+<h3 style="color:#0F766E">تلخیص نویسی</h3>
+<p>عبارت غور سے پڑھیں، مرکزی خیال پکڑیں، پھر اپنے الفاظ میں تقریباً ایک تہائی لکھیں۔ تلخیص کا مناسب عنوان بھی دیں۔ اپنی رائے یا نئی مثال شامل نہ کریں۔</p>
+
+
+<h2 style="color:#0F766E">مشق کی سرگرمی</h2>
+<ol>
+<li>پانچ سادہ جملوں کو مرکب جملوں میں بدلیں۔</li>
+<li>پانچ محاورے جملوں میں استعمال کریں۔</li>
+<li>تین ضرب الامثال معنی کے ساتھ لکھیں۔</li>
+<li>ایک پیراگراف کی تلخیص عنوان سمیت لکھیں۔</li>
+<li>روزانہ اردو اخبار کا ایک کالم پڑھیں۔</li>
+</ol>
+
+<h2 style="color:#0F766E">سوال جواب</h2>
+<p><strong>سوال 1: مرکب جملہ کسے کہتے ہیں؟</strong><br />جواب: جس میں دو یا زیادہ جملے جڑے ہوں۔</p>
+<p><strong>سوال 2: ”دل باغ باغ ہونا“ کا مطلب کیا ہے؟</strong><br />جواب: بہت خوش ہونا۔</p>
+<p><strong>سوال 3: تلخیص اصل عبارت کی کتنی ہو؟</strong><br />جواب: تقریباً ایک تہائی۔</p>
+<p><strong>سوال 4: تلخیص میں اپنی رائے شامل کرنی چاہیے؟</strong><br />جواب: نہیں، صرف اصل کا مرکزی خیال۔</p>
+
+<h2 style="color:#0F766E">والدین کے لیے نوٹ</h2>
+<p>میٹرک اردو میں تلخیص اور محاورے نمبر لاتے ہیں۔ بچے کو روز کچھ نہ کچھ اردو لکھنے کی عادت ڈلوائیں۔</p>
+
+<p><em>اس پوسٹ کی پی ڈی ایف جلد آ رہی ہے۔</em></p>
+</div>

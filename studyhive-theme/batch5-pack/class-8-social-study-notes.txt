@@ -1,0 +1,45 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#164E63,#14B8A6 60%,#FDE68A);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🇵🇰</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 8 Social Study Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 8 · Social Study · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 8 Social Study — matric mein ye Pakistan Studies ban jayegi! Is post mein hum Tehreek-e-Pakistan, Quaid-e-Azam ki qayadat aur aain (constitution) ka taaruf seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Do qaumi nazriya ka taaruf</li>
+<li>Quaid-e-Azam Muhammad Ali Jinnah</li>
+<li>14 August 1947: Pakistan ka qayaam</li>
+<li>Aain kya hota hai, shehri huqooq</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Tehreek-e-Pakistan</h3>
+<p>Bar-e-sagheer ke Musalmanon ne apni alag pehchan aur huqooq ke liye jiddo-jehad ki. Allama Iqbal ne alag riyasat ka khwab dekha aur Quaid-e-Azam Muhammad Ali Jinnah ki qayadat mein 23 March 1940 ko Lahore mein Qarardad-e-Pakistan manzoor hui.</p>
+<h3 style="color:#0F766E">Qayaam-e-Pakistan</h3>
+<ul>
+<li>14 August 1947 ko Pakistan duniya ke naqshay par ubhra.</li>
+<li>Quaid-e-Azam pehle Governor General bane.</li>
+<li>Un ka farman: Imaan, Ittehad, Tanzeem.</li>
+</ul>
+<h3 style="color:#0F766E">Aain ka Taaruf</h3>
+<p>Aain mulk ka sab se bara qanoon hai. Is mein hukoomat ka nizaam aur shehriyon ke huqooq — taleem, insaaf, izhaar-e-raaye — likhe hote hain. Pakistan ka maujooda aain 1973 ka hai.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Qarardad-e-Pakistan ki tareekh aur maqam likhein.</li>
+<li>Quaid-e-Azam ke teen usool likhein.</li>
+<li>14 August 1947 par paragraph likhein.</li>
+<li>Shehri huqooq ki paanch misaalein dein.</li>
+<li>Pakistan ke chaaron soobon ke darul-hukoomat naqshay mein nishan lagayein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Qarardad-e-Pakistan kab manzoor hui?</strong><br />Ans: 23 March 1940 ko Lahore mein.</p>
+<p><strong>Q2: Pakistan kab qayaam mein aaya?</strong><br />Ans: 14 August 1947 ko.</p>
+<p><strong>Q3: Quaid-e-Azam ke teen usool kya hain?</strong><br />Ans: Imaan, Ittehad, Tanzeem.</p>
+<p><strong>Q4: Pakistan ka maujooda aain kis saal ka hai?</strong><br />Ans: 1973 ka.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay ko qaumi dinon ki tareekh aur wajah samjhayein. Naqshay par soobay aur sheher pehchanne ki mashq karwayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

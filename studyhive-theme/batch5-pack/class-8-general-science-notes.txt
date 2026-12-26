@@ -1,0 +1,49 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0D9488,#34D399 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">⚛️</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 8 General Science Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 8 · General Science · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 8 General Science — matric mein ye Physics, Chemistry aur Biology ban jayegi! Is post mein hum atom ki sakht, bijli ka circuit aur insani jism ke nizaam seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Atom: proton, neutron, electron</li>
+<li>Bijli: circuit, conductor aur insulator</li>
+<li>Insani jism: dil aur khoon ki gardish</li>
+<li>Hazm ka nizaam ka taaruf</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Atom ki Sakht</h3>
+<ul>
+<li>Atom ke markaz (nucleus) mein <strong>proton</strong> (musbat) aur <strong>neutron</strong> (be-charge) hote hain.</li>
+<li><strong>Electron</strong> (manfi) nucleus ke gird ghoomte hain.</li>
+<li>Har element ke atom mein proton ki tadaad mukhtalif hoti hai — yehi us ki pehchan hai.</li>
+</ul>
+<h3 style="color:#0F766E">Bijli ka Circuit</h3>
+<p>Bijli tab chalti hai jab circuit mukammal ho: battery se taar, switch aur bulb se hoti hui wapas battery tak. <strong>Conductor</strong> (taamba, loha) bijli guzarta hai, <strong>insulator</strong> (plastic, lakri) rokta hai.</p>
+<h3 style="color:#0F766E">Insani Jism</h3>
+<ul>
+<li>Dil khoon ko poore jism mein pump karta hai.</li>
+<li>Sharyanein (arteries) khoon dil se le jati hain, vareedein (veins) wapas lati hain.</li>
+<li>Hazm ka nizaam khana ko chhote hisson mein tod kar jism ko taaqat deta hai.</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Atom ki tasveer bana kar hisso ke naam likhein.</li>
+<li>Conductor aur insulator ki teen teen misaalein dein.</li>
+<li>Battery, taar aur bulb se circuit ki tasveer banayein.</li>
+<li>Dil ke kaam par paanch jumlay likhein.</li>
+<li>Apni nabz gin kar ek minute ki dharkan note karein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Atom ke nucleus mein kya hota hai?</strong><br />Ans: Proton aur neutron.</p>
+<p><strong>Q2: Electron par konsa charge hai?</strong><br />Ans: Manfi (negative).</p>
+<p><strong>Q3: Plastic conductor hai ya insulator?</strong><br />Ans: Insulator.</p>
+<p><strong>Q4: Khoon dil se le jane wali naaliyan kya kehlati hain?</strong><br />Ans: Sharyanein (arteries).</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Matric science ki bunyad yehi hai. Sawal poochne aur chhote tajurbe karne ki hosla afzai karein, bijli ke tajurbe sirf battery se karwayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

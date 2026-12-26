@@ -1,0 +1,50 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#5EEAD4 60%,#F97316);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">✏️</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 8 Drawing Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 8 · Drawing · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 8 Drawing! Ab hum perspective — cheezon ko doori ke saath chhota dikhana — still life ki shading aur lettering design seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>One point perspective: vanishing point</li>
+<li>Sarak, kamra aur building perspective mein</li>
+<li>Still life: roshni aur saaya</li>
+<li>Lettering: haroof ka design</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Perspective</h3>
+<ul>
+<li>Jo cheez door ho woh chhoti dikhti hai.</li>
+<li>Tamam gehrai wali lines ek <strong>vanishing point</strong> par milti hain.</li>
+<li>Sarak ke kinare, bijli ke khambay aur building ki lines is ki misaal hain.</li>
+<li>Horizon line aankh ki satah par hoti hai.</li>
+</ul>
+<h3 style="color:#0F766E">Still Life Shading</h3>
+<p>Mez par rakhi cheezon (bottle, phal, kitaab) ko dekh kar banayein. Jahan roshni pare wahan halka, dusri taraf gehra saaya dein. Saaya ahista ahista gehra karein, ek dam kaala na karein.</p>
+<h3 style="color:#0F766E">Lettering</h3>
+<ul>
+<li>Haroof ek jitni unchai aur faaslay par likhein.</li>
+<li>Title ke haroof mote aur numayan rakhein.</li>
+<li>Pehle halki pencil se khaaka, phir rang bharein.</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Vanishing point ke saath sarak ka manzar banayein.</li>
+<li>Kamray ka ek kona perspective mein banayein.</li>
+<li>Teen cheezon ki still life shading ke saath banayein.</li>
+<li>Apne school ka naam lettering mein design karein.</li>
+<li>Ek hi cheez ko roshni badal kar do martaba banayein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Vanishing point kya hai?</strong><br />Ans: Woh nuqta jahan gehrai wali lines milti hain.</p>
+<p><strong>Q2: Door ki cheez kaisi dikhti hai?</strong><br />Ans: Chhoti.</p>
+<p><strong>Q3: Still life mein saaya kahan gehra hota hai?</strong><br />Ans: Roshni ke mukhalif taraf.</p>
+<p><strong>Q4: Lettering mein haroof ka faasla kaisa ho?</strong><br />Ans: Barabar.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay ko asal cheez dekh kar banane dein, tasveer copy karne se zyada seekhta hai. Kaam ki numaish ghar par lagayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

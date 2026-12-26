@@ -1,0 +1,59 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#115E59,#2DD4BF 60%,#F97316);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🎓</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 8 English Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 8 · English · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 8 English — matric ki tayyari ka saal! Class 7 mein narration ka taaruf huwa tha. Ab hum sawalia aur hukmiya jumlon ki narration, modal verbs aur comprehension mein summary likhna seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Narration: sawalia jumlay (asked + if/wh-word)</li>
+<li>Narration: hukmiya jumlay (ordered/requested + to)</li>
+<li>Modal verbs: can, could, may, must, should</li>
+<li>Comprehension parh kar summary likhna</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Sawalia Jumlon ki Narration</h3>
+<ul>
+<li><strong>Direct:</strong> He said, "Are you ready?"</li>
+<li><strong>Indirect:</strong> He asked if I was ready.</li>
+<li><strong>Direct:</strong> She said, "Where do you live?"</li>
+<li><strong>Indirect:</strong> She asked where I lived.</li>
+<li>Yes/no sawal mein <strong>if</strong> lagta hai, wh-sawal mein wh-word khud jorta hai.</li>
+</ul>
+<h3 style="color:#0F766E">Hukmiya Jumlon ki Narration</h3>
+<ul>
+<li><strong>Direct:</strong> Teacher said, "Open your books."</li>
+<li><strong>Indirect:</strong> Teacher ordered to open our books.</li>
+<li><strong>Direct:</strong> He said, "Please help me."</li>
+<li><strong>Indirect:</strong> He requested to help him.</li>
+</ul>
+<h3 style="color:#0F766E">Modal Verbs</h3>
+<ul>
+<li><strong>can/could</strong> — salahiyat: I can swim.</li>
+<li><strong>may/might</strong> — ijazat ya imkan: It may rain.</li>
+<li><strong>must</strong> — lazmi: You must obey rules.</li>
+<li><strong>should</strong> — mashwara: You should revise daily.</li>
+</ul>
+<h3 style="color:#0F766E">Comprehension aur Summary</h3>
+<p>Passage do martaba parhein, mushkil alfaz ke maani jumlay se samjhein. Summary apne alfaz mein, asal ka takreeban ek tihai, baghair apni raaye milaye likhein. Matric mein yehi skill sab se zyada number deti hai.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Paanch sawalia jumlon ki narration badlein.</li>
+<li>Teen hukmiya jumlon ko indirect mein likhein.</li>
+<li>Har modal verb ka ek jumla banayein.</li>
+<li>Ek passage parh kar 5 jumlon mein summary likhein.</li>
+<li>Roz 10 naye alfaz maani ke saath yaad karein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Yes/no sawal ki narration mein kya lagta hai?</strong><br />Ans: If (ya whether).</p>
+<p><strong>Q2: "Please sit down" ki narration mein konsa word aayega?</strong><br />Ans: Requested.</p>
+<p><strong>Q3: Must aur should mein kya farq hai?</strong><br />Ans: Must lazmi hai, should mashwara hai.</p>
+<p><strong>Q4: Summary kitni lambi honi chahiye?</strong><br />Ans: Asal passage ka takreeban ek tihai.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Matric ki bunyad yehi saal hai. Roz English parhna aur ek paragraph likhna lazmi aadat banayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>
