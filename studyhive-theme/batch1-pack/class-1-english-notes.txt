@@ -1,3 +1,4 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#2DD4BF 55%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">📖</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 1 English Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 1 · English · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
 <div style="line-height:1.9;font-size:17px;">
 <p>Welcome to Class 1 English! In this post, children will learn the English alphabet, the sounds of letters (phonics), simple words and the names of colours. Learn a few letters every day, say the sound loudly and enjoy learning with pictures and games.</p>
 

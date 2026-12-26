@@ -1,3 +1,4 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#14B8A6 50%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🕌</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 1 Islamiat Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 1 · Islamiat · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
 <div dir="rtl" lang="ur">
 <p>السلام علیکم! جماعت اول کی اسلامیات میں ہم اللہ تعالیٰ کو پہچاننا، کلمہ طیبہ، آسان دینی باتیں اور اچھی عادتیں سیکھیں گے۔ یہ نوٹس چھوٹے بچوں کے لیے آسان زبان میں ہیں تاکہ وہ محبت سے دین کی بنیادی باتیں سمجھ سکیں۔</p>
 

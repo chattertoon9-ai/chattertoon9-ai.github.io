@@ -1,3 +1,4 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#115E59,#14B8A6 45%,#FCD34D);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">📚</div><div style="font-size:28px;font-weight:800;line-height:1.25">Play Group Sindhi Alphabet</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Play Group · Sindhi Alphabet · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
 <div dir="rtl" lang="sd" style="font-family:'Noto Nastaliq Urdu',serif;line-height:2;font-size:18px;text-align:right;">
 <p>پلي گروپ جي ٻارن لاءِ سنڌي اکرن جي سڃاڻپ جو هي آسان پوسٽ تيار ڪيو ويو آهي. هن عمر ۾ ٻار کي اکر رٽائڻ بدران راند، آواز ۽ تصويرن سان اکرن سان دوستي ڪرائڻ گهرجي. هر ڏينهن ٿورا اکر وٺو، زور سان پڙهو ۽ ٻار کان ورجائڻ لاءِ چئو.</p>
 
