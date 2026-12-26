@@ -1,0 +1,57 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#065F46,#34D399 60%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🌍</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 2 General Knowledge</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 2 · General Knowledge · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 2 General Knowledge! Is post mein hum apne mulk Pakistan ko pehchanein ge, janwaron aur mausamon ke naam seekhein ge aur apne jism ke hisson ko jaanein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Pakistan ki pehchan: darul hukumat, jhanda, qomi cheezein</li>
+<li>Gharelu aur jangli janwar</li>
+<li>Chaar mausam</li>
+<li>Jism ke hisse aur un ka kaam</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Mera Mulk Pakistan</h3>
+<ul>
+<li>Pakistan ka darul hukumat <strong>Islamabad</strong> hai.</li>
+<li>Pakistan ka jhanda hara aur safed hai, us par chand aur sitara hai.</li>
+<li>Qomi janwar: <strong>Markhor</strong>. Qomi parinda: <strong>Chakor</strong>.</li>
+<li>Qomi phool: <strong>Chambeli</strong>. Qomi darakht: <strong>Deodar</strong>.</li>
+<li>Pakistan 14 August 1947 ko azaad huwa.</li>
+</ul>
+<h3 style="color:#0F766E">Janwar</h3>
+<ul>
+<li><strong>Gharelu janwar:</strong> gai, bhains, bakri, murgi, ghora — ye hamare kaam aate hain.</li>
+<li><strong>Jangli janwar:</strong> sher, cheeta, haathi, bhalu — ye jungle mein rehte hain.</li>
+</ul>
+<h3 style="color:#0F766E">Chaar Mausam</h3>
+<ul>
+<li><strong>Bahaar</strong> — phool khilte hain</li>
+<li><strong>Garmi</strong> — dhoop tez, aam ka mausam</li>
+<li><strong>Barsaat</strong> — baarish hoti hai</li>
+<li><strong>Sardi</strong> — garam kapray pehnte hain</li>
+</ul>
+<h3 style="color:#0F766E">Hamara Jism</h3>
+<p>Aankhein dekhne ke liye, kaan sunne ke liye, naak soonghne ke liye, zuban chakhne ke liye aur haath chhoone ke liye hain. Ye paanch hiss (senses) hain.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Pakistan ke jhanday ki tasveer bana kar rang bharein.</li>
+<li>Paanch gharelu aur paanch jangli janwaron ke naam likhein.</li>
+<li>Aaj konsa mausam hai? Us mausam ki do baatein batayein.</li>
+<li>Jism ke paanch hisson ke naam aur kaam likhein.</li>
+<li>Qomi janwar aur qomi parinde ka naam yaad karein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Pakistan ka darul hukumat konsa hai?</strong><br />Ans: Islamabad.</p>
+<p><strong>Q2: Pakistan kab azaad huwa?</strong><br />Ans: 14 August 1947 ko.</p>
+<p><strong>Q3: Mausam kitne hote hain?</strong><br />Ans: Chaar — bahaar, garmi, barsaat aur sardi.</p>
+<p><strong>Q4: Hum kis se sunte hain?</strong><br />Ans: Hum kaanon se sunte hain.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay se roz ke mashahide par sawal karein — aaj mausam kaisa hai, ye janwar kahan rehta hai. Tasveeron wali kitaabein dikhayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

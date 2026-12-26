@@ -1,0 +1,60 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#14B8A6 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">📚</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 3 English Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 3 · English · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 3 English! Ab hum words ko un ke kaam se pehchanein ge — nouns aur verbs — singular se plural banana seekhein ge aur mukammal jumlay likhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Nouns: person, place aur thing ke naam</li>
+<li>Verbs: kaam walay words</li>
+<li>Singular aur plural</li>
+<li>Opposites (ulta matlab walay words)</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Nouns</h3>
+<ul>
+<li><strong>Person:</strong> teacher, boy, mother, Ali</li>
+<li><strong>Place:</strong> school, park, Karachi, home</li>
+<li><strong>Thing:</strong> book, pen, chair, mango</li>
+</ul>
+<h3 style="color:#0F766E">Verbs</h3>
+<p>Verb kaam ko kehte hain: run, eat, read, write, play, sing, sleep.</p><ul>
+<li>Ali <strong>reads</strong> a book.</li>
+<li>The bird <strong>flies</strong> in the sky.</li>
+<li>We <strong>play</strong> in the park.</li>
+</ul>
+<h3 style="color:#0F766E">Singular aur Plural</h3>
+<ul>
+<li>book → books, pen → pens, cat → cats</li>
+<li>box → boxes, bus → buses, watch → watches</li>
+<li>baby → babies, city → cities</li>
+<li>child → children, man → men, tooth → teeth</li>
+</ul>
+<h3 style="color:#0F766E">Opposites</h3>
+<ul>
+<li>big × small, hot × cold, day × night</li>
+<li>happy × sad, fast × slow, up × down</li>
+<li>open × close, clean × dirty</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Paanch nouns aur paanch verbs copy mein likhein.</li>
+<li>Plural banayein: box, baby, child, watch, city.</li>
+<li>Har verb se ek jumla banayein: read, play, sing.</li>
+<li>Opposites likhein: hot, big, happy, fast.</li>
+<li>Apne school par paanch jumlay likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Noun kise kehte hain?</strong><br />Ans: Kisi shakhs, jagah ya cheez ke naam ko noun kehte hain.</p>
+<p><strong>Q2: "Baby" ka plural kya hai?</strong><br />Ans: Babies.</p>
+<p><strong>Q3: "The bird flies" mein verb konsa hai?</strong><br />Ans: Flies.</p>
+<p><strong>Q4: "Hot" ka opposite kya hai?</strong><br />Ans: Cold.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Roz paanch naye English words jumlon ke saath yaad karwayein. Bachay ko chhoti kahani zor se parhne dein, ghalti par jumla mukammal hone ke baad durust karein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

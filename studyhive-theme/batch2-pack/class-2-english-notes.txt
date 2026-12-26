@@ -1,0 +1,52 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#14B8A6 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">📚</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 2 English Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 2 · English · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 2 English! Class 1 mein hum ne letters aur un ki awazein seekhi theen. Ab hum vowels ko pehchanein ge, teen harf walay words parhein ge aur chhote jumlay banana shuru karein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Vowels: a, e, i, o, u</li>
+<li>Three-letter words parhna aur likhna</li>
+<li>This aur That ka istemal</li>
+<li>Days of the week ke naam</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Vowels — A E I O U</h3>
+<p>English ke 26 letters mein 5 vowels hain: <strong>a, e, i, o, u</strong>. Baaki letters consonants kehlate hain. Har word mein aam tor par ek vowel zaroor hota hai.</p><ul>
+<li><strong>a</strong> — cat, bag, hand</li>
+<li><strong>e</strong> — hen, pen, bed</li>
+<li><strong>i</strong> — fish, sit, milk</li>
+<li><strong>o</strong> — dog, box, top</li>
+<li><strong>u</strong> — sun, cup, bus</li>
+</ul>
+<h3 style="color:#0F766E">Three-Letter Words</h3>
+<p>Awazein jod kar parhein: b-a-g = bag, f-i-sh = fish, m-i-l-k = milk. Roz paanch naye words parhein aur copy mein likhein.</p><p>Words: bag, cap, map, bed, red, ten, pig, big, sit, dog, fox, pot, sun, run, cup.</p>
+<h3 style="color:#0F766E">This aur That</h3>
+<ul>
+<li><strong>This</strong> — paas wali cheez: This is a pen. This is my bag.</li>
+<li><strong>That</strong> — door wali cheez: That is a tree. That is a bus.</li>
+</ul>
+<h3 style="color:#0F766E">Days of the Week</h3>
+<p>Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Haftay mein 7 din hote hain. Friday ko hum Jummah parhte hain aur Sunday aam tor par chhutti ka din hota hai.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Copy mein a, e, i, o, u bare bare likhein aur har vowel ke do words likhein.</li>
+<li>Words parhein: bag, hen, fish, dog, sun — phir har word ka darmiyani vowel gol karein.</li>
+<li>This is a ___ aur That is a ___ ke paanch paanch jumlay bolain.</li>
+<li>Days of the week tartib se bolain aur likhein.</li>
+<li>Ghar ki paanch cheezon ke English naam likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Vowels kitne hain aur kon se hain?</strong><br />Ans: Vowels 5 hain — a, e, i, o, u.</p>
+<p><strong>Q2: "Fish" mein vowel konsa hai?</strong><br />Ans: Fish mein vowel "i" hai.</p>
+<p><strong>Q3: Paas wali cheez ke liye This ya That?</strong><br />Ans: Paas wali cheez ke liye "This" istemal hota hai.</p>
+<p><strong>Q4: Haftay mein kitne din hote hain?</strong><br />Ans: Haftay mein 7 din hote hain.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Roz 20 minute parhai ka waqt rakhein. Pehle awaz jod kar word parhwayein, phir likhwayein. Ghalti par foran na token, pehle bachay ko khud dobara parhne dein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

@@ -1,0 +1,46 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#14B8A6 60%,#FDE68A);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🕋</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 2 Arabic Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 2 · Arabic · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="ar" style="font-family:'Noto Naskh Arabic',serif;line-height:2;font-size:18px;text-align:right;">
+<p>Class 2 Arabic mein khush aamdeed! Class 1 mein hum ne Arabic hurf pehchane thay. Ab hum hurf ki sahi awazein, zabar zer pesh aur mukhtasar suratein parhna seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Hurf ki sahi awazein (makhraj ki pehchan)</li>
+<li>Zabar, zer aur pesh</li>
+<li>Surah Al-Fatiha aur Surah Al-Ikhlas ki tilawat</li>
+<li>Roz marra ki chhoti duayein</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Hurf aur Awazein</h3>
+<p style="font-size:26px;text-align:center;line-height:2.2;">ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ک ل م ن و ہ ء ی</p><p>Har harf ko us ki sahi awaz se parhein, khaas tor par ح، خ، ع، غ، ق — ye awazein Urdu se mukhtalif hain, ustaad ki awaz sun kar dohrayein.</p>
+<h3 style="color:#0F766E">Zabar, Zer, Pesh</h3>
+<ul>
+<li><strong>Zabar ( َ )</strong> — awaz "a": بَ = ba</li>
+<li><strong>Zer ( ِ )</strong> — awaz "i": بِ = bi</li>
+<li><strong>Pesh ( ُ )</strong> — awaz "u": بُ = bu</li>
+<li>Misaal: كَتَبَ = kataba, عَلِمَ = alima</li>
+</ul>
+<h3 style="color:#0F766E">Mukhtasar Suratein</h3>
+<p><strong>Surah Al-Ikhlas:</strong> قُلْ هُوَ اللّٰهُ أَحَدٌ ۞ اللّٰهُ الصَّمَدُ ۞ لَمْ يَلِدْ وَلَمْ يُولَدْ ۞ وَلَمْ يَكُنْ لَّهُ كُفُوًا أَحَدٌ</p><p>Tarjuma: Kah do, woh Allah ek hai. Allah be-niyaz hai. Na us ki koi aulaad hai aur na woh kisi ki aulaad hai, aur koi us ke barabar nahi.</p><p>Surah Al-Fatiha har namaz mein parhi jati hai, use ustaad ke saath dohrayein.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Hurf tartib se bolain aur copy mein likhein.</li>
+<li>بَ بِ بُ، تَ تِ تُ parhein aur likhein.</li>
+<li>Surah Al-Ikhlas yaad kar ke sunayein.</li>
+<li>Sone ki dua yaad karein: اَللّٰهُمَّ بِاسْمِكَ أَمُوتُ وَأَحْيَا۔</li>
+<li>Zabar zer pesh walay paanch alfaz parhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Zabar ki awaz kya hoti hai?</strong><br />Ans: Zabar ki awaz "a" hoti hai, jaise بَ = ba.</p>
+<p><strong>Q2: Surah Al-Ikhlas mein Allah ki konsi sifat bayan hui?</strong><br />Ans: Allah ek hai aur be-niyaz hai.</p>
+<p><strong>Q3: Har namaz mein konsi surah parhi jati hai?</strong><br />Ans: Surah Al-Fatiha.</p>
+<p><strong>Q4: Pesh ki misaal dein.</strong><br />Ans: بُ = bu.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Tilawat ustaad ya qari ki awaz sun kar karwayein taake makhraj sahi ho. Roz thora parhein lekin roz parhein — tasalsul sab se ahem hai.</p>
+
+<p><em>Is post ki PDF jald aa rahi hai.</em></p>
+</div>

@@ -1,0 +1,48 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#14B8A6 60%,#FDE68A);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🕋</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 3 Arabic Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 3 · Arabic · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="ar" style="font-family:'Noto Naskh Arabic',serif;line-height:2;font-size:18px;text-align:right;">
+<p>Class 3 Arabic mein khush aamdeed! Ab hum tajweed ki bunyadi baatein seekhein ge — madd, sukoon aur shaddah — aur masnoon duayein yaad karein ge taake tilawat durust ho.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Madd: awaz ko lamba karna</li>
+<li>Sukoon aur shaddah</li>
+<li>Surah Al-Falaq aur Surah An-Naas</li>
+<li>Masnoon duayein</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Madd</h3>
+<p>Madd ka matlab hai awaz ko lamba karna. Teen hurf madd hain: ا، و، ی — jab in se pehle un ke mutabiq harkat ho.</p><ul>
+<li>قَا = qaa (alif se pehle zabar)</li>
+<li>قُوْ = qoo (wao se pehle pesh)</li>
+<li>قِیْ = qee (ya se pehle zer)</li>
+</ul>
+<h3 style="color:#0F766E">Sukoon aur Shaddah</h3>
+<ul>
+<li><strong>Sukoon ( ْ )</strong> — harf bina harkat ke: مِنْ = min</li>
+<li><strong>Shaddah ( ّ )</strong> — harf ko zor se, do dafa parhna: إِنَّ = inna</li>
+</ul>
+<h3 style="color:#0F766E">Mukhtasar Suratein</h3>
+<p><strong>Surah An-Naas:</strong> قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۞ مَلِكِ النَّاسِ ۞ إِلٰهِ النَّاسِ ۞ مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ</p><p>Tarjuma: Kah do, mein logon ke Rab ki panah mangta hoon, logon ke Badshah ki, logon ke Maabood ki, waswasa dalne walay ke shar se.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>قَا قُوْ قِیْ parhein aur likhein.</li>
+<li>Sukoon walay paanch alfaz parhein: مِنْ، عَنْ، لَمْ، قَدْ، بَلْ۔</li>
+<li>Surah An-Naas yaad kar ke sunayein.</li>
+<li>Ghar se nikalne ki dua yaad karein: بِسْمِ اللّٰهِ تَوَكَّلْتُ عَلَى اللّٰهِ۔</li>
+<li>Ustaad ki tilawat sun kar dohrayein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Madd ke hurf kon se hain?</strong><br />Ans: ا، و، ی۔</p>
+<p><strong>Q2: Sukoon ka kya matlab hai?</strong><br />Ans: Harf ko bina harkat ke parhna.</p>
+<p><strong>Q3: Shaddah walay harf ko kaise parhte hain?</strong><br />Ans: Zor se, do dafa mila kar.</p>
+<p><strong>Q4: Surah An-Naas mein kis ki panah mangi gayi hai?</strong><br />Ans: Allah ki, jo logon ka Rab, Badshah aur Maabood hai.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Tajweed sun kar seekhi jati hai — bachay ko qari ki awaz ke saath dohrayein. Roz paanch minute tilawat ki aadat sab se behtareen hai.</p>
+
+<p><em>Is post ki PDF jald aa rahi hai.</em></p>
+</div>

@@ -1,0 +1,49 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#065F46,#34D399 60%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🌍</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 3 General Knowledge</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 3 · General Knowledge · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 3 General Knowledge! Is post mein hum Pakistan ke soobon aur daryaon ko jaanein ge aur aasman mein sooraj ke gird ghoomne walay sayyaron ki pehchan karein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Pakistan ke chaar soobay aur darul hukumat</li>
+<li>Pakistan ke mashhoor darya</li>
+<li>Nizam-e-Shamsi: sooraj aur 8 sayyaray</li>
+<li>Din raat kyun hote hain</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Pakistan ke Soobay</h3>
+<ul>
+<li><strong>Sindh</strong> — darul hukumat Karachi</li>
+<li><strong>Punjab</strong> — darul hukumat Lahore</li>
+<li><strong>Khyber Pakhtunkhwa</strong> — darul hukumat Peshawar</li>
+<li><strong>Balochistan</strong> — darul hukumat Quetta</li>
+<li>Islamabad mulk ka darul hukumat hai.</li>
+</ul>
+<h3 style="color:#0F766E">Darya</h3>
+<p>Pakistan ka sab se bara darya <strong>Darya-e-Sindh</strong> hai. Deegar mashhoor darya: Jhelum, Chenab, Ravi, Sutlej. Daryaon ka paani kheton ko sairaab karta hai.</p>
+<h3 style="color:#0F766E">Nizam-e-Shamsi</h3>
+<p>Sooraj ke gird 8 sayyaray ghoomte hain: Mercury (Utarid), Venus (Zuhra), Earth (Zameen), Mars (Mareekh), Jupiter (Mushtari), Saturn (Zuhal), Uranus aur Neptune. Hum Zameen par rehte hain. Chaand Zameen ke gird ghoomta hai.</p>
+<h3 style="color:#0F766E">Din aur Raat</h3>
+<p>Zameen apne mehwar par ghoomti hai. Jo hissa sooraj ki taraf ho wahan din, jo peeche ho wahan raat hoti hai.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Chaar soobon aur un ke darul hukumat ke naam likhein.</li>
+<li>Pakistan ke paanch daryaon ke naam yaad karein.</li>
+<li>8 sayyaron ke naam tartib se bolain.</li>
+<li>Zameen aur chaand ki tasveer banayein.</li>
+<li>Apne sheher aur soobay ka naam likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Sindh ka darul hukumat konsa hai?</strong><br />Ans: Karachi.</p>
+<p><strong>Q2: Pakistan ka sab se bara darya konsa hai?</strong><br />Ans: Darya-e-Sindh.</p>
+<p><strong>Q3: Sooraj ke gird kitne sayyaray ghoomte hain?</strong><br />Ans: 8 sayyaray.</p>
+<p><strong>Q4: Din aur raat kyun hote hain?</strong><br />Ans: Zameen ke apne mehwar par ghoomne se.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Naqsha (map) dikha kar soobay aur sheher dhoondhne ka khel khelain. Raat ko chaand aur sitaray dikha kar baat karein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

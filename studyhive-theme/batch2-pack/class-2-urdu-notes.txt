@@ -1,0 +1,59 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#2DD4BF 60%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">📝</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 2 Urdu Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 2 · Urdu · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;line-height:2;font-size:18px;text-align:right;">
+<p>جماعت دوم (کلاس 2) اردو میں خوش آمدید! کلاس 1 میں ہم نے حروف اور دو حرفی الفاظ سیکھے تھے۔ اب ہم تین حرفی الفاظ جوڑ کر پڑھیں گے اور چھوٹے چھوٹے جملے بنانا شروع کریں گے۔</p>
+
+<h2 style="color:#0F766E">اس پوسٹ میں کیا سیکھیں گے</h2>
+<ul>
+<li>تین حرفی الفاظ جوڑ کر پڑھنا</li>
+<li>حروف کی مختلف شکلیں (شروع، درمیان، آخر)</li>
+<li>آسان جملے بنانا</li>
+<li>روزمرہ کے الفاظ لکھنا</li>
+</ul>
+
+<h2 style="color:#0F766E">اہم نکات / سیکھنے کا طریقہ</h2>
+<h3 style="color:#0F766E">تین حرفی الفاظ</h3>
+<p>تین حروف مل کر ایک لفظ بناتے ہیں۔ پہلے حروف الگ الگ بولیں، پھر جوڑ کر پڑھیں:</p><ul>
+<li>ک + ت + ا + ب = <strong>کتاب</strong></li>
+<li>ق + ل + م = <strong>قلم</strong></li>
+<li>ب + چ + ہ = <strong>بچہ</strong></li>
+<li>ل + ڑ + ک + ا = <strong>لڑکا</strong></li>
+<li>پ + ا + ن + ی = <strong>پانی</strong></li>
+<li>ر + و + ٹ + ی = <strong>روٹی</strong></li>
+<li>گ + ھ + ر = <strong>گھر</strong></li>
+<li>د + ر + خ + ت = <strong>درخت</strong></li>
+<li>س + و + ر + ج = <strong>سورج</strong></li>
+<li>چ + ا + ن + د = <strong>چاند</strong></li>
+</ul>
+<h3 style="color:#0F766E">حروف کی شکلیں</h3>
+<p>کچھ حروف لفظ کے شروع، درمیان اور آخر میں مختلف شکل اختیار کرتے ہیں، جیسے حرف ”ب“: ب سے بلی، کب، کتاب۔ اسی طرح ”م“، ”س“ اور ”ہ“ کی شکلوں پر غور کریں۔</p>
+<h3 style="color:#0F766E">آسان جملے</h3>
+<ul>
+<li>یہ میری کتاب ہے۔</li>
+<li>وہ میرا دوست ہے۔</li>
+<li>میں اسکول جاتا ہوں۔</li>
+<li>مجھے پانی چاہیے۔</li>
+<li>سورج نکل آیا ہے۔</li>
+<li>بچہ کھیل رہا ہے۔</li>
+</ul>
+
+
+<h2 style="color:#0F766E">مشق کی سرگرمی</h2>
+<ol>
+<li>کاپی میں کتاب، قلم، پانی، روٹی، درخت لکھیں اور بلند آواز سے پڑھیں۔</li>
+<li>خالی جگہ بھریں: یہ میری ___ ہے۔ (کتاب / قلم)</li>
+<li>”میں اسکول جاتا ہوں“ جیسے پانچ جملے خود بنائیں۔</li>
+<li>گھر کی پانچ چیزوں کے نام اردو میں لکھیں۔</li>
+<li>حرف ”ب“ والے تین الفاظ لکھیں۔</li>
+</ol>
+
+<h2 style="color:#0F766E">سوال جواب</h2>
+<p><strong>سوال 1: ق، ل، م مل کر کیا بنتا ہے؟</strong><br />جواب: ق + ل + م = قلم۔</p>
+<p><strong>سوال 2: ”کتاب“ میں کتنے حروف ہیں؟</strong><br />جواب: کتاب میں چار حروف ہیں: ک، ت، ا، ب۔</p>
+<p><strong>سوال 3: ایک آسان جملہ بنائیں۔</strong><br />جواب: یہ میرا گھر ہے۔</p>
+<p><strong>سوال 4: ”پانی“ کس حرف سے شروع ہوتا ہے؟</strong><br />جواب: پانی حرف ”پ“ سے شروع ہوتا ہے۔</p>
+
+<h2 style="color:#0F766E">والدین کے لیے نوٹ</h2>
+<p>روز پانچ نئے الفاظ پڑھائیں اور لکھوائیں۔ جملے پہلے زبانی بنوائیں، پھر کاپی میں لکھوائیں۔ بچے کی لکھائی کی صفائی پر بھی توجہ دیں۔</p>
+
+<p><em>اس پوسٹ کی پی ڈی ایف جلد آ رہی ہے۔</em></p>
+</div>

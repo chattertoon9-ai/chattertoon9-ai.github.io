@@ -1,0 +1,46 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0D9488,#5EEAD4 60%,#FB923C);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🎨</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 3 Drawing Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 3 · Drawing · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 3 Drawing! Ab hum alag alag cheezon ko jod kar ek mukammal manzar (scenery) banana seekhein ge — pahar, sooraj, darakht, ghar aur darya ek hi tasveer mein.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Manzar ki tartib: aasman, zameen, cheezein</li>
+<li>Pahar, darakht aur darya banana</li>
+<li>Door aur paas ki cheezon ka size</li>
+<li>Rangon ka mel aur saaya</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Manzar ki Tartib</h3>
+<p>Page ko teen hisso mein baantein: upar aasman, darmiyan door ki cheezein (pahar), neeche paas ki cheezein (ghar, darakht). Door ki cheezein chhoti, paas ki bari banayein.</p>
+<h3 style="color:#0F766E">Cheezein Banana</h3>
+<ul>
+<li><strong>Pahar:</strong> bare triangle, nok par safed barf</li>
+<li><strong>Darakht:</strong> mota tana, upar gol ghana hissa</li>
+<li><strong>Darya:</strong> terhi leher daar lines, neela rang</li>
+<li><strong>Ghar:</strong> square deewarein, triangle chhat, darwaza khirki</li>
+</ul>
+<h3 style="color:#0F766E">Rang aur Saaya</h3>
+<p>Aasman halka neela, ghaas hari, pahar bhooray ya sabz. Sooraj ki taraf wala hissa halka aur dusri taraf gehra rang karein to saaya banta hai.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Pahar, sooraj aur badal wala manzar banayein.</li>
+<li>Darakht, ghar aur darya jod kar mukammal scenery banayein.</li>
+<li>Ek hi darakht door chhota aur paas bara bana kar farq dekhein.</li>
+<li>Barsaat ke mausam ka manzar banayein.</li>
+<li>Apne gaon ya sheher ka manzar bana kar rang bharein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Manzar mein door ki cheezein kaisi banate hain?</strong><br />Ans: Chhoti, aur paas ki cheezein bari.</p>
+<p><strong>Q2: Pahar ki nok par kya dikhate hain?</strong><br />Ans: Safed barf.</p>
+<p><strong>Q3: Saaya kaise banta hai?</strong><br />Ans: Sooraj se door walay hisse par gehra rang karne se.</p>
+<p><strong>Q4: Aasman ke liye konsa rang munasib hai?</strong><br />Ans: Halka neela.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay ko bahar ka manzar dekh kar banane dein. Tasveer mukammal hone par poochein ke us ne kya kya banaya hai — ye mashahida barhata hai.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

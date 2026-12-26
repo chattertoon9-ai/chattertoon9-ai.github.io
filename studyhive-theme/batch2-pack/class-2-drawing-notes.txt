@@ -1,0 +1,51 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0D9488,#5EEAD4 60%,#FB923C);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🎨</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 2 Drawing Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 2 · Drawing · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 2 Drawing! Class 1 mein hum ne shapes pehchani theen. Ab hum unhi shapes ko jod kar ghar, machli, phool aur kashti jaisi tasveerein banana seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Shapes jod kar tasveer banana</li>
+<li>Ghar, machli aur phool ki drawing</li>
+<li>Rang bharne ka sahi tareeqa</li>
+<li>Lines: seedhi, terhi aur gol</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Shapes Yaad Karein</h3>
+<p style="font-size:20px;text-align:center;">○ Circle &nbsp; □ Square &nbsp; △ Triangle &nbsp; ▭ Rectangle</p><p>Har bari tasveer inhi chhoti shapes se banti hai. Pehle bari shape banayein, phir chhoti tafseel jodein.</p>
+<h3 style="color:#0F766E">Ghar Banana</h3>
+<ul>
+<li>Square ya rectangle se ghar ki deewarein</li>
+<li>Triangle se chhat</li>
+<li>Chhota rectangle darwaza, do square khirkiyan</li>
+<li>Circle se sooraj, triangle aur rectangle se darakht</li>
+</ul>
+<h3 style="color:#0F766E">Machli aur Phool</h3>
+<ul>
+<li><strong>Machli:</strong> lamba gol (oval) jism, triangle dum, circle aankh</li>
+<li><strong>Phool:</strong> circle darmiyan mein, us ke gird gol pankhriyan, seedhi line tana, pattay dono taraf</li>
+</ul>
+<h3 style="color:#0F766E">Rang Bharna</h3>
+<p>Rang halka shuru karein, ek hi simt mein bharein aur line se bahar na niklein. Pehle bare hisse, phir chhote hisse rang karein.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Shapes jod kar ek ghar banayein aur rang bharein.</li>
+<li>Machli ki tasveer bana kar paani ki lehrein bhi banayein.</li>
+<li>Phool bana kar har pankhri ka rang alag rakhein.</li>
+<li>Sirf circle, square aur triangle se ek robot banayein.</li>
+<li>Apni pasand ki tasveer bana kar neeche apna naam likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Ghar ki chhat kis shape se banti hai?</strong><br />Ans: Triangle se.</p>
+<p><strong>Q2: Machli ki aankh kis shape ki hoti hai?</strong><br />Ans: Circle ki.</p>
+<p><strong>Q3: Rang bharte waqt kis baat ka khayal rakhein?</strong><br />Ans: Rang line se bahar na nikle aur ek simt mein bharein.</p>
+<p><strong>Q4: Sooraj kis shape se banayein ge?</strong><br />Ans: Circle se, gird kirnein bana kar.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay ki drawing par tanqeed ke bajaye tareef karein aur tasveer ghar mein lagayein. Rang aur pencil asani se milne wali jagah rakhein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

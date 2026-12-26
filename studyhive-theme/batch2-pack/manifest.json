@@ -1,0 +1,215 @@
+{
+ "batch": 2,
+ "blog": "studyhive9.blogspot.com",
+ "note": "Class 2 ke 8 + Class 3 ke 8 subjects. Labels theme CLASS_SUBJECTS se exact. Har post CSS gradient banner alag, reuse nahi. Publish se pehle dedupe feed check lazmi (Class 2/3 live 0, 26 Dec).",
+ "posts": [
+  {
+   "n": 1,
+   "title": "Class 2 English Notes — Vowels, Words aur Simple Sentences",
+   "labels": [
+    "Class 2",
+    "English",
+    "StudyHive"
+   ],
+   "permalink": "class-2-english-notes",
+   "search_description": "Class 2 English notes: vowels a e i o u, three-letter words, this that aur days of week, practice aur sawal jawab.",
+   "body_file": "class-2-english-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: vowels a e i o u bare rangon mein, text Class 2 English"
+  },
+  {
+   "n": 2,
+   "title": "Class 2 Urdu Notes — تین حرفی الفاظ اور آسان جملے",
+   "labels": [
+    "Class 2",
+    "Urdu",
+    "StudyHive"
+   ],
+   "permalink": "class-2-urdu-notes",
+   "search_description": "Class 2 Urdu notes: teen harfi alfaz, asaan jumlay aur roz marra alfaz, Urdu script mein mashq aur sawal jawab.",
+   "body_file": "class-2-urdu-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Urdu alfaz kitab qalam bare, text Class 2 Urdu"
+  },
+  {
+   "n": 3,
+   "title": "Class 2 Sindhi Notes — ٽي اکري لفظ ۽ سادا جملا",
+   "labels": [
+    "Class 2",
+    "Sindhi",
+    "StudyHive"
+   ],
+   "permalink": "class-2-sindhi-notes",
+   "search_description": "Class 2 Sindhi notes: teen akhri lafz, sada jumla aen rozana lafz, Sindhi script mein mashq aen sawal jawab.",
+   "body_file": "class-2-sindhi-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Sindhi lafz kitab qalam bare, text Class 2 Sindhi"
+  },
+  {
+   "n": 4,
+   "title": "Class 2 Maths Notes — Addition, Subtraction aur Tables 2 se 5",
+   "labels": [
+    "Class 2",
+    "Maths",
+    "StudyHive"
+   ],
+   "permalink": "class-2-maths-notes",
+   "search_description": "Class 2 Maths notes: 2-digit addition subtraction, tables 2 to 5, counting aur asaan sawal, practice ke saath.",
+   "body_file": "class-2-maths-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: numbers aur plus minus nishan, text Class 2 Maths"
+  },
+  {
+   "n": 5,
+   "title": "Class 2 Islamiat Notes — کلمہ، وضو اور نماز کی پہچان",
+   "labels": [
+    "Class 2",
+    "Islamiat",
+    "StudyHive"
+   ],
+   "permalink": "class-2-islamiat-notes",
+   "search_description": "Class 2 Islamiat notes: pehla kalma, wuzu ka tareeqa, namaz ki pehchan aur achi aadatein, Urdu script mein.",
+   "body_file": "class-2-islamiat-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: masjid aur chand, text Class 2 Islamiat"
+  },
+  {
+   "n": 6,
+   "title": "Class 2 General Knowledge Notes — Pakistan, Janwar aur Mausam",
+   "labels": [
+    "Class 2",
+    "General Knowledge",
+    "StudyHive"
+   ],
+   "permalink": "class-2-general-knowledge",
+   "search_description": "Class 2 General Knowledge notes: Pakistan ki pehchan, janwar, mausam aur hamara jism, practice aur sawal jawab.",
+   "body_file": "class-2-general-knowledge.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Pakistan jhanda aur janwar, text Class 2 GK"
+  },
+  {
+   "n": 7,
+   "title": "Class 2 Drawing Notes — Shapes se Tasveer Banana",
+   "labels": [
+    "Class 2",
+    "Drawing",
+    "StudyHive"
+   ],
+   "permalink": "class-2-drawing-notes",
+   "search_description": "Class 2 Drawing notes: shapes jod kar ghar, machli aur phool banana, rang bharna aur practice activity.",
+   "body_file": "class-2-drawing-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: rang birangi shapes aur ghar, text Class 2 Drawing"
+  },
+  {
+   "n": 8,
+   "title": "Class 2 Arabic Notes — حروف کی آوازیں اور مختصر سورتیں",
+   "labels": [
+    "Class 2",
+    "Arabic",
+    "StudyHive"
+   ],
+   "permalink": "class-2-arabic-notes",
+   "search_description": "Class 2 Arabic notes: hurf ki awazein, zabar zer pesh aur mukhtasar suratein, mashq aur sawal jawab.",
+   "body_file": "class-2-arabic-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Arabic hurf aur masjid, text Class 2 Arabic"
+  },
+  {
+   "n": 9,
+   "title": "Class 3 English Notes — Nouns, Verbs aur Plurals",
+   "labels": [
+    "Class 3",
+    "English",
+    "StudyHive"
+   ],
+   "permalink": "class-3-english-notes",
+   "search_description": "Class 3 English notes: nouns verbs, singular plural, opposites aur simple sentences, practice aur sawal jawab.",
+   "body_file": "class-3-english-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: book aur words, text Class 3 English"
+  },
+  {
+   "n": 10,
+   "title": "Class 3 Urdu Notes — اسم، فعل اور پیراگراف لکھنا",
+   "labels": [
+    "Class 3",
+    "Urdu",
+    "StudyHive"
+   ],
+   "permalink": "class-3-urdu-notes",
+   "search_description": "Class 3 Urdu notes: ism fail ki pehchan, wahid jama, mutazaad alfaz aur paragraph likhna, Urdu script mein.",
+   "body_file": "class-3-urdu-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Urdu kitaab aur qalam, text Class 3 Urdu"
+  },
+  {
+   "n": 11,
+   "title": "Class 3 Sindhi Notes — اسم، فعل ۽ پيراگراف لکڻ",
+   "labels": [
+    "Class 3",
+    "Sindhi",
+    "StudyHive"
+   ],
+   "permalink": "class-3-sindhi-notes",
+   "search_description": "Class 3 Sindhi notes: ism fail ji pehchan, wahid jama, mutazaad lafz aen paragraph likhna, Sindhi script mein.",
+   "body_file": "class-3-sindhi-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Sindhi kitaab aur qalam, text Class 3 Sindhi"
+  },
+  {
+   "n": 12,
+   "title": "Class 3 Maths Notes — Multiplication, Division aur Fractions",
+   "labels": [
+    "Class 3",
+    "Maths",
+    "StudyHive"
+   ],
+   "permalink": "class-3-maths-notes",
+   "search_description": "Class 3 Maths notes: multiplication division, tables 6 to 9, fractions ki pehchan aur word problems.",
+   "body_file": "class-3-maths-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: multiplication nishan aur numbers, text Class 3 Maths"
+  },
+  {
+   "n": 13,
+   "title": "Class 3 Islamiat Notes — سیرت نبوی ﷺ اور اچھے اخلاق",
+   "labels": [
+    "Class 3",
+    "Islamiat",
+    "StudyHive"
+   ],
+   "permalink": "class-3-islamiat-notes",
+   "search_description": "Class 3 Islamiat notes: Seerat-e-Nabvi ke asaan waqiat, achay akhlaq aur roz marra duayein, Urdu script mein.",
+   "body_file": "class-3-islamiat-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: masjid aur chand sitara, text Class 3 Islamiat"
+  },
+  {
+   "n": 14,
+   "title": "Class 3 General Knowledge Notes — Pakistan ke Soobay aur Nizam-e-Shamsi",
+   "labels": [
+    "Class 3",
+    "General Knowledge",
+    "StudyHive"
+   ],
+   "permalink": "class-3-general-knowledge",
+   "search_description": "Class 3 General Knowledge notes: Pakistan ke soobay, darya, aur nizam-e-shamsi ke sayyaray, sawal jawab ke saath.",
+   "body_file": "class-3-general-knowledge.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Pakistan naqsha aur sayyaray, text Class 3 GK"
+  },
+  {
+   "n": 15,
+   "title": "Class 3 Drawing Notes — Manzar (Scenery) Banana",
+   "labels": [
+    "Class 3",
+    "Drawing",
+    "StudyHive"
+   ],
+   "permalink": "class-3-drawing-notes",
+   "search_description": "Class 3 Drawing notes: pahar, darya, darakht aur ghar wala manzar banana, rangon ka sahi istemal.",
+   "body_file": "class-3-drawing-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: pahar darakht darya manzar, text Class 3 Drawing"
+  },
+  {
+   "n": 16,
+   "title": "Class 3 Arabic Notes — تجوید کی بنیاد اور مسنون دعائیں",
+   "labels": [
+    "Class 3",
+    "Arabic",
+    "StudyHive"
+   ],
+   "permalink": "class-3-arabic-notes",
+   "search_description": "Class 3 Arabic notes: tajweed ki bunyad, madd aur sukoon, masnoon duayein aur mukhtasar suratein.",
+   "body_file": "class-3-arabic-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Arabic hurf aur chand, text Class 3 Arabic"
+  }
+ ]
+}
