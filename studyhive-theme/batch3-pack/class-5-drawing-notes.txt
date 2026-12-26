@@ -1,0 +1,45 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0D9488,#5EEAD4 60%,#FB923C);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🎨</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 5 Drawing Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 5 · Drawing · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 5 Drawing! Ab hum still life (saamne rakhi cheezon ki tasveer) banana aur perspective se tasveer mein gehrai lana seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Still life: cheezon ko dekh kar banana</li>
+<li>Perspective: door ki cheez chhoti</li>
+<li>Roshni aur saaya ka tawazun</li>
+<li>Rangon ka mel: garam aur thande rang</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Still Life</h3>
+<p>Mez par phal, glass ya kitaab rakh kar use dekh kar banayein. Pehle halki lines se bari shapes, phir tafseel, aakhir mein shading.</p>
+<h3 style="color:#0F766E">Perspective</h3>
+<p>Jo cheez door ho woh chhoti aur jo paas ho woh bari nazar aati hai. Sadak ki dono kinari lines door ja kar milti hui lagti hain — isi ko perspective kehte hain.</p>
+<h3 style="color:#0F766E">Rang</h3>
+<ul>
+<li><strong>Garam rang:</strong> laal, narangi, peela — sooraj aur aag jaisay</li>
+<li><strong>Thande rang:</strong> neela, hara, jamni — paani aur saaye jaisay</li>
+<li>Ek tasveer mein dono ka tawazun rakhein.</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Mez par teen cheezein rakh kar still life banayein.</li>
+<li>Sadak ka manzar perspective se banayein.</li>
+<li>Ek phal ki tasveer shading ke saath banayein.</li>
+<li>Garam rangon se sooraj ghuroob ka manzar banayein.</li>
+<li>Thande rangon se baarish ka manzar banayein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Still life kise kehte hain?</strong><br />Ans: Saamne rakhi be-jaan cheezon ko dekh kar tasveer banana.</p>
+<p><strong>Q2: Perspective mein door ki cheez kaisi dikhti hai?</strong><br />Ans: Chhoti.</p>
+<p><strong>Q3: Garam rang kon se hain?</strong><br />Ans: Laal, narangi aur peela.</p>
+<p><strong>Q4: Shading kyun karte hain?</strong><br />Ans: Tasveer mein gehrai aur asal asar lane ke liye.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay ko asal cheez dekh kar banane dein, copy se naqal kam karwayein. Mashahida hi drawing ki asal bunyad hai.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

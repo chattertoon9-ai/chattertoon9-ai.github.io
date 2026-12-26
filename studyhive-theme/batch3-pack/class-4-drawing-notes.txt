@@ -1,0 +1,49 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0D9488,#5EEAD4 60%,#FB923C);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🎨</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 4 Drawing Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 4 · Drawing · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 4 Drawing! Ab hum janwar aur parinday banana seekhein ge aur shading (saaya) se tasveer ko asal jaisa dikhana mashq karein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Janwar ki bunyadi shapes</li>
+<li>Parinday ki drawing</li>
+<li>Shading: halka aur gehra rang</li>
+<li>Tasveer mein zameen aur pas-e-manzar</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Janwar Banana</h3>
+<p>Pehle bare shapes banayein: jism ke liye lamba gol, sar ke liye circle, taangon ke liye rectangle. Phir kaan, dum aur aankh jodein.</p><ul>
+<li><strong>Billi:</strong> gol sar, triangle kaan, lambi dum</li>
+<li><strong>Haathi:</strong> bara gol jism, lambi soond, bare kaan</li>
+<li><strong>Machli:</strong> lamba gol jism, triangle dum</li>
+</ul>
+<h3 style="color:#0F766E">Parinday</h3>
+<ul>
+<li>Jism anday jaisi shape (oval)</li>
+<li>Par (wing) aadha gol, dum pankhay jaisi</li>
+<li>Chonch triangle, taangein patli lines</li>
+</ul>
+<h3 style="color:#0F766E">Shading</h3>
+<p>Ek taraf se roshni aati hai, dusri taraf saaya banta hai. Pencil ko terha pakar kar halki lines se shuru karein, saaye wali taraf lines ghani aur gehri karein.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Billi ya kutte ki tasveer bana kar shading karein.</li>
+<li>Ek parinda darakht ki tehni par baitha banayein.</li>
+<li>Ek golay (ball) par shading kar ke roshni aur saaya dikhayein.</li>
+<li>Haathi ki tasveer bana kar rang bharein.</li>
+<li>Apne pasandeeda janwar par tasveer aur do jumlay likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Janwar banane ki shuruaat kis se karte hain?</strong><br />Ans: Bari bunyadi shapes se.</p>
+<p><strong>Q2: Shading kis liye karte hain?</strong><br />Ans: Tasveer mein gehrai aur asal jaisa asar lane ke liye.</p>
+<p><strong>Q3: Parinday ki chonch kis shape ki hoti hai?</strong><br />Ans: Triangle ki.</p>
+<p><strong>Q4: Saaya kis taraf banta hai?</strong><br />Ans: Roshni ki mukhalif taraf.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay ko asal janwar ya tasveer dekh kar banane dein. Shading mein sabr sikhayein, jaldi rang bharne se rokein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

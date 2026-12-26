@@ -1,0 +1,57 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#065F46,#34D399 60%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🔬</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 5 General Science Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 5 · General Science · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 5 General Science! Is post mein hum podhon ke hisson, janwaron ki ghiza aur madday (matter) ki teen haalaton ko samjhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Podhay ke hisse: jar, tana, pattay, phool</li>
+<li>Photosynthesis: podhay khana kaise banate hain</li>
+<li>Janwaron ki ghiza: sabzi khor, gosht khor</li>
+<li>Madday ki teen haalatein: thos, maya, gas</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Podhay ke Hisse</h3>
+<ul>
+<li><strong>Jar (root)</strong> — zameen se paani leti hai</li>
+<li><strong>Tana (stem)</strong> — podhay ko sahara deta hai</li>
+<li><strong>Pattay (leaves)</strong> — khana banate hain</li>
+<li><strong>Phool (flower)</strong> — beej banta hai</li>
+</ul>
+<h3 style="color:#0F766E">Photosynthesis</h3>
+<p>Pattay sooraj ki roshni, paani aur hawa se podhay ki khurak banate hain. Is amal ko photosynthesis kehte hain. Isi liye podhay humein oxygen bhi dete hain.</p>
+<h3 style="color:#0F766E">Janwaron ki Ghiza</h3>
+<ul>
+<li><strong>Sabzi khor:</strong> gai, bakri, khargosh</li>
+<li><strong>Gosht khor:</strong> sher, cheeta, baaz</li>
+<li><strong>Dono khane walay:</strong> insaan, bhalu, murgi</li>
+</ul>
+<h3 style="color:#0F766E">Madday ki Haalatein</h3>
+<ul>
+<li><strong>Thos (solid):</strong> baraf, pathar, loha</li>
+<li><strong>Maya (liquid):</strong> paani, doodh, tel</li>
+<li><strong>Gas:</strong> hawa, bhaap</li>
+<li>Paani teenon haalaton mein milta hai: baraf, paani, bhaap.</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Podhay ki tasveer bana kar hisso ke naam likhein.</li>
+<li>Photosynthesis ko apne alfaz mein samjhayein.</li>
+<li>Har ghiza ki qisam ke teen janwar likhein.</li>
+<li>Paani ki teen haalaton ki misaal dein.</li>
+<li>Ghar mein thos, maya aur gas ki do do misaalein dhoondein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Podhay khana kis hisse mein banate hain?</strong><br />Ans: Patton mein.</p>
+<p><strong>Q2: Sher kis qisam ka janwar hai?</strong><br />Ans: Gosht khor.</p>
+<p><strong>Q3: Madday ki teen haalatein kon si hain?</strong><br />Ans: Thos, maya aur gas.</p>
+<p><strong>Q4: Bhaap paani ki konsi haalat hai?</strong><br />Ans: Gas ki haalat.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Chhote tajurbe ghar par karwayein — baraf pighalna, beej ugana. Sawal poochne par bachay ki hosla afzai karein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

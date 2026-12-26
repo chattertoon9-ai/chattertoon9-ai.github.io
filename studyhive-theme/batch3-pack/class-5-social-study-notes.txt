@@ -1,0 +1,53 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#164E63,#14B8A6 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🏛️</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 5 Social Study Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 5 · Social Study · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 5 Social Study! Is post mein hum Pakistan ke intizami nizam ko samjhein ge aur ek achay shehri ki zimmedariyan jaanein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Pakistan ke chaar soobay aur un ke darul hukumat</li>
+<li>Wifaqi aur soobai hukumat ka farq</li>
+<li>Achay shehri ki zimmedariyan</li>
+<li>Qanoon ki pabandi kyun zaroori hai</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Soobay aur Darul Hukumat</h3>
+<ul>
+<li>Sindh — Karachi</li>
+<li>Punjab — Lahore</li>
+<li>Khyber Pakhtunkhwa — Peshawar</li>
+<li>Balochistan — Quetta</li>
+<li>Islamabad — mulk ka darul hukumat</li>
+</ul>
+<h3 style="color:#0F766E">Hukumat ka Nizam</h3>
+<p>Mulk ki bari hukumat ko wifaqi hukumat kehte hain, jis ka sarbarah Wazir-e-Azam hota hai. Har soobay ki apni hukumat hoti hai, jis ka sarbarah Wazir-e-Aala hota hai. Sadar-e-Pakistan riyasat ke sarbarah hain.</p>
+<h3 style="color:#0F766E">Achay Shehri ki Zimmedariyan</h3>
+<ul>
+<li>Qanoon ki pabandi karna</li>
+<li>Sarkari aur awami cheezon ki hifazat karna</li>
+<li>Safai ka khayal rakhna, kachra dustbin mein dalna</li>
+<li>Dusron ke huqooq ka ehteram karna</li>
+<li>Waqt par tax aur bill ada karna (baron ki zimmedari)</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Chaar soobon aur darul hukumat ke naam likhein.</li>
+<li>Wazir-e-Azam aur Wazir-e-Aala mein farq batayein.</li>
+<li>Achay shehri ki paanch zimmedariyan likhein.</li>
+<li>Apne mohallay ki safai ke liye ek tajweez likhein.</li>
+<li>Sadar-e-Pakistan ka kaam kya hai, do jumlon mein likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Pakistan ka darul hukumat konsa hai?</strong><br />Ans: Islamabad.</p>
+<p><strong>Q2: Soobay ki hukumat ka sarbarah kon hota hai?</strong><br />Ans: Wazir-e-Aala.</p>
+<p><strong>Q3: Riyasat ke sarbarah kon hain?</strong><br />Ans: Sadar-e-Pakistan.</p>
+<p><strong>Q4: Achay shehri ki ek zimmedari batayein.</strong><br />Ans: Qanoon ki pabandi karna.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Bachay ko khabrein aur naqsha dekhne ki aadat dalwayein. Shehri zimmedariyon par ghar mein amal kar ke dikhayein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

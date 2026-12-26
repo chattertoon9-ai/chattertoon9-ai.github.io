@@ -1,0 +1,55 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#2DD4BF 60%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">📝</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 4 Urdu Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 4 · Urdu · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;line-height:2;font-size:18px;text-align:right;">
+<p>جماعت چہارم (کلاس 4) اردو میں خوش آمدید! کلاس 3 میں ہم نے اسم اور فعل سیکھے تھے۔ اب ہم مذکر مؤنث، صفت کی پہچان اور چھوٹا مضمون لکھنا سیکھیں گے۔</p>
+
+<h2 style="color:#0F766E">اس پوسٹ میں کیا سیکھیں گے</h2>
+<ul>
+<li>مذکر اور مؤنث الفاظ</li>
+<li>صفت: خوبی بتانے والا لفظ</li>
+<li>محاورے کا آسان تعارف</li>
+<li>مضمون لکھنے کی ترتیب</li>
+</ul>
+
+<h2 style="color:#0F766E">اہم نکات / سیکھنے کا طریقہ</h2>
+<h3 style="color:#0F766E">مذکر اور مؤنث</h3>
+<ul>
+<li>لڑکا × لڑکی، استاد × استانی، بھائی × بہن</li>
+<li>مرغ × مرغی، شیر × شیرنی، بادشاہ × ملکہ</li>
+<li>جملے میں فعل بھی مذکر مؤنث کے مطابق بدلتا ہے: لڑکا کھیلتا ہے، لڑکی کھیلتی ہے۔</li>
+</ul>
+<h3 style="color:#0F766E">صفت</h3>
+<p>صفت وہ لفظ ہے جو اسم کی خوبی یا حالت بتائے: بڑا گھر، سرخ پھول، اچھا بچہ، لمبا درخت۔</p><ul>
+<li>یہ <strong>بڑا</strong> گھر ہے۔</li>
+<li>باغ میں <strong>سرخ</strong> پھول کھلے ہیں۔</li>
+<li>علی <strong>محنتی</strong> طالب علم ہے۔</li>
+</ul>
+<h3 style="color:#0F766E">آسان محاورے</h3>
+<ul>
+<li><strong>آنکھوں کا تارا</strong> — بہت پیارا</li>
+<li><strong>دل باغ باغ ہونا</strong> — بہت خوش ہونا</li>
+<li><strong>ہاتھ بٹانا</strong> — مدد کرنا</li>
+</ul>
+<h3 style="color:#0F766E">مضمون لکھنا</h3>
+<p>مضمون کے تین حصے ہوتے ہیں: آغاز، درمیانی حصہ اور اختتام۔ پہلے موضوع پر سوچیں، پھر نکات لکھیں، پھر جملوں میں ڈھالیں۔ مثال موضوع: ”میرا پسندیدہ کھیل“۔</p>
+
+
+<h2 style="color:#0F766E">مشق کی سرگرمی</h2>
+<ol>
+<li>پانچ مذکر الفاظ کی مؤنث لکھیں۔</li>
+<li>صفت پہچانیں: بڑا گھر، سرخ پھول، محنتی بچہ۔</li>
+<li>تین محاوروں کے معنی لکھ کر جملے بنائیں۔</li>
+<li>”میرا پسندیدہ کھیل“ پر آٹھ جملے لکھیں۔</li>
+<li>ایک کہانی پڑھ کر اس کا خلاصہ تین جملوں میں لکھیں۔</li>
+</ol>
+
+<h2 style="color:#0F766E">سوال جواب</h2>
+<p><strong>سوال 1: ”استاد“ کی مؤنث کیا ہے؟</strong><br />جواب: استانی۔</p>
+<p><strong>سوال 2: صفت کسے کہتے ہیں؟</strong><br />جواب: اسم کی خوبی یا حالت بتانے والے لفظ کو صفت کہتے ہیں۔</p>
+<p><strong>سوال 3: ”آنکھوں کا تارا“ کا مطلب کیا ہے؟</strong><br />جواب: بہت پیارا۔</p>
+<p><strong>سوال 4: مضمون کے کتنے حصے ہوتے ہیں؟</strong><br />جواب: تین — آغاز، درمیانی حصہ اور اختتام۔</p>
+
+<h2 style="color:#0F766E">والدین کے لیے نوٹ</h2>
+<p>بچے کو ہفتے میں ایک چھوٹا مضمون خود لکھنے دیں۔ پہلے نکات زبانی پوچھیں، پھر لکھوائیں۔</p>
+
+<p><em>اس پوسٹ کی پی ڈی ایف جلد آ رہی ہے۔</em></p>
+</div>

@@ -1,0 +1,62 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#14B8A6 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">📚</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 4 English Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 4 · English · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 4 English! Class 3 mein hum ne nouns aur verbs pehchane thay. Ab hum pronouns aur adjectives seekhein ge aur present tense mein sahi jumlay banana mashq karein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Pronouns: I, you, he, she, it, we, they</li>
+<li>Adjectives: cheez ki khoobi batane walay words</li>
+<li>Present tense: roz ke kaam</li>
+<li>Question words: what, where, when, who</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Pronouns</h3>
+<p>Noun ki jagah istemal hone walay word ko pronoun kehte hain.</p><ul>
+<li><strong>I</strong> am a student. <strong>We</strong> are friends.</li>
+<li><strong>He</strong> plays cricket. <strong>She</strong> reads a book.</li>
+<li><strong>It</strong> is a cat. <strong>They</strong> go to school.</li>
+<li><strong>You</strong> are my friend.</li>
+</ul>
+<h3 style="color:#0F766E">Adjectives</h3>
+<p>Adjective noun ki khoobi ya haalat batata hai: big, small, beautiful, red, happy, tall.</p><ul>
+<li>This is a <strong>big</strong> house.</li>
+<li>She has a <strong>red</strong> bag.</li>
+<li>Ali is a <strong>happy</strong> boy.</li>
+</ul>
+<h3 style="color:#0F766E">Present Tense</h3>
+<p>Roz marra ke kaam ke liye present tense istemal hota hai. He, she, it ke saath verb mein s ya es lagta hai.</p><ul>
+<li>I <strong>go</strong> to school daily.</li>
+<li>He <strong>goes</strong> to school daily.</li>
+<li>She <strong>watches</strong> TV in the evening.</li>
+<li>They <strong>play</strong> in the park.</li>
+</ul>
+<h3 style="color:#0F766E">Question Words</h3>
+<ul>
+<li><strong>What</strong> is your name?</li>
+<li><strong>Where</strong> do you live?</li>
+<li><strong>When</strong> do you get up?</li>
+<li><strong>Who</strong> is your teacher?</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Har pronoun se ek jumla banayein.</li>
+<li>Paanch adjectives likh kar har ek se jumla banayein.</li>
+<li>Durust karein: He go to school. She play with dolls.</li>
+<li>What, where, when, who se ek ek sawal banayein.</li>
+<li>Apni roz ki routine par paanch jumlay likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Pronoun kise kehte hain?</strong><br />Ans: Noun ki jagah istemal hone walay word ko pronoun kehte hain.</p>
+<p><strong>Q2: "She ___ a book" mein read ya reads?</strong><br />Ans: Reads, kyunke she ke saath verb mein s lagta hai.</p>
+<p><strong>Q3: "Big house" mein adjective konsa hai?</strong><br />Ans: Big.</p>
+<p><strong>Q4: Jagah poochne ke liye konsa question word hai?</strong><br />Ans: Where.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Roz paanch jumlay bol kar aur likh kar mashq karwayein. Bachay se us ke din ke baare mein English mein chhote sawal poochein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

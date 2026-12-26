@@ -1,0 +1,55 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#115E59,#0D9488 60%,#F97316);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🌿</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 4 Sindhi Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 4 · Sindhi · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="sd" style="font-family:'Noto Naskh Arabic',serif;line-height:2;font-size:18px;text-align:right;">
+<p>ڪلاس 4 سنڌي ۾ ڀلي ڪري آيا! ڪلاس 3 ۾ اسان اسم ۽ فعل سکيا هئا. هاڻي اسان مذڪر مؤنث، صفت جي سڃاڻپ ۽ ننڍو مضمون لکڻ سکنداسين.</p>
+
+<h2 style="color:#0F766E">هن پوسٽ ۾ ڇا سکندا</h2>
+<ul>
+<li>مذڪر ۽ مؤنث لفظ</li>
+<li>صفت: خوبي ٻڌائيندڙ لفظ</li>
+<li>محاورن جو سادو تعارف</li>
+<li>مضمون لکڻ جي ترتيب</li>
+</ul>
+
+<h2 style="color:#0F766E">اهم نڪتا / سکڻ جو طريقو</h2>
+<h3 style="color:#0F766E">مذڪر ۽ مؤنث</h3>
+<ul>
+<li>ڇوڪرو × ڇوڪري، استاد × استادياڻي، ڀاءُ × ڀيڻ</li>
+<li>ڪڪڙ × ڪڪڙي، شينهن × شينهڻ، بادشاهه × راڻي</li>
+<li>جملو: ڇوڪرو کيڏي ٿو، ڇوڪري کيڏي ٿي.</li>
+</ul>
+<h3 style="color:#0F766E">صفت</h3>
+<p>صفت اهو لفظ آهي جيڪو اسم جي خوبي يا حالت ٻڌائي: وڏو گھر، ڳاڙهو گل، سٺو ٻار، ڊگهو وڻ.</p><ul>
+<li>هي <strong>وڏو</strong> گھر آهي.</li>
+<li>باغ ۾ <strong>ڳاڙها</strong> گل ٽڙيا آهن.</li>
+<li>علي <strong>محنتي</strong> شاگرد آهي.</li>
+</ul>
+<h3 style="color:#0F766E">سادا محاورا</h3>
+<ul>
+<li><strong>اکين جو تارو</strong> — تمام پيارو</li>
+<li><strong>دل باغ باغ ٿيڻ</strong> — تمام خوش ٿيڻ</li>
+<li><strong>هٿ ونڊائڻ</strong> — مدد ڪرڻ</li>
+</ul>
+<h3 style="color:#0F766E">مضمون لکڻ</h3>
+<p>مضمون جا ٽي حصا هوندا آهن: شروعات، وچ وارو حصو ۽ پڇاڙي. پهريان موضوع تي سوچيو، پوءِ نڪتا لکو، پوءِ جملن ۾ ٺاهيو. مثال موضوع: ”منهنجي پسند جي راند“.</p>
+
+
+<h2 style="color:#0F766E">مشق جي سرگرمي</h2>
+<ol>
+<li>پنج مذڪر لفظن جون مؤنث لکو.</li>
+<li>صفت سڃاڻو: وڏو گھر، ڳاڙهو گل، محنتي ٻار.</li>
+<li>ٽن محاورن جا معنيٰ لکي جملا ٺاهيو.</li>
+<li>”منهنجي پسند جي راند“ تي اٺ جملا لکو.</li>
+<li>هڪ ڪهاڻي پڙهي ان جو خلاصو ٽن جملن ۾ لکو.</li>
+</ol>
+
+<h2 style="color:#0F766E">سوال جواب</h2>
+<p><strong>سوال 1: ”استاد“ جي مؤنث ڇا آهي؟</strong><br />جواب: استادياڻي.</p>
+<p><strong>سوال 2: صفت ڪنهن کي چئبو آهي؟</strong><br />جواب: اسم جي خوبي يا حالت ٻڌائيندڙ لفظ کي صفت چئبو آهي.</p>
+<p><strong>سوال 3: ”اکين جو تارو“ جو مطلب ڇا آهي؟</strong><br />جواب: تمام پيارو.</p>
+<p><strong>سوال 4: مضمون جا ڪيترا حصا هوندا آهن؟</strong><br />جواب: ٽي — شروعات، وچ وارو حصو ۽ پڇاڙي.</p>
+
+<h2 style="color:#0F766E">والدين لاءِ نوٽ</h2>
+<p>ٻار کي هفتي ۾ هڪ ننڍو مضمون پاڻ لکڻ ڏيو. پهريان نڪتا زباني پڇو، پوءِ لکرايو.</p>
+
+<p><em>هن پوسٽ جي پي ڊي ايف جلد اچي رهي آهي.</em></p>
+</div>

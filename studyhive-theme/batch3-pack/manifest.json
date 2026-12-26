@@ -1,0 +1,228 @@
+{
+ "batch": 3,
+ "blog": "studyhive9.blogspot.com",
+ "note": "Class 4 ke 8 + Class 5 ke 9 subjects = 17 posts. Labels theme CLASS_SUBJECTS se exact. Har post CSS gradient banner alag, reuse nahi. Publish se pehle dedupe feed check lazmi (Class 4/5 live 0, 26 Dec).",
+ "posts": [
+  {
+   "n": 1,
+   "title": "Class 4 English Notes — Pronouns, Adjectives aur Present Tense",
+   "labels": [
+    "Class 4",
+    "English",
+    "StudyHive"
+   ],
+   "permalink": "class-4-english-notes",
+   "search_description": "Class 4 English notes: pronouns, adjectives, present tense aur question words, practice aur sawal jawab.",
+   "body_file": "class-4-english-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: pronouns aur adjectives, text Class 4 English"
+  },
+  {
+   "n": 2,
+   "title": "Class 4 Urdu Notes — مذکر مؤنث، صفت اور مضمون لکھنا",
+   "labels": [
+    "Class 4",
+    "Urdu",
+    "StudyHive"
+   ],
+   "permalink": "class-4-urdu-notes",
+   "search_description": "Class 4 Urdu notes: muzakkar muannas, sifat ki pehchan aur chhota mazmoon likhna, Urdu script mein.",
+   "body_file": "class-4-urdu-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Urdu mazmoon aur qalam, text Class 4 Urdu"
+  },
+  {
+   "n": 3,
+   "title": "Class 4 Sindhi Notes — مذڪر مؤنث، صفت ۽ مضمون لکڻ",
+   "labels": [
+    "Class 4",
+    "Sindhi",
+    "StudyHive"
+   ],
+   "permalink": "class-4-sindhi-notes",
+   "search_description": "Class 4 Sindhi notes: muzakkar muannas, sifat ji pehchan aen nandho mazmoon likhna, Sindhi script mein.",
+   "body_file": "class-4-sindhi-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Sindhi mazmoon aur qalam, text Class 4 Sindhi"
+  },
+  {
+   "n": 4,
+   "title": "Class 4 Maths Notes — Bari Jama Tafreeq, Tables 10-12 aur Naap Tol",
+   "labels": [
+    "Class 4",
+    "Maths",
+    "StudyHive"
+   ],
+   "permalink": "class-4-maths-notes",
+   "search_description": "Class 4 Maths notes: 3-digit addition subtraction, tables 10 to 12, time aur paisay ke sawal.",
+   "body_file": "class-4-maths-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: ghari aur numbers, text Class 4 Maths"
+  },
+  {
+   "n": 5,
+   "title": "Class 4 Islamiat Notes — نماز کے ارکان، روزہ اور اخلاق",
+   "labels": [
+    "Class 4",
+    "Islamiat",
+    "StudyHive"
+   ],
+   "permalink": "class-4-islamiat-notes",
+   "search_description": "Class 4 Islamiat notes: namaz ke arkaan, roze ki pehchan aur achay akhlaq, Urdu script mein.",
+   "body_file": "class-4-islamiat-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: masjid aur namaz, text Class 4 Islamiat"
+  },
+  {
+   "n": 6,
+   "title": "Class 4 General Knowledge Notes — Pakistan ki Tareekh aur Ijaadaat",
+   "labels": [
+    "Class 4",
+    "General Knowledge",
+    "StudyHive"
+   ],
+   "permalink": "class-4-general-knowledge",
+   "search_description": "Class 4 General Knowledge notes: Pakistan ki tareekh ke ahem din, mashhoor shakhsiyat aur ijaadaat.",
+   "body_file": "class-4-general-knowledge.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Minar-e-Pakistan aur jhanda, text Class 4 GK"
+  },
+  {
+   "n": 7,
+   "title": "Class 4 Drawing Notes — Janwar, Parinday aur Saaya (Shading)",
+   "labels": [
+    "Class 4",
+    "Drawing",
+    "StudyHive"
+   ],
+   "permalink": "class-4-drawing-notes",
+   "search_description": "Class 4 Drawing notes: janwar aur parinday banana, shading se tasveer mein gehrai lana.",
+   "body_file": "class-4-drawing-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: billi parinda aur shading, text Class 4 Drawing"
+  },
+  {
+   "n": 8,
+   "title": "Class 4 Arabic Notes — نون ساکن کے قواعد اور سورتیں",
+   "labels": [
+    "Class 4",
+    "Arabic",
+    "StudyHive"
+   ],
+   "permalink": "class-4-arabic-notes",
+   "search_description": "Class 4 Arabic notes: noon sakin ke qawaid ka taaruf, Surah Al-Fil aur masnoon duayein.",
+   "body_file": "class-4-arabic-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Arabic hurf aur haathi, text Class 4 Arabic"
+  },
+  {
+   "n": 9,
+   "title": "Class 5 English Notes — Tenses aur Paragraph Writing",
+   "labels": [
+    "Class 5",
+    "English",
+    "StudyHive"
+   ],
+   "permalink": "class-5-english-notes",
+   "search_description": "Class 5 English notes: present past future tense, paragraph writing aur comprehension practice.",
+   "body_file": "class-5-english-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: tenses aur paragraph, text Class 5 English"
+  },
+  {
+   "n": 10,
+   "title": "Class 5 Urdu Notes — مضمون، محاورے اور خط لکھنا",
+   "labels": [
+    "Class 5",
+    "Urdu",
+    "StudyHive"
+   ],
+   "permalink": "class-5-urdu-notes",
+   "search_description": "Class 5 Urdu notes: mazmoon naweesi, muhavare aur dost ko khat likhna, Urdu script mein.",
+   "body_file": "class-5-urdu-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Urdu khat aur mazmoon, text Class 5 Urdu"
+  },
+  {
+   "n": 11,
+   "title": "Class 5 Sindhi Notes — مضمون، محاورا ۽ خط لکڻ",
+   "labels": [
+    "Class 5",
+    "Sindhi",
+    "StudyHive"
+   ],
+   "permalink": "class-5-sindhi-notes",
+   "search_description": "Class 5 Sindhi notes: mazmoon likhna, muhavra aen dost khe khat likhna, Sindhi script mein.",
+   "body_file": "class-5-sindhi-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Sindhi khat aur mazmoon, text Class 5 Sindhi"
+  },
+  {
+   "n": 12,
+   "title": "Class 5 Islamiat Notes — سیرت نبوی ﷺ مدنی دور اور خلفائے راشدین",
+   "labels": [
+    "Class 5",
+    "Islamiat",
+    "StudyHive"
+   ],
+   "permalink": "class-5-islamiat-notes",
+   "search_description": "Class 5 Islamiat notes: Seerat ka Madani daur, Khulafa-e-Rashideen ka taaruf, Urdu script mein.",
+   "body_file": "class-5-islamiat-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Masjid-e-Nabvi aur chand, text Class 5 Islamiat"
+  },
+  {
+   "n": 13,
+   "title": "Class 5 Social Study Notes — Pakistan ka Nizam aur Shehri Zimmedariyan",
+   "labels": [
+    "Class 5",
+    "Social Study",
+    "StudyHive"
+   ],
+   "permalink": "class-5-social-study-notes",
+   "search_description": "Class 5 Social Study notes: Pakistan ka intizami nizam, soobay, aur achay shehri ki zimmedariyan.",
+   "body_file": "class-5-social-study-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Pakistan naqsha aur parliament, text Class 5 Social Study"
+  },
+  {
+   "n": 14,
+   "title": "Class 5 General Science Notes — Podhay, Janwar aur Madda (Matter)",
+   "labels": [
+    "Class 5",
+    "General Science",
+    "StudyHive"
+   ],
+   "permalink": "class-5-general-science-notes",
+   "search_description": "Class 5 General Science notes: podhon ke hisse, janwaron ki ghiza, aur madday ki teen haalatein.",
+   "body_file": "class-5-general-science-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: podha aur science flask, text Class 5 General Science"
+  },
+  {
+   "n": 15,
+   "title": "Class 5 Drawing Notes — Still Life aur Perspective ki Bunyad",
+   "labels": [
+    "Class 5",
+    "Drawing",
+    "StudyHive"
+   ],
+   "permalink": "class-5-drawing-notes",
+   "search_description": "Class 5 Drawing notes: still life banana, perspective se gehrai, aur rangon ka tawazun.",
+   "body_file": "class-5-drawing-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: phal still life aur perspective, text Class 5 Drawing"
+  },
+  {
+   "n": 16,
+   "title": "Class 5 Arabic Notes — ادغام، اقلاب اور سورہ الکوثر",
+   "labels": [
+    "Class 5",
+    "Arabic",
+    "StudyHive"
+   ],
+   "permalink": "class-5-arabic-notes",
+   "search_description": "Class 5 Arabic notes: idgham iqlab ka taaruf, Surah Al-Kausar tarjumay ke saath aur duayein.",
+   "body_file": "class-5-arabic-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: Arabic hurf aur masjid, text Class 5 Arabic"
+  },
+  {
+   "n": 17,
+   "title": "Class 5 Maths Notes — Fractions, Decimals aur Geometry",
+   "labels": [
+    "Class 5",
+    "Maths",
+    "StudyHive"
+   ],
+   "permalink": "class-5-maths-notes",
+   "search_description": "Class 5 Maths notes: fractions jama tafreeq, decimals ki pehchan aur geometry ke angles.",
+   "body_file": "class-5-maths-notes.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi) — Teal/amber header: fractions aur angles, text Class 5 Maths"
+  }
+ ]
+}

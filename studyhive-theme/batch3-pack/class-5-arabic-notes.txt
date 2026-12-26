@@ -1,0 +1,41 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#14B8A6 60%,#FDE68A);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🕋</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 5 Arabic Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 5 · Arabic · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="ar" style="font-family:'Noto Naskh Arabic',serif;line-height:2;font-size:18px;text-align:right;">
+<p>Class 5 Arabic mein khush aamdeed! Ab hum noon sakin ke baqi qawaid — idgham aur iqlab — ka taaruf haasil karein ge aur Surah Al-Kausar parhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Idgham: noon ko aglay harf mein mila dena</li>
+<li>Iqlab: noon ko meem se badalna</li>
+<li>Surah Al-Kausar tarjumay ke saath</li>
+<li>Masnoon duayein</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Idgham</h3>
+<p>Noon sakin ya tanween ke baad ي، ر، م، ل، و، ن mein se koi harf aaye to noon ko us harf mein mila kar parhte hain. In hurf ko "yarmaloon" kehte hain. Misaal: مَنْ يَّقُولُ</p>
+<h3 style="color:#0F766E">Iqlab</h3>
+<p>Noon sakin ke baad ب aaye to noon ko meem se badal kar ghunna ke saath parhte hain. Misaal: مِنْ بَعْدِ — "mim ba'di" parha jata hai.</p>
+<h3 style="color:#0F766E">Surah Al-Kausar</h3>
+<p>إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ ۞ فَصَلِّ لِرَبِّكَ وَانْحَرْ ۞ إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ</p><p>Tarjuma: Beshak hum ne aap ko Kausar ata farmayi. Pas aap apne Rab ke liye namaz parhein aur qurbani karein. Beshak aap ka dushman hi be-naam-o-nishan hai.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Idgham ki do misaalein ustaad ke saath dohrayein.</li>
+<li>Iqlab ki misaal parhein: مِنْ بَعْدِ۔</li>
+<li>Surah Al-Kausar yaad kar ke sunayein.</li>
+<li>Yarmaloon ke hurf yaad karein.</li>
+<li>Roz paanch minute tilawat karein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Idgham ke hurf kon se hain?</strong><br />Ans: ي، ر، م، ل، و، ن — yarmaloon.</p>
+<p><strong>Q2: Iqlab kab hota hai?</strong><br />Ans: Noon sakin ke baad ب aane par.</p>
+<p><strong>Q3: Surah Al-Kausar mein kis cheez ka zikr hai?</strong><br />Ans: Allah ki ata ki hui Kausar ka.</p>
+<p><strong>Q4: Iqlab mein noon kis se badalta hai?</strong><br />Ans: Meem se.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Tajweed ke qawaid mashq se pakke hote hain. Bachay ki tilawat sun kar narmi se durust karein.</p>
+
+<p><em>Is post ki PDF jald aa rahi hai.</em></p>
+</div>

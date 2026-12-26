@@ -1,0 +1,45 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#14B8A6 60%,#FDE68A);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🕋</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 4 Arabic Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 4 · Arabic · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="ar" style="font-family:'Noto Naskh Arabic',serif;line-height:2;font-size:18px;text-align:right;">
+<p>Class 4 Arabic mein khush aamdeed! Ab hum noon sakin ke bunyadi qawaid ka taaruf haasil karein ge aur Surah Al-Fil tarjumay ke saath parhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Noon sakin aur tanween ki pehchan</li>
+<li>Izhar aur ikhfa ka taaruf</li>
+<li>Surah Al-Fil tarjumay ke saath</li>
+<li>Masnoon duayein</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Noon Sakin</h3>
+<p>Jis noon par sukoon ho use noon sakin kehte hain: نْ. Tanween bhi noon sakin ki awaz deti hai: ً ٍ ٌ.</p>
+<h3 style="color:#0F766E">Izhar aur Ikhfa</h3>
+<ul>
+<li><strong>Izhar</strong> — noon sakin ke baad halaq ke hurf (ء ہ ع ح غ خ) aayein to noon saaf parha jata hai: مِنْ عِلْمٍ</li>
+<li><strong>Ikhfa</strong> — baqi aksar hurf par noon ko chhupa kar ghunna ke saath parhte hain: مِنْ قَبْلُ</li>
+<li>Ye qawaid ustaad ki awaz sun kar mashq se aate hain.</li>
+</ul>
+<h3 style="color:#0F766E">Surah Al-Fil</h3>
+<p>أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ ۞ أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ ۞ وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ</p><p>Tarjuma: Kya tum ne nahi dekha ke tumhare Rab ne haathi walon ke saath kya kiya? Kya us ne un ki chaal ko nakam nahi kar diya? Aur un par jhund ke jhund parinday bheje.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Noon sakin walay paanch alfaz parhein.</li>
+<li>Izhar ki do misaalein ustaad ke saath dohrayein.</li>
+<li>Surah Al-Fil yaad kar ke sunayein.</li>
+<li>Khana khane ke baad ki dua dohrayein.</li>
+<li>Tanween walay paanch alfaz likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Noon sakin kise kehte hain?</strong><br />Ans: Jis noon par sukoon ho.</p>
+<p><strong>Q2: Izhar kab hota hai?</strong><br />Ans: Noon sakin ke baad halaq ke hurf aane par.</p>
+<p><strong>Q3: Surah Al-Fil mein kis ka zikr hai?</strong><br />Ans: Haathi walon (Abraha ke lashkar) ka.</p>
+<p><strong>Q4: Ikhfa mein noon kaise parha jata hai?</strong><br />Ans: Chhupa kar ghunna ke saath.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Tajweed ke qawaid sun kar aur dohraye baghair nahi aate. Roz ustaad ya qari ke saath thori mashq karwayein.</p>
+
+<p><em>Is post ki PDF jald aa rahi hai.</em></p>
+</div>

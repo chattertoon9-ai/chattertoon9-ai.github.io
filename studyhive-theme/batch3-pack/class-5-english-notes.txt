@@ -1,0 +1,51 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#14B8A6 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">📚</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 5 English Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 5 · English · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 5 English! Ab hum teenon tenses — present, past aur future — seekhein ge aur ek mukammal paragraph likhna mashq karein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Present, past aur future tense</li>
+<li>Verb ki forms: go, went, gone</li>
+<li>Paragraph likhne ki tartib</li>
+<li>Comprehension: parh kar jawab dena</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Teen Tenses</h3>
+<ul>
+<li><strong>Present:</strong> I play cricket every day.</li>
+<li><strong>Past:</strong> I played cricket yesterday.</li>
+<li><strong>Future:</strong> I will play cricket tomorrow.</li>
+</ul>
+<h3 style="color:#0F766E">Verb Forms</h3>
+<ul>
+<li>go — went — gone</li>
+<li>eat — ate — eaten</li>
+<li>write — wrote — written</li>
+<li>see — saw — seen</li>
+<li>play — played — played</li>
+</ul>
+<h3 style="color:#0F766E">Paragraph Writing</h3>
+<p>Paragraph ek topic par likhe gaye jumlon ka majmua hai. Pehla jumla topic batata hai, darmiyan walay jumlay tafseel dete hain aur aakhri jumla baat mukammal karta hai.</p><p><em>My School:</em> My school is near my home. It has big classrooms and a playground. Our teachers are kind and hardworking. I learn new things every day. I love my school.</p>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Har tense mein do do jumlay banayein.</li>
+<li>Verb forms likhein: go, eat, write, see, come.</li>
+<li>"My Best Friend" par paragraph likhein.</li>
+<li>Ek chhoti kahani parh kar teen sawalon ke jawab likhein.</li>
+<li>Kal jo kiya, us par paanch jumlay past tense mein likhein.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: Past tense kab istemal hota hai?</strong><br />Ans: Guzre hue waqt ke kaam ke liye.</p>
+<p><strong>Q2: "Go" ki past form kya hai?</strong><br />Ans: Went.</p>
+<p><strong>Q3: Future tense ki nishani kya hai?</strong><br />Ans: Will ka istemal.</p>
+<p><strong>Q4: Paragraph ka pehla jumla kya batata hai?</strong><br />Ans: Topic batata hai.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Roz ek paragraph likhne ki aadat dalwayein. Pehle bol kar sochne dein, phir likhne dein.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>

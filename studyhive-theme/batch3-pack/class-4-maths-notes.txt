@@ -1,0 +1,53 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#2DD4BF 60%,#FACC15);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">➕</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 4 Maths Notes</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Class 4 · Maths · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="line-height:1.9;font-size:17px;">
+<p>Welcome to Class 4 Maths! Ab hum teen hindsay numbers ki jama tafreeq, 10 se 12 tak paharay aur waqt aur paison ke sawal hal karna seekhein ge.</p>
+
+<h2 style="color:#0F766E">Is Post Mein Kya Seekhenge</h2>
+<ul>
+<li>Three-digit addition aur subtraction</li>
+<li>Tables 10, 11 aur 12</li>
+<li>Waqt: ghanta, minute, ghari parhna</li>
+<li>Paisay: rupay aur paisay ke sawal</li>
+</ul>
+
+<h2 style="color:#0F766E">Main Points / Seekhne Ka Tareeqa</h2>
+<h3 style="color:#0F766E">Bari Jama aur Tafreeq</h3>
+<ul>
+<li>456 + 278 = 734</li>
+<li>689 + 154 = 843</li>
+<li>812 − 365 = 447</li>
+<li>900 − 478 = 422</li>
+<li>Hamesha ikai se shuru karein, haasil aur udhaar ka khayal rakhein.</li>
+</ul>
+<h3 style="color:#0F766E">Tables 10 se 12</h3>
+<p style="font-size:19px;line-height:2;">10 × 7 = 70, 10 × 9 = 90<br />11 × 6 = 66, 11 × 8 = 88<br />12 × 5 = 60, 12 × 9 = 108</p><p>10 ka pahara asaan hai — number ke aakhir mein zero laga dein.</p>
+<h3 style="color:#0F766E">Waqt</h3>
+<p>1 ghanta = 60 minute, 1 din = 24 ghantay. Ghari ki chhoti sui ghanta aur bari sui minute batati hai. 3 baj kar 30 minute ko saarhay teen kehte hain.</p>
+<h3 style="color:#0F766E">Paisay</h3>
+<ul>
+<li>1 rupaya = 100 paisay</li>
+<li>50 rupay + 35 rupay = 85 rupay</li>
+<li>100 rupay mein se 67 rupay ki cheez li, baqi 33 rupay bache.</li>
+</ul>
+
+
+<h2 style="color:#0F766E">Practice Activity</h2>
+<ol>
+<li>Hal karein: 578 + 296, 741 − 385, 12 × 7, 11 × 9.</li>
+<li>Ghari par 4:30 aur 7:15 bana kar dikhayein.</li>
+<li>Ek kitaab 145 rupay ki hai, 200 rupay diye, kitne wapas milein ge?</li>
+<li>Table 12 bol kar sunayein.</li>
+<li>Apne din ka waqt likhein: uthna, school, khel, sona.</li>
+</ol>
+
+<h2 style="color:#0F766E">Sawal Jawab</h2>
+<p><strong>Q1: 635 + 287 = ?</strong><br />Ans: 922.</p>
+<p><strong>Q2: 12 × 8 = ?</strong><br />Ans: 96.</p>
+<p><strong>Q3: Ek ghantay mein kitne minute hote hain?</strong><br />Ans: 60 minute.</p>
+<p><strong>Q4: 500 − 268 = ?</strong><br />Ans: 232.</p>
+
+<h2 style="color:#0F766E">Parents Ke Liye Note</h2>
+<p>Dukaan ke hisaab aur ghari dekhne ki mashq ghar par karwayein. Asal zindagi ke sawal maths ko asaan banate hain.</p>
+
+<p><em>PDF of this post is coming soon.</em></p>
+</div>
