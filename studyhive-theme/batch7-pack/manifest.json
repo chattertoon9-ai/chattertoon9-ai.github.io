@@ -1,0 +1,123 @@
+{
+ "batch": 7,
+ "blog": "studyhive9.blogspot.com",
+ "note": "Class 9 Urdu Ch18-30 (13 posts). Ch12 HELD title conflict. Verified list STBB index. Dedupe live 27 Dec: Ch18-30 live nahi. Publish se pehle dedupe feed check lazmi.",
+ "posts": [{
+  "n": 1,
+  "chapter": 18,
+  "title": "جماعت نہم اردو باب 18: برسات کا تماشا — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 18", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-18-barsaat-ka-tamasha",
+  "search_description": "Class 9 Urdu Chapter 18 Barsaat Ka Tamasha notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-18-barsaat-ka-tamasha.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 2,
+  "chapter": 19,
+  "title": "جماعت نہم اردو باب 19: دنیائے اسلام — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 19", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-19-duniya-e-islam",
+  "search_description": "Class 9 Urdu Chapter 19 Duniya E Islam notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-19-duniya-e-islam.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 3,
+  "chapter": 20,
+  "title": "جماعت نہم اردو باب 20: راہِ شہادت — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 20", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-20-rah-e-shahadat",
+  "search_description": "Class 9 Urdu Chapter 20 Rah E Shahadat notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-20-rah-e-shahadat.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 4,
+  "chapter": 21,
+  "title": "جماعت نہم اردو باب 21: گرمی کی شدت — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 21", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-21-garmi-ki-shidat",
+  "search_description": "Class 9 Urdu Chapter 21 Garmi Ki Shidat notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-21-garmi-ki-shidat.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 5,
+  "chapter": 22,
+  "title": "جماعت نہم اردو باب 22: جیوے جیوے پاکستان — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 22", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-22-jeeway-pakistan",
+  "search_description": "Class 9 Urdu Chapter 22 Jeeway Pakistan notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-22-jeeway-pakistan.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 6,
+  "chapter": 23,
+  "title": "جماعت نہم اردو باب 23: کرکٹ — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 23", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-23-cricket",
+  "search_description": "Class 9 Urdu Chapter 23 Cricket notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-23-cricket.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 7,
+  "chapter": 24,
+  "title": "جماعت نہم اردو باب 24: میر تقی میر — غزل — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 24", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-24-mir-taqi-mir-ghazal",
+  "search_description": "Class 9 Urdu Chapter 24 Mir Taqi Mir Ghazal notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-24-mir-taqi-mir-ghazal.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 8,
+  "chapter": 25,
+  "title": "جماعت نہم اردو باب 25: خواجہ حیدر علی آتش — غزل — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 25", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-25-aatish-ghazal",
+  "search_description": "Class 9 Urdu Chapter 25 Aatish Ghazal notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-25-aatish-ghazal.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 9,
+  "chapter": 26,
+  "title": "جماعت نہم اردو باب 26: مرزا غالب — غزل — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 26", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-26-ghalib-ghazal",
+  "search_description": "Class 9 Urdu Chapter 26 Ghalib Ghazal notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-26-ghalib-ghazal.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 10,
+  "chapter": 27,
+  "title": "جماعت نہم اردو باب 27: بہادر شاہ ظفر — غزل — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 27", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-27-zafar-ghazal",
+  "search_description": "Class 9 Urdu Chapter 27 Zafar Ghazal notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-27-zafar-ghazal.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 11,
+  "chapter": 28,
+  "title": "جماعت نہم اردو باب 28: حسرت موہانی — غزل — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 28", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-28-hasrat-ghazal",
+  "search_description": "Class 9 Urdu Chapter 28 Hasrat Ghazal notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-28-hasrat-ghazal.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 12,
+  "chapter": 29,
+  "title": "جماعت نہم اردو باب 29: جگر مراد آبادی — غزل — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 29", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-29-jigar-ghazal",
+  "search_description": "Class 9 Urdu Chapter 29 Jigar Ghazal notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-29-jigar-ghazal.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 13,
+  "chapter": 30,
+  "title": "جماعت نہم اردو باب 30: ادا جعفری — غزل — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 30", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-30-ada-jaffari-ghazal",
+  "search_description": "Class 9 Urdu Chapter 30 Ada Jaffari Ghazal notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-30-ada-jaffari-ghazal.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }]
+}
