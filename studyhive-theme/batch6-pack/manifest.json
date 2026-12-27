@@ -1,0 +1,141 @@
+{
+ "batch": 6,
+ "blog": "studyhive9.blogspot.com",
+ "note": "Class 9 Urdu Ch2-11,13-17 (15 posts). Ch1 live, Ch12 HELD title conflict (Tanz-o-Mazah vs Ohh Nahi). Verified list: STBB index (ilmkidunya Sindh 30 lessons + Play app + text-books.pages.dev). Labels live Ch1 post jaisay. Publish se pehle dedupe feed check lazmi.",
+ "posts": [{
+  "n": 1,
+  "chapter": 2,
+  "title": "جماعت نہم اردو باب 2: امید کی خوشی — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 2", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-2-umeed-ki-khushi",
+  "search_description": "Class 9 Urdu Chapter 2 Umeed Ki Khushi notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-2-umeed-ki-khushi.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 2,
+  "chapter": 3,
+  "title": "جماعت نہم اردو باب 3: قومی ہمدردی — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 3", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-3-qaumi-hamdardi",
+  "search_description": "Class 9 Urdu Chapter 3 Qaumi Hamdardi notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-3-qaumi-hamdardi.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 3,
+  "chapter": 4,
+  "title": "جماعت نہم اردو باب 4: رشتہ ناطہ — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 4", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-4-rishta-naata",
+  "search_description": "Class 9 Urdu Chapter 4 Rishta Naata notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-4-rishta-naata.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 4,
+  "chapter": 5,
+  "title": "جماعت نہم اردو باب 5: نظریۂ پاکستان — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 5", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-5-nazriya-e-pakistan",
+  "search_description": "Class 9 Urdu Chapter 5 Nazriya E Pakistan notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-5-nazriya-e-pakistan.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 5,
+  "chapter": 6,
+  "title": "جماعت نہم اردو باب 6: اصغری نے لڑکیوں کا مکتب بٹھایا — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 6", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-6-asghari",
+  "search_description": "Class 9 Urdu Chapter 6 Asghari notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-6-asghari.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 6,
+  "chapter": 7,
+  "title": "جماعت نہم اردو باب 7: بوڑھی کاکی — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 7", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-7-boorhi-kaaki",
+  "search_description": "Class 9 Urdu Chapter 7 Boorhi Kaaki notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-7-boorhi-kaaki.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 7,
+  "chapter": 8,
+  "title": "جماعت نہم اردو باب 8: سیانا بادشاہ — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 8", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-8-seyana-badshah",
+  "search_description": "Class 9 Urdu Chapter 8 Seyana Badshah notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-8-seyana-badshah.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 8,
+  "chapter": 9,
+  "title": "جماعت نہم اردو باب 9: شہید — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 9", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-9-shaheed",
+  "search_description": "Class 9 Urdu Chapter 9 Shaheed notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-9-shaheed.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 9,
+  "chapter": 10,
+  "title": "جماعت نہم اردو باب 10: نام دیو مالی — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 10", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-10-naam-dev-mali",
+  "search_description": "Class 9 Urdu Chapter 10 Naam Dev Mali notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-10-naam-dev-mali.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 10,
+  "chapter": 11,
+  "title": "جماعت نہم اردو باب 11: ڈسٹرکٹ بورڈ کی ڈسپنسری — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 11", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-11-district-board",
+  "search_description": "Class 9 Urdu Chapter 11 District Board notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-11-district-board.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 11,
+  "chapter": 13,
+  "title": "جماعت نہم اردو باب 13: کچھ ورق تاریخ سے — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 13", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-13-kuch-warq",
+  "search_description": "Class 9 Urdu Chapter 13 Kuch Warq notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-13-kuch-warq.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 12,
+  "chapter": 14,
+  "title": "جماعت نہم اردو باب 14: گوپال تفتہ — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 14", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-14-gopal-tafta",
+  "search_description": "Class 9 Urdu Chapter 14 Gopal Tafta notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-14-gopal-tafta.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 13,
+  "chapter": 15,
+  "title": "جماعت نہم اردو باب 15: مہدی مجروح — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 15", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-15-mehdi-majrooh",
+  "search_description": "Class 9 Urdu Chapter 15 Mehdi Majrooh notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-15-mehdi-majrooh.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 14,
+  "chapter": 16,
+  "title": "جماعت نہم اردو باب 16: حمد — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 16", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-16-hamd",
+  "search_description": "Class 9 Urdu Chapter 16 Hamd notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-16-hamd.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }, {
+  "n": 15,
+  "chapter": 17,
+  "title": "جماعت نہم اردو باب 17: نعت — سندھ بورڈ نوٹس",
+  "labels": ["Chapter 17", "Class 9", "StudyHive", "Urdu"],
+  "permalink": "class-9-urdu-ch-17-naat",
+  "search_description": "Class 9 Urdu Chapter 17 Naat notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+  "body_file": "class-9-urdu-ch-17-naat.html",
+  "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+ }]
+}
