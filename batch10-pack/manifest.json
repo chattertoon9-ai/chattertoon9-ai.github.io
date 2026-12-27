@@ -1,0 +1,247 @@
+{
+ "batch": 10,
+ "blog": "studyhive9.blogspot.com",
+ "note": "Class 11 Urdu Ch9-19,21-24 (15) Gulzar-e-Urdu book order. Dedupe live 27 Dec feed: Class 11 Urdu Ch1-8 live (Batch 9) + Hamd live (book Ch20, blog Chapter 1) — Ch20 is liye skip/held duplicate, us ki jagah Ch24 shamil taake 15 mukammal hon. HELD: Ch20 Hamd pehle se live. Publish se pehle dedupe feed check lazmi.",
+ "posts": [
+  {
+   "n": 1,
+   "chapter": 9,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 9: آبِ حیات — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 9",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-9-aab-e-hayat",
+   "search_description": "Class 11 Urdu Chapter 9 Aab E Hayat notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-9-aab-e-hayat.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 2,
+   "chapter": 10,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 10: میدانِ جنگ — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 10",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-10-maidan-e-jang",
+   "search_description": "Class 11 Urdu Chapter 10 Maidan E Jang notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-10-maidan-e-jang.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 3,
+   "chapter": 11,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 11: بیگم کی بلی — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 11",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-11-begum-ki-billi",
+   "search_description": "Class 11 Urdu Chapter 11 Begum Ki Billi notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-11-begum-ki-billi.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 4,
+   "chapter": 12,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 12: تھر کی نادیا کمانچی — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 12",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-12-thar-ki-nadia",
+   "search_description": "Class 11 Urdu Chapter 12 Thar Ki Nadia notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-12-thar-ki-nadia.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 5,
+   "chapter": 13,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 13: ملکہ بلقیس کا محل — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 13",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-13-malka-bilqis",
+   "search_description": "Class 11 Urdu Chapter 13 Malka Bilqis notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-13-malka-bilqis.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 6,
+   "chapter": 14,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 14: خواہ مخواہ کی لڑائی — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 14",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-14-khwah-larai",
+   "search_description": "Class 11 Urdu Chapter 14 Khwah Larai notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-14-khwah-larai.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 7,
+   "chapter": 15,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 15: مجبوریاں — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 15",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-15-majbooriyan",
+   "search_description": "Class 11 Urdu Chapter 15 Majbooriyan notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-15-majbooriyan.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 8,
+   "chapter": 16,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 16: ایک انار سو بیمار — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 16",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-16-ek-anaar",
+   "search_description": "Class 11 Urdu Chapter 16 Ek Anaar notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-16-ek-anaar.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 9,
+   "chapter": 17,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 17: خط بنام میر مہدی مجروح — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 17",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-17-khat-majrooh",
+   "search_description": "Class 11 Urdu Chapter 17 Khat Majrooh notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-17-khat-majrooh.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 10,
+   "chapter": 18,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 18: خط خان محمد نیاز الدین — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 18",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-18-khat-niazuddin",
+   "search_description": "Class 11 Urdu Chapter 18 Khat Niazuddin notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-18-khat-niazuddin.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 11,
+   "chapter": 19,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 19: خط بنام صادق جاوید — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 19",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-19-khat-sadiq-javed",
+   "search_description": "Class 11 Urdu Chapter 19 Khat Sadiq Javed notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-19-khat-sadiq-javed.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 12,
+   "chapter": 21,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 21: نعت — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 21",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-21-naat-iqbal-azeem",
+   "search_description": "Class 11 Urdu Chapter 21 Naat Iqbal Azeem notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-21-naat-iqbal-azeem.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 13,
+   "chapter": 22,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 22: ربے نام اللہ کا — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 22",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-22-rabbe-naam-allah",
+   "search_description": "Class 11 Urdu Chapter 22 Rabbe Naam Allah notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-22-rabbe-naam-allah.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 14,
+   "chapter": 23,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 23: مثنوی (میر حسن) — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 23",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-23-masnavi-mir-hasan",
+   "search_description": "Class 11 Urdu Chapter 23 Masnavi Mir Hasan notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-23-masnavi-mir-hasan.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 15,
+   "chapter": 24,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 24: مرثیہ (میر انیس) — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 24",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-24-marsiya-mir-anis",
+   "search_description": "Class 11 Urdu Chapter 24 Marsiya Mir Anis notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-24-marsiya-mir-anis.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  }
+ ]
+}
