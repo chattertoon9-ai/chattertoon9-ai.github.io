@@ -1,0 +1,247 @@
+{
+ "batch": 9,
+ "blog": "studyhive9.blogspot.com",
+ "note": "Class 10 Urdu Ch18-24 (7) + Class 11 Urdu Ch1-8 book order Gulzar-e-Urdu (8) = 15 posts. Dedupe live 27 Dec feed: Class 10+Urdu 17 live (Ch1-17), Class 11+Urdu sirf 1 live Hamd (book Ch20, blog Chapter 1 label) — is batch mein koi duplicate nahi. HELD: Class 10 Urdu Ch25-27 weak verification. Flag: Class 11 Urdu numbering book 1-44 order use huwa, live Hamd blog numbering se alag hai — publish se pehle dedupe feed check lazmi.",
+ "posts": [
+  {
+   "n": 1,
+   "chapter": 18,
+   "class_": 10,
+   "title": "جماعت دہم اردو باب 18: جیوے جیوے پاکستان — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 18",
+    "Class 10",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-10-urdu-ch-18-jeevay-pakistan",
+   "search_description": "Class 10 Urdu Chapter 18 Jeevay Pakistan notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-10-urdu-ch-18-jeevay-pakistan.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 2,
+   "chapter": 19,
+   "class_": 10,
+   "title": "جماعت دہم اردو باب 19: اونٹ کی شادی — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 19",
+    "Class 10",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-10-urdu-ch-19-oont-ki-shadi",
+   "search_description": "Class 10 Urdu Chapter 19 Oont Ki Shadi notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-10-urdu-ch-19-oont-ki-shadi.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 3,
+   "chapter": 20,
+   "class_": 10,
+   "title": "جماعت دہم اردو باب 20: مال گودام روڈ — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 20",
+    "Class 10",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-10-urdu-ch-20-maal-godam-road",
+   "search_description": "Class 10 Urdu Chapter 20 Maal Godam Road notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-10-urdu-ch-20-maal-godam-road.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 4,
+   "chapter": 21,
+   "class_": 10,
+   "title": "جماعت دہم اردو باب 21: مصیبت بھی راحت فزا ہوگی — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 21",
+    "Class 10",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-10-urdu-ch-21-musibat-rahat",
+   "search_description": "Class 10 Urdu Chapter 21 Musibat Rahat notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-10-urdu-ch-21-musibat-rahat.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 5,
+   "chapter": 22,
+   "class_": 10,
+   "title": "جماعت دہم اردو باب 22: آدمی آدمی سے ملتا ہے — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 22",
+    "Class 10",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-10-urdu-ch-22-aadmi-aadmi-se",
+   "search_description": "Class 10 Urdu Chapter 22 Aadmi Aadmi Se notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-10-urdu-ch-22-aadmi-aadmi-se.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 6,
+   "chapter": 23,
+   "class_": 10,
+   "title": "جماعت دہم اردو باب 23: سر میں سودا بھی نہیں، دل میں تمنا بھی نہیں — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 23",
+    "Class 10",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-10-urdu-ch-23-sar-mein-sauda",
+   "search_description": "Class 10 Urdu Chapter 23 Sar Mein Sauda notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-10-urdu-ch-23-sar-mein-sauda.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 7,
+   "chapter": 24,
+   "class_": 10,
+   "title": "جماعت دہم اردو باب 24: یہ فخر تو حاصل ہے، برے ہیں کہ بھلے ہیں — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 24",
+    "Class 10",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-10-urdu-ch-24-yeh-fakhr-to",
+   "search_description": "Class 10 Urdu Chapter 24 Yeh Fakhr To notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-10-urdu-ch-24-yeh-fakhr-to.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 8,
+   "chapter": 1,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 1: قومی اتفاق — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 1",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-1-qaumi-ittifaq",
+   "search_description": "Class 11 Urdu Chapter 1 Qaumi Ittifaq notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-1-qaumi-ittifaq.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 9,
+   "chapter": 2,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 2: زبان گویا — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 2",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-2-zaban-goya",
+   "search_description": "Class 11 Urdu Chapter 2 Zaban Goya notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-2-zaban-goya.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 10,
+   "chapter": 3,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 3: فاقے میں روزہ — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 3",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-3-faqay-mein-roza",
+   "search_description": "Class 11 Urdu Chapter 3 Faqay Mein Roza notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-3-faqay-mein-roza.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 11,
+   "chapter": 4,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 4: پیٹرولیم کی کہانی — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 4",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-4-petroleum-kahani",
+   "search_description": "Class 11 Urdu Chapter 4 Petroleum Kahani notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-4-petroleum-kahani.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 12,
+   "chapter": 5,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 5: کچھ ذریعۂ تعلیم — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 5",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-5-zariya-e-taleem",
+   "search_description": "Class 11 Urdu Chapter 5 Zariya E Taleem notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-5-zariya-e-taleem.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 13,
+   "chapter": 6,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 6: سندھی شاعری کے تراجم — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 6",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-6-sindhi-tarajim",
+   "search_description": "Class 11 Urdu Chapter 6 Sindhi Tarajim notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-6-sindhi-tarajim.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 14,
+   "chapter": 7,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 7: زیور کا ڈبہ — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 7",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-7-zaiwar-ka-dabba",
+   "search_description": "Class 11 Urdu Chapter 7 Zaiwar Ka Dabba notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-7-zaiwar-ka-dabba.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 15,
+   "chapter": 8,
+   "class_": 11,
+   "title": "جماعت گیارہویں اردو باب 8: بابا نور — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 8",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-8-baba-noor",
+   "search_description": "Class 11 Urdu Chapter 8 Baba Noor notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-8-baba-noor.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  }
+ ]
+}
