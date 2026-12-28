@@ -1,0 +1,17 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#0D9488 60%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🔋</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Biology Chapter 10</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Bioenergetics · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Biology Chapter 10: Bioenergetics</strong> — Sindh Board (STBB) notes with key points, question answers and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Bioenergetics is the study of energy flow in living organisms. Photosynthesis stores light energy in glucose, and respiration releases energy as ATP, the energy currency of the cell.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>ATP is the immediate energy currency of the cell.</li><li>Photosynthesis: light reactions make ATP and NADPH; Calvin cycle fixes CO2 into sugar.</li><li>Aerobic respiration breaks glucose fully with oxygen, releasing much ATP.</li><li>Anaerobic respiration releases little energy and makes lactic acid or alcohol.</li></ul>
+<h2 style="color:#0F766E">Question Answers</h2>
+<p><strong>Q1. What is ATP?</strong><br/>Ans: Adenosine triphosphate, the molecule that stores and supplies energy for cell work.</p>
+<p><strong>Q2. Where do light reactions occur?</strong><br/>Ans: In thylakoid membranes of chloroplast; Calvin cycle occurs in stroma.</p>
+<p><strong>Q3. Difference between aerobic and anaerobic respiration?</strong><br/>Ans: Aerobic uses oxygen and releases more energy; anaerobic works without oxygen and releases less.</p>
+<p><strong>Q4. Write overall equation of photosynthesis.</strong><br/>Ans: 6CO2 + 6H2O + light energy -> C6H12O6 + 6O2.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Energy currency of cell is:</strong><br/>A) DNA<br/>B) ATP<br/>C) Glucose<br/>D) Protein</p>
+<p><strong>2. Photosynthesis occurs in:</strong><br/>A) Mitochondria<br/>B) Chloroplast<br/>C) Nucleus<br/>D) Ribosome</p>
+<p><strong>3. Anaerobic respiration in muscles produces:</strong><br/>A) Alcohol<br/>B) Lactic acid<br/>C) Oxygen<br/>D) Glucose</p>
+<p><strong>Answer Key: 1.B, 2.B, 3.B</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Biology, Chapter 10: Bioenergetics. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

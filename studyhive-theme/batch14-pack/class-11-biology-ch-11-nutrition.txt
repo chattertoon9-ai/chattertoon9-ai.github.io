@@ -1,0 +1,17 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#5EEAD4 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🥗</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Biology Chapter 11</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Nutrition · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Biology Chapter 11: Nutrition</strong> — Sindh Board (STBB) notes with key points, question answers and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Nutrition is how organisms obtain and use food. Plants make their own food, while animals take in food, digest it, absorb nutrients and egest waste.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Autotrophs make own food; heterotrophs depend on others.</li><li>Human digestive system: mouth, stomach, small intestine, large intestine.</li><li>Enzymes break large food molecules into small absorbable ones.</li><li>Villi in small intestine increase surface area for absorption.</li></ul>
+<h2 style="color:#0F766E">Question Answers</h2>
+<p><strong>Q1. What is digestion?</strong><br/>Ans: Breaking large insoluble food molecules into small soluble molecules by enzymes.</p>
+<p><strong>Q2. Role of bile?</strong><br/>Ans: Bile emulsifies fats into small droplets, helping lipase action; bile is made in liver.</p>
+<p><strong>Q3. Why are villi important?</strong><br/>Ans: They increase surface area and have blood capillaries for quick absorption of nutrients.</p>
+<p><strong>Q4. Name food groups needed in balanced diet.</strong><br/>Ans: Carbohydrates, proteins, fats, vitamins, minerals, water and fibre.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Digestion of protein starts in:</strong><br/>A) Mouth<br/>B) Stomach<br/>C) Large intestine<br/>D) Liver</p>
+<p><strong>2. Bile is produced by:</strong><br/>A) Pancreas<br/>B) Liver<br/>C) Stomach<br/>D) Kidney</p>
+<p><strong>3. Absorption mainly occurs in:</strong><br/>A) Stomach<br/>B) Small intestine<br/>C) Oesophagus<br/>D) Rectum</p>
+<p><strong>Answer Key: 1.B, 2.B, 3.B</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Biology, Chapter 11: Nutrition. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

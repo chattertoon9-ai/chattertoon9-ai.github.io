@@ -1,0 +1,17 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#115E59,#14B8A6 60%,#FDE68A);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">☕</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 12 Urdu</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">کافی · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;line-height:2;font-size:18px;text-align:right;">
+<p>جماعت 12 Urdu: <strong>کافی</strong>۔ سندھ بورڈ (STBB) کے مطابق آسان نوٹس: خلاصہ، اہم نکات، سوال جواب اور MCQs۔</p>
+<h2 style="color:#0F766E">خلاصہ</h2><p>اس سبق کا مرکزی موضوع کافی اور روزمرہ زندگی کا مشاہدہ ہے۔ مصنف/شاعر نے آسان اور پراثر انداز میں اپنے خیالات پیش کیے ہیں۔ پیغام ہے کہ روزمرہ چیزوں پر غور کر کے زندگی کے سبق سیکھیں۔ طلبہ کو چاہیے کہ اصل متن کتاب سے پڑھیں، مشکل الفاظ کے معنی یاد کریں اور مرکزی خیال اپنے الفاظ میں لکھنے کی مشق کریں۔</p>
+<h2 style="color:#0F766E">اہم نکات</h2><ul><li>سبق میں کافی کے بہانے زندگی کا مشاہدہ ہے۔</li><li>مصنف کا انداز دلچسپ اور فکر انگیز ہے۔</li><li>چھوٹی چیزوں سے بڑے سبق ملتے ہیں۔</li><li>غور و فکر کی عادت اہم ہے۔</li></ul>
+<h2 style="color:#0F766E">سوال جواب</h2>
+<p><strong>سوال 1: اس سبق کا مرکزی موضوع کیا ہے؟</strong><br/>جواب: کافی اور روزمرہ زندگی کا مشاہدہ۔</p>
+<p><strong>سوال 2: مصنف/شاعر کا انداز کیسا ہے؟</strong><br/>جواب: آسان، پراثر اور سوچ پیدا کرنے والا۔</p>
+<p><strong>سوال 3: سبق کا پیغام کیا ہے؟</strong><br/>جواب: پیغام ہے کہ روزمرہ چیزوں پر غور کر کے زندگی کے سبق سیکھیں۔</p>
+<p><strong>سوال 4: طلبہ اس سبق سے کیا سیکھیں؟</strong><br/>جواب: مرکزی خیال، مشکل الفاظ اور اپنے الفاظ میں خلاصہ لکھنا۔</p>
+<h2 style="color:#0F766E">کثیر الانتخابی سوالات (MCQs)</h2>
+<p><strong>1. اس سبق کا مرکزی موضوع کیا ہے؟</strong><br/>A) کافی اور روزمرہ زندگی کا مشاہدہ<br/>B) کھیل<br/>C) موسم<br/>D) سفر</p>
+<p><strong>2. اصل متن کہاں سے پڑھنا چاہیے؟</strong><br/>A) کتاب سے<br/>B) افواہ سے<br/>C) اشتہار سے<br/>D) کہیں سے نہیں</p>
+<p><strong>3. خلاصہ کیسے لکھنا چاہیے؟</strong><br/>A) اپنے الفاظ میں<br/>B) نقل کر کے<br/>C) بغیر پڑھے<br/>D) صرف عنوان سے</p>
+<p><strong>جواب نامہ: 1.A, 2.A, 3.A</strong></p>
+<h2 style="color:#0F766E">حوالہ</h2><p>سندھ ٹیکسٹ بک بورڈ (STBB)، جماعت بارہویں اردو، باب 5: کافی (نثر)۔ یہ نوٹس اپنے الفاظ میں خلاصہ ہیں — اصل سبق کتاب سے بھی پڑھیں۔</p>
+<p><strong>PDF جلد آ رہی ہے۔</strong></p></div>

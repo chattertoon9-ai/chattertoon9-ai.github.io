@@ -1,0 +1,17 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#2DD4BF 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🗣️</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 12 Sindhi</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">ٻولي ۽ ان جون ادبي خوبيون · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div dir="rtl" lang="sd" style="font-family:'Noto Nastaliq Urdu',serif;line-height:2;font-size:18px;text-align:right;">
+<p>ڪلاس 12 سنڌي: <strong>ٻولي ۽ ان جون ادبي خوبيون</strong>. سنڌ بورڊ (STBB) موجب آسان نوٽس: خلاصو، اهم نڪتا، سوال جواب ۽ MCQs.</p>
+<h2 style="color:#0F766E">خلاصو</h2><p>هن سبق جو مرڪزي موضوع ٻوليءَ جون ادبي خوبيون آهي. ليکڪ آسان ۽ اثرائتي انداز ۾ پنهنجا خيال پيش ڪيا آهن. پيغام آهي ته پنهنجي ٻوليءَ سان محبت ڪريو ۽ ان کي سهڻي نموني استعمال ڪريو. شاگردن کي گهرجي ته اصل متن ڪتاب مان پڙهن، ڏکيا لفظ ياد ڪن ۽ مرڪزي خيال پنهنجن لفظن ۾ لکڻ جي مشق ڪن.</p>
+<h2 style="color:#0F766E">اهم نڪتا</h2><ul><li>ٻولي انسان جي سڃاڻپ ۽ اظهار جو ذريعو آهي.</li><li>ادبي ٻولي عام ٻوليءَ کان وڌيڪ سهڻي ۽ اثرائتي هوندي آهي.</li><li>حڪيم فتح محمد سيوهاڻي ٻوليءَ جي خوبين تي روشني وڌي آهي.</li><li>سهڻي ٻولي ادب کي زنده رکي ٿي.</li></ul>
+<h2 style="color:#0F766E">سوال جواب</h2>
+<p><strong>سوال 1: هن سبق جو مرڪزي موضوع ڇا آهي؟</strong><br/>جواب: ٻوليءَ جون ادبي خوبيون.</p>
+<p><strong>سوال 2: ليکڪ جو انداز ڪهڙو آهي؟</strong><br/>جواب: آسان، اثرائتو ۽ سوچ پيدا ڪندڙ.</p>
+<p><strong>سوال 3: سبق جو پيغام ڇا آهي؟</strong><br/>جواب: پيغام آهي ته پنهنجي ٻوليءَ سان محبت ڪريو ۽ ان کي سهڻي نموني استعمال ڪريو.</p>
+<p><strong>سوال 4: شاگرد هن سبق مان ڇا سکن؟</strong><br/>جواب: مرڪزي خيال، ڏکيا لفظ ۽ پنهنجن لفظن ۾ خلاصو لکڻ.</p>
+<h2 style="color:#0F766E">گهڻ چونڊي سوال (MCQs)</h2>
+<p><strong>1. هن سبق جو مرڪزي موضوع ڇا آهي؟</strong><br/>A) ٻوليءَ جون ادبي خوبيون<br/>B) راند<br/>C) موسم<br/>D) سفر</p>
+<p><strong>2. اصل متن ڪٿان پڙهڻ گهرجي؟</strong><br/>A) ڪتاب مان<br/>B) افواهه مان<br/>C) اشتهار مان<br/>D) ڪٿان به نه</p>
+<p><strong>3. خلاصو ڪيئن لکڻ گهرجي؟</strong><br/>A) پنهنجن لفظن ۾<br/>B) نقل ڪري<br/>C) بغير پڙهڻ جي<br/>D) رڳو عنوان مان</p>
+<p><strong>جواب نامو: 1.A, 2.A, 3.A</strong></p>
+<h2 style="color:#0F766E">حوالو</h2><p>سندھ ٹیکسٹ بک بورڈ (STBB)، ڪلاس ٻارهون سنڌي، باب 1: ٻولي ۽ ان جون ادبي خوبيون — حڪيم فتح محمد سيوهاڻي۔ یہ نوٹس اپنے الفاظ میں خلاصہ ہیں — اصل سبق کتاب سے بھی پڑھیں۔</p>
+<p><strong>PDF جلد اچي رهي آهي.</strong></p></div>

@@ -1,0 +1,17 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#164E63,#0E7490 60%,#FACC15);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🫁</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Biology Chapter 12</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Gaseous Exchange · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Biology Chapter 12: Gaseous Exchange</strong> — Sindh Board (STBB) notes with key points, question answers and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Gaseous exchange is taking in oxygen and removing carbon dioxide. In humans it happens in alveoli of lungs; in plants through stomata; in fish through gills.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Alveoli give large, moist, thin surface for diffusion of gases.</li><li>Oxygen diffuses into blood; carbon dioxide diffuses out.</li><li>Breathing: diaphragm and ribs change chest volume.</li><li>Stomata in leaves exchange gases for photosynthesis and respiration.</li></ul>
+<h2 style="color:#0F766E">Question Answers</h2>
+<p><strong>Q1. Why are alveoli suited for gas exchange?</strong><br/>Ans: Thin walls, moist surface, rich blood supply and huge surface area.</p>
+<p><strong>Q2. What happens during inhalation?</strong><br/>Ans: Diaphragm contracts and moves down, ribs move up and out, air enters lungs.</p>
+<p><strong>Q3. How do fish exchange gases?</strong><br/>Ans: Water passes over gills; oxygen diffuses into blood capillaries of gill filaments.</p>
+<p><strong>Q4. Name respiratory pigment in human blood.</strong><br/>Ans: Haemoglobin in red blood cells carries oxygen.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Gas exchange in humans occurs in:</strong><br/>A) Bronchi<br/>B) Alveoli<br/>C) Trachea<br/>D) Diaphragm</p>
+<p><strong>2. Oxygen is carried by:</strong><br/>A) Plasma only<br/>B) Haemoglobin<br/>C) Platelets<br/>D) White cells</p>
+<p><strong>3. Stomata are found mainly on:</strong><br/>A) Roots<br/>B) Leaves<br/>C) Flowers<br/>D) Stem bark</p>
+<p><strong>Answer Key: 1.B, 2.B, 3.B</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Biology, Chapter 12: Gaseous Exchange. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>
