@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#2DD4BF 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🎯</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Physics Chapter 4</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Motion in Two Dimensions · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Physics Chapter 4: Motion in Two Dimensions</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Projectile motion combines horizontal motion at constant velocity with vertical motion under gravity. The two motions are independent and together make a parabolic path.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Horizontal velocity of a projectile stays constant (air ignored).</li><li>Vertical motion has acceleration g downward.</li><li>Range is maximum at launch angle 45°.</li><li>Time of flight depends only on vertical component of velocity.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>Range R = u² sin2θ / g</strong></li><li><strong>Maximum height H = u² sin²θ / (2g)</strong></li><li><strong>Time of flight T = 2u sinθ / g</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> A ball is thrown at 20 m/s at 30° to the horizontal. Find its range (g = 10 m/s²).<br/><strong>FORMULA:</strong> R = u² sin2θ / g.<br/><strong>SOLUTION:</strong> R = 400 × sin60° / 10 = 40 × 0.866 ≈ 34.6 m.<br/><strong>ANSWER:</strong> Range ≈ 34.6 m.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Path of a projectile is:</strong><br/>A) Straight line<br/>B) Circle<br/>C) Parabola<br/>D) Ellipse</p>
+<p><strong>2. Range is maximum at angle:</strong><br/>A) 30°<br/>B) 45°<br/>C) 60°<br/>D) 90°</p>
+<p><strong>3. At the highest point, vertical velocity is:</strong><br/>A) Maximum<br/>B) Equal to u<br/>C) Zero<br/>D) Equal to g</p>
+<p><strong>Answer Key: 1.C, 2.B, 3.C</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Physics, Chapter 4: Motion in Two Dimensions. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#5EEAD4 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🧪</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Chemistry Chapter 13</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Introduction to Organic Chemistry · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Chemistry Chapter 13: Introduction to Organic Chemistry</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Organic chemistry is the chemistry of carbon compounds. Carbon forms four covalent bonds, long chains and rings, giving millions of compounds grouped into homologous series with functional groups.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Catenation: carbon atoms join to form chains and rings.</li><li>Homologous series members differ by CH₂ and share general formula.</li><li>Functional group decides chemical properties of a family.</li><li>Isomers have same molecular formula but different structures.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>Alkanes: CₙH₂ₙ₊₂</strong></li><li><strong>Alkenes: CₙH₂ₙ</strong></li><li><strong>Alkynes: CₙH₂ₙ₋₂</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> Write molecular formula of alkane with 5 carbon atoms.<br/><strong>FORMULA:</strong> Alkanes: CₙH₂ₙ₊₂, n = 5.<br/><strong>SOLUTION:</strong> H = 2 × 5 + 2 = 12, so formula is C₅H₁₂ (pentane).<br/><strong>ANSWER:</strong> C₅H₁₂.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Valency of carbon is:</strong><br/>A) 2<br/>B) 3<br/>C) 4<br/>D) 5</p>
+<p><strong>2. Members of homologous series differ by:</strong><br/>A) CH<br/>B) CH₂<br/>C) CH₃<br/>D) C₂H₄</p>
+<p><strong>3. Functional group of alcohols is:</strong><br/>A) —COOH<br/>B) —OH<br/>C) —CHO<br/>D) —NH₂</p>
+<p><strong>Answer Key: 1.C, 2.B, 3.B</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Chemistry, Chapter 13: Introduction to Organic Chemistry. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

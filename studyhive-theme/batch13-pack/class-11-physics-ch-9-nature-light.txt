@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#14B8A6 60%,#FACC15);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">💡</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Physics Chapter 9</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Nature of Light · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Physics Chapter 9: Nature of Light</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Light behaves both as a wave and as particles (photons). This chapter covers reflection, refraction, total internal reflection and interference and diffraction ideas.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Speed of light in vacuum c = 3 × 10⁸ m/s.</li><li>Refractive index n = c/v in medium.</li><li>Total internal reflection occurs going from denser to rarer medium beyond critical angle.</li><li>Interference and diffraction prove wave nature of light.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>n = c / v</strong></li><li><strong>n₁ sinθ₁ = n₂ sinθ₂ (Snell law)</strong></li><li><strong>sin C = 1/n (critical angle)</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> Speed of light in glass is 2 × 10⁸ m/s. Find refractive index of glass.<br/><strong>FORMULA:</strong> n = c/v.<br/><strong>SOLUTION:</strong> n = 3×10⁸ / 2×10⁸ = 1.5.<br/><strong>ANSWER:</strong> n = 1.5.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Speed of light in vacuum is:</strong><br/>A) 3×10⁶ m/s<br/>B) 3×10⁸ m/s<br/>C) 332 m/s<br/>D) 9.8 m/s</p>
+<p><strong>2. Optical fibre works on:</strong><br/>A) Refraction only<br/>B) Total internal reflection<br/>C) Diffraction<br/>D) Polarisation only</p>
+<p><strong>3. Refractive index has unit:</strong><br/>A) m/s<br/>B) Metre<br/>C) No unit<br/>D) Hertz</p>
+<p><strong>Answer Key: 1.B, 2.B, 3.C</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Physics, Chapter 9: Nature of Light. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

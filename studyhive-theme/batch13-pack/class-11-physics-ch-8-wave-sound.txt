@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#164E63,#0E7490 60%,#FACC15);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🔊</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Physics Chapter 8</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Wave Motion and Sound · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Physics Chapter 8: Wave Motion and Sound</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Waves transfer energy without transferring matter. Sound is a longitudinal wave that needs a medium, and its speed, pitch and loudness depend on frequency and amplitude.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Transverse waves: vibration perpendicular to travel. Longitudinal: parallel.</li><li>Wave speed v = fλ.</li><li>Pitch depends on frequency; loudness on amplitude.</li><li>Echo is reflection of sound; minimum distance for echo is about 17 m.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>v = fλ</strong></li><li><strong>T = 1/f</strong></li><li><strong>Speed of sound in air ≈ 332 m/s at 0°C</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> A sound wave has frequency 170 Hz and wavelength 2 m. Find its speed.<br/><strong>FORMULA:</strong> v = fλ.<br/><strong>SOLUTION:</strong> v = 170 × 2 = 340 m/s.<br/><strong>ANSWER:</strong> Speed = 340 m/s.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Sound cannot travel through:</strong><br/>A) Air<br/>B) Water<br/>C) Steel<br/>D) Vacuum</p>
+<p><strong>2. Unit of frequency is:</strong><br/>A) Metre<br/>B) Hertz<br/>C) Second<br/>D) Decibel</p>
+<p><strong>3. If wavelength doubles at same speed, frequency becomes:</strong><br/>A) Double<br/>B) Half<br/>C) Same<br/>D) Zero</p>
+<p><strong>Answer Key: 1.D, 2.B, 3.B</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Physics, Chapter 8: Wave Motion and Sound. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

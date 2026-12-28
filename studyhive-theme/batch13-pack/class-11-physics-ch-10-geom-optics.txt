@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#2DD4BF 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🔭</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Physics Chapter 10</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Geometrical Optics · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Physics Chapter 10: Geometrical Optics</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Geometrical optics uses rays to study mirrors and lenses: image formation, focal length, magnification and optical instruments like microscope and telescope.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Concave mirror/lens converge rays; convex diverge (mirror) — convex lens converges.</li><li>Lens formula links object distance, image distance and focal length.</li><li>Magnification m = image size / object size = v/u.</li><li>Power of lens P = 1/f (metres), unit dioptre.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>1/f = 1/v + 1/u (lens)</strong></li><li><strong>m = v/u</strong></li><li><strong>P = 1/f (dioptre)</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> A convex lens has focal length 25 cm. Find its power.<br/><strong>FORMULA:</strong> P = 1/f, f in metres = 0.25 m.<br/><strong>SOLUTION:</strong> P = 1 / 0.25 = 4 dioptres.<br/><strong>ANSWER:</strong> Power = +4 D.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Unit of lens power is:</strong><br/>A) Metre<br/>B) Dioptre<br/>C) Watt<br/>D) Hertz</p>
+<p><strong>2. Image by a plane mirror is:</strong><br/>A) Real and inverted<br/>B) Virtual and same size<br/>C) Magnified<br/>D) Diminished</p>
+<p><strong>3. Focal length of concave lens is taken as:</strong><br/>A) Positive<br/>B) Negative<br/>C) Zero<br/>D) Infinite</p>
+<p><strong>Answer Key: 1.B, 2.B, 3.B</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Physics, Chapter 10: Geometrical Optics. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

@@ -1,0 +1,17 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#115E59,#14B8A6 60%,#FDE68A);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🦁</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Biology Chapter 9</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">The Kingdom Animalia · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Biology Chapter 9: The Kingdom Animalia</strong> — Sindh Board (STBB) notes with key points, question answers and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Kingdom Animalia includes multicellular animals that cannot make their own food. Animals are classified into invertebrates (without backbone) and vertebrates (with backbone), from sponges to mammals.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Animals are eukaryotic, multicellular and heterotrophic.</li><li>Invertebrates: Porifera, Cnidaria, Platyhelminthes, Nematoda, Annelida, Arthropoda, Mollusca, Echinodermata.</li><li>Vertebrates: fishes, amphibians, reptiles, birds and mammals.</li><li>Mammals have hair, mammary glands and warm-blooded body.</li></ul>
+<h2 style="color:#0F766E">Question Answers</h2>
+<p><strong>Q1. What are heterotrophs?</strong><br/>Ans: Organisms that cannot make own food and depend on others for food.</p>
+<p><strong>Q2. Name two invertebrate phyla with examples.</strong><br/>Ans: Arthropoda (insects, spiders) and Mollusca (snail, octopus).</p>
+<p><strong>Q3. How are birds different from reptiles?</strong><br/>Ans: Birds have feathers and beak; most reptiles have dry scaly skin.</p>
+<p><strong>Q4. Give two characters of mammals.</strong><br/>Ans: Hair on body and mammary glands to feed young ones with milk.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Animals that have backbone are called:</strong><br/>A) Invertebrates<br/>B) Vertebrates<br/>C) Protozoa<br/>D) Fungi</p>
+<p><strong>2. Largest animal phylum is:</strong><br/>A) Mollusca<br/>B) Arthropoda<br/>C) Chordata<br/>D) Porifera</p>
+<p><strong>3. Mammals feed young ones with:</strong><br/>A) Eggs<br/>B) Milk<br/>C) Leaves<br/>D) Blood</p>
+<p><strong>Answer Key: 1.B, 2.B, 3.B</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Biology, Chapter 9: The Kingdom Animalia. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

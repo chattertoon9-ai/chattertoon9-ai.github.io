@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#115E59,#14B8A6 60%,#FDE68A);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🌡️</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Chemistry Chapter 11</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Thermochemistry · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Chemistry Chapter 11: Thermochemistry</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Thermochemistry studies heat changes in chemical reactions. Exothermic reactions release heat, endothermic reactions absorb heat, and enthalpy change measures this heat at constant pressure.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Exothermic: ΔH negative, heat released to surroundings.</li><li>Endothermic: ΔH positive, heat absorbed.</li><li>Hess law: total enthalpy change is same whatever route reaction takes.</li><li>Standard enthalpy of formation is for 1 mole from elements in standard states.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>ΔH = H(products) − H(reactants)</strong></li><li><strong>q = mcΔT</strong></li><li><strong>Hess law: ΔH(total) = sum of step ΔH values</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> How much heat is needed to raise 100 g water by 10°C? (c = 4.18 J/g°C)<br/><strong>FORMULA:</strong> q = mcΔT.<br/><strong>SOLUTION:</strong> q = 100 × 4.18 × 10 = 4180 J = 4.18 kJ.<br/><strong>ANSWER:</strong> Heat = 4.18 kJ.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. For exothermic reaction, ΔH is:</strong><br/>A) Positive<br/>B) Negative<br/>C) Zero<br/>D) Infinite</p>
+<p><strong>2. Hess law is based on conservation of:</strong><br/>A) Mass only<br/>B) Energy<br/>C) Volume<br/>D) Pressure</p>
+<p><strong>3. Unit of enthalpy change is:</strong><br/>A) Joule<br/>B) kJ/mol<br/>C) Watt<br/>D) Kelvin</p>
+<p><strong>Answer Key: 1.B, 2.B, 3.B</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Chemistry, Chapter 11: Thermochemistry. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

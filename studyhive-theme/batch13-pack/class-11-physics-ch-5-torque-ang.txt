@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#115E59,#14B8A6 60%,#FDE68A);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">⚖️</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Physics Chapter 5</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Torque, Angular Momentum and Equilibrium · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Physics Chapter 5: Torque, Angular Momentum and Equilibrium</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Torque is the turning effect of a force. Angular momentum describes rotational motion, and a body is in equilibrium when net force and net torque are both zero.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Torque τ = rF sinθ; it is maximum when force is perpendicular to r.</li><li>Clockwise and anticlockwise torques balance in rotational equilibrium.</li><li>Angular momentum L = r × p = Iω for a rigid body.</li><li>Centre of gravity is the point where whole weight appears to act.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>τ = rF sinθ</strong></li><li><strong>L = mvr (particle)</strong></li><li><strong>L = Iω</strong></li><li><strong>Equilibrium: ΣF = 0 and Στ = 0</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> A force of 20 N acts perpendicularly at 0.5 m from a pivot. Find the torque.<br/><strong>FORMULA:</strong> τ = rF sin90° = rF.<br/><strong>SOLUTION:</strong> τ = 0.5 × 20 = 10 N·m.<br/><strong>ANSWER:</strong> Torque = 10 N·m.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. SI unit of torque is:</strong><br/>A) Joule<br/>B) Newton<br/>C) N·m<br/>D) Watt</p>
+<p><strong>2. Torque is zero when force passes through:</strong><br/>A) Centre of mass<br/>B) Pivot/axis<br/>C) Edge<br/>D) Top</p>
+<p><strong>3. For equilibrium, net torque must be:</strong><br/>A) Maximum<br/>B) Zero<br/>C) Equal to weight<br/>D) Infinite</p>
+<p><strong>Answer Key: 1.C, 2.B, 3.B</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Physics, Chapter 5: Torque, Angular Momentum and Equilibrium. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

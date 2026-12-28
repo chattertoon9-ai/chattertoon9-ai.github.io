@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#164E63,#0E7490 60%,#FACC15);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">⛽</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Chemistry Chapter 14</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Chemistry of Hydrocarbons · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Chemistry Chapter 14: Chemistry of Hydrocarbons</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Hydrocarbons contain only carbon and hydrogen: alkanes (single bonds), alkenes (double bond), alkynes (triple bond) and aromatic compounds like benzene.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Alkanes are saturated; main reaction is substitution and combustion.</li><li>Alkenes and alkynes are unsaturated; they give addition reactions.</li><li>Benzene ring is aromatic and prefers substitution over addition.</li><li>Hydrocarbons are main fuels: methane, LPG, petrol and diesel.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>Alkanes CₙH₂ₙ₊₂</strong></li><li><strong>Alkenes CₙH₂ₙ</strong></li><li><strong>Alkynes CₙH₂ₙ₋₂</strong></li><li><strong>Combustion: CH₄ + 2O₂ → CO₂ + 2H₂O</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> Balance combustion of ethane C₂H₆ in oxygen.<br/><strong>FORMULA:</strong> Products are CO₂ and H₂O; balance C, then H, then O.<br/><strong>SOLUTION:</strong> 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O.<br/><strong>ANSWER:</strong> 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. General formula of alkenes is:</strong><br/>A) CₙH₂ₙ₊₂<br/>B) CₙH₂ₙ<br/>C) CₙH₂ₙ₋₂<br/>D) CₙHₙ</p>
+<p><strong>2. Benzene formula is:</strong><br/>A) C₆H₁₂<br/>B) C₆H₆<br/>C) C₅H₁₀<br/>D) C₇H₈</p>
+<p><strong>3. Alkenes mainly undergo:</strong><br/>A) Substitution<br/>B) Addition<br/>C) Elimination only<br/>D) No reaction</p>
+<p><strong>Answer Key: 1.B, 2.B, 3.B</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Chemistry, Chapter 14: Chemistry of Hydrocarbons. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

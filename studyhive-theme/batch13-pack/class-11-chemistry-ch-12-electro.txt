@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#0D9488 60%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🔋</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Chemistry Chapter 12</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Electrochemistry · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Chemistry Chapter 12: Electrochemistry</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Electrochemistry links chemical reactions with electricity: oxidation and reduction, electrochemical cells, electrolysis and standard electrode potentials.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Oxidation is loss of electrons; reduction is gain of electrons (OIL RIG).</li><li>In galvanic cell chemical energy changes to electrical energy.</li><li>In electrolysis electrical energy drives a non-spontaneous reaction.</li><li>More reactive metal displaces less reactive metal from its salt solution.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>Oxidation: loss of e⁻</strong></li><li><strong>Reduction: gain of e⁻</strong></li><li><strong>E°cell = E°cathode − E°anode</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> Zinc rod is placed in copper sulfate solution. What happens and why?<br/><strong>FORMULA:</strong> Reactivity series: Zn is more reactive than Cu, so displacement occurs.<br/><strong>SOLUTION:</strong> Zn + CuSO₄ → ZnSO₄ + Cu. Blue colour fades and copper deposits on zinc.<br/><strong>ANSWER:</strong> Zinc displaces copper; reaction is spontaneous.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Oxidation means:</strong><br/>A) Gain of electrons<br/>B) Loss of electrons<br/>C) Gain of protons<br/>D) Loss of neutrons</p>
+<p><strong>2. In electrolysis, positive ions move to:</strong><br/>A) Anode<br/>B) Cathode<br/>C) Salt bridge<br/>D) Battery</p>
+<p><strong>3. Galvanic cell converts:</strong><br/>A) Electrical to chemical<br/>B) Chemical to electrical<br/>C) Heat to light<br/>D) Light to heat</p>
+<p><strong>Answer Key: 1.B, 2.B, 3.B</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Chemistry, Chapter 12: Electrochemistry. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#14B8A6 60%,#FACC15);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🚗</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Physics Chapter 3</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Motion · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Physics Chapter 3: Motion</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Motion means change of position with time. This chapter covers distance, displacement, speed, velocity, acceleration, equations of motion and free fall under gravity.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Distance is scalar; displacement is vector (shortest path with direction).</li><li>Velocity is rate of change of displacement; acceleration is rate of change of velocity.</li><li>Uniform acceleration equations link u, v, a, S and t.</li><li>In free fall every body falls with g ≈ 9.8 m/s², mass does not matter (air ignored).</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>v = u + at</strong></li><li><strong>S = ut + ½at²</strong></li><li><strong>v² = u² + 2aS</strong></li><li><strong>S = (u+v)/2 × t</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> A car starts from rest and accelerates at 2 m/s² for 10 s. Find final velocity and distance covered.<br/><strong>FORMULA:</strong> v = u + at; S = ut + ½at², with u = 0.<br/><strong>SOLUTION:</strong> v = 0 + 2 × 10 = 20 m/s. S = 0 + ½ × 2 × 100 = 100 m.<br/><strong>ANSWER:</strong> v = 20 m/s, distance = 100 m.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. SI unit of acceleration is:</strong><br/>A) m/s<br/>B) m/s²<br/>C) m²/s<br/>D) kg m/s</p>
+<p><strong>2. Displacement can be zero when:</strong><br/>A) Body never moves<br/>B) Body returns to start<br/>C) Speed is maximum<br/>D) Acceleration is zero</p>
+<p><strong>3. A body dropped from rest falls in 2 s (g = 10 m/s²) a distance of:</strong><br/>A) 10 m<br/>B) 15 m<br/>C) 20 m<br/>D) 40 m</p>
+<p><strong>Answer Key: 1.B, 2.B, 3.C</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Physics, Chapter 3: Motion. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

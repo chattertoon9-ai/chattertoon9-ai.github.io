@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#0D9488 60%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🌍</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Physics Chapter 6</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Gravitation · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Physics Chapter 6: Gravitation</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Every mass attracts every other mass. Newton law of gravitation explains weight, orbital motion of satellites and why g changes with height and depth.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Gravitational force is always attractive and acts along the line joining masses.</li><li>g decreases with height above Earth surface.</li><li>A satellite in orbit is in continuous free fall around Earth.</li><li>Escape velocity from Earth is about 11.2 km/s.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>F = G m₁m₂ / r²</strong></li><li><strong>g = GM / R²</strong></li><li><strong>Orbital speed v = √(GM/r)</strong></li><li><strong>G = 6.67 × 10⁻¹¹ N m²/kg²</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> Find gravitational force between two 10 kg masses 1 m apart.<br/><strong>FORMULA:</strong> F = G m₁m₂ / r².<br/><strong>SOLUTION:</strong> F = 6.67×10⁻¹¹ × 10 × 10 / 1 = 6.67×10⁻⁹ N.<br/><strong>ANSWER:</strong> F = 6.67 × 10⁻⁹ N (very small).</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Value of G is:</strong><br/>A) 9.8<br/>B) 6.67×10⁻¹¹<br/>C) 3×10⁸<br/>D) 1.6×10⁻¹⁹</p>
+<p><strong>2. Weight of a body on Moon is about:</strong><br/>A) Same as Earth<br/>B) 1/6 of Earth<br/>C) 6 times Earth<br/>D) Zero</p>
+<p><strong>3. If distance between masses doubles, force becomes:</strong><br/>A) Double<br/>B) Half<br/>C) One-fourth<br/>D) Four times</p>
+<p><strong>Answer Key: 1.B, 2.B, 3.C</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Physics, Chapter 6: Gravitation. These notes are a summary in our own words — always read the book chapter as well.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>
