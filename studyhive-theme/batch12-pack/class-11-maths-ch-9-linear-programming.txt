@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#164E63,#0E7490 60%,#FACC15);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🎯</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Maths Chapter 9</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Linear Programming · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Maths Chapter 9: Linear Programming</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Linear programming finds the maximum or minimum of an objective function under linear constraints. The optimum always lies at a corner point of the feasible region.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Constraints form the feasible region.</li><li>Objective function Z = ax + by is to be maximised/minimised.</li><li>Check Z at every corner point.</li><li>Variables are usually non-negative: x ≥ 0, y ≥ 0.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>Z = ax + by</strong></li><li><strong>Optimum at a corner point of feasible region</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> Maximise Z = 3x + 2y subject to x + y ≤ 4, x ≥ 0, y ≥ 0.<br/><strong>FORMULA:</strong> Corner points: (0,0), (4,0), (0,4). Evaluate Z at each.<br/><strong>SOLUTION:</strong> Z(0,0) = 0; Z(4,0) = 12; Z(0,4) = 8. Maximum is at (4,0).<br/><strong>ANSWER:</strong> Maximum Z = 12 at x = 4, y = 0.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Feasible region is formed by:</strong><br/>A) Objective function<br/>B) Constraints<br/>C) Corner points<br/>D) Variables only</p>
+<p><strong>2. Optimum of Z occurs at:</strong><br/>A) Centre<br/>B) Any point<br/>C) Corner point<br/>D) Origin always</p>
+<p><strong>3. x ≥ 0, y ≥ 0 are called:</strong><br/>A) Objective<br/>B) Non-negativity constraints<br/>C) Equations<br/>D) Optimum</p>
+<p><strong>Answer Key: 1.B, 2.C, 3.B</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Mathematics, Chapter 9: Linear Programming. These notes are a summary in our own words — always practise from the book exercises.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

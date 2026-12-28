@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#14B8A6 60%,#FACC15);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🔢</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Maths Chapter 4</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Sequences and Series · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Maths Chapter 4: Sequences and Series</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>A sequence is an ordered list of numbers; a series is the sum of its terms. This chapter covers arithmetic and geometric sequences and their sums.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Arithmetic sequence: common difference d.</li><li>Geometric sequence: common ratio r.</li><li>Arithmetic mean and geometric mean between two numbers.</li><li>Infinite geometric series converges only when |r| &lt; 1.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>aₙ = a + (n−1)d</strong></li><li><strong>Sₙ = n/2 [2a + (n−1)d]</strong></li><li><strong>aₙ = arⁿ⁻¹</strong></li><li><strong>Sₙ = a(rⁿ−1)/(r−1), r ≠ 1</strong></li><li><strong>S∞ = a/(1−r), |r| &lt; 1</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> AP: 3, 7, 11, … Find the 10th term and sum of first 10 terms.<br/><strong>FORMULA:</strong> a = 3, d = 4; aₙ = a+(n−1)d; Sₙ = n/2[2a+(n−1)d].<br/><strong>SOLUTION:</strong> a₁₀ = 3 + 9(4) = 39. S₁₀ = 10/2 × [6 + 9(4)] = 5 × 42 = 210.<br/><strong>ANSWER:</strong> 10th term = 39, sum = 210.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Common difference of 5, 9, 13, … is:</strong><br/>A) 2<br/>B) 4<br/>C) 5<br/>D) 9</p>
+<p><strong>2. Sum to infinity of 1 + 1/2 + 1/4 + … is:</strong><br/>A) 1<br/>B) 1.5<br/>C) 2<br/>D) 4</p>
+<p><strong>3. 5th term of GP 2, 6, 18, … is:</strong><br/>A) 54<br/>B) 108<br/>C) 162<br/>D) 486</p>
+<p><strong>Answer Key: 1.B, 2.C, 3.C</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Mathematics, Chapter 4: Sequences and Series. These notes are a summary in our own words — always practise from the book exercises.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

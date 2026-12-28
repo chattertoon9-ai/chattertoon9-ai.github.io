@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#115E59,#14B8A6 60%,#FDE68A);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🎲</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Maths Chapter 6</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Permutation, Combination and Probability · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Maths Chapter 6: Permutation, Combination and Probability</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Permutation counts arrangements where order matters; combination counts selections where order does not matter. Probability measures chance of an event.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>nPr: arrange r objects from n, order matters.</li><li>nCr: choose r objects from n, order does not matter.</li><li>0 ≤ P(E) ≤ 1; P(not E) = 1 − P(E).</li><li>Independent events: P(A and B) = P(A) × P(B).</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>nPr = n!/(n−r)!</strong></li><li><strong>nCr = n!/[r!(n−r)!]</strong></li><li><strong>P(E) = favourable outcomes / total outcomes</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> From 5 students, in how many ways can a president and secretary be chosen? Also choose any 2 students.<br/><strong>FORMULA:</strong> Order matters for posts: 5P2. Order does not matter for a pair: 5C2.<br/><strong>SOLUTION:</strong> 5P2 = 5 × 4 = 20. 5C2 = 5!/(2!3!) = 10.<br/><strong>ANSWER:</strong> Posts: 20 ways. Pair: 10 ways.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. 5P2 =</strong><br/>A) 10<br/>B) 20<br/>C) 25<br/>D) 60</p>
+<p><strong>2. Probability of an ace from 52 cards:</strong><br/>A) 1/52<br/>B) 1/26<br/>C) 1/13<br/>D) 4/13</p>
+<p><strong>3. nC0 =</strong><br/>A) 0<br/>B) 1<br/>C) n<br/>D) n!</p>
+<p><strong>Answer Key: 1.B, 2.C, 3.B</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Mathematics, Chapter 6: Permutation, Combination and Probability. These notes are a summary in our own words — always practise from the book exercises.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

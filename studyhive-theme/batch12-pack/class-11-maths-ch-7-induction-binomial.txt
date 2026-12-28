@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#134E4A,#0D9488 60%,#FBBF24);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🧮</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Maths Chapter 7</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Mathematical Induction and Binomial Theorem · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Maths Chapter 7: Mathematical Induction and Binomial Theorem</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Mathematical induction proves a statement for all natural numbers. The binomial theorem expands (a + b)ⁿ without long multiplication.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Induction: prove for n = 1, assume true for n = k, prove for n = k+1.</li><li>Binomial coefficients come from Pascal triangle / nCr.</li><li>General term of (a+b)ⁿ is T(r+1) = nCr aⁿ⁻ʳbʳ.</li><li>(1+x)ⁿ expansion is used for approximations.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>(a+b)ⁿ = Σ nCr aⁿ⁻ʳ bʳ</strong></li><li><strong>T(r+1) = nCr aⁿ⁻ʳbʳ</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> Expand (1 + x)⁴ by binomial theorem.<br/><strong>FORMULA:</strong> (1+x)⁴ = 4C0 + 4C1x + 4C2x² + 4C3x³ + 4C4x⁴.<br/><strong>SOLUTION:</strong> Coefficients are 1, 4, 6, 4, 1.<br/><strong>ANSWER:</strong> (1+x)⁴ = 1 + 4x + 6x² + 4x³ + x⁴.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. First step of induction is proving for:</strong><br/>A) n = 0<br/>B) n = 1<br/>C) n = k<br/>D) n = k+1</p>
+<p><strong>2. Coefficient of x² in (1+x)⁵ is:</strong><br/>A) 5<br/>B) 10<br/>C) 15<br/>D) 20</p>
+<p><strong>3. Number of terms in (a+b)⁷ expansion:</strong><br/>A) 6<br/>B) 7<br/>C) 8<br/>D) 9</p>
+<p><strong>Answer Key: 1.B, 2.B, 3.C</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Mathematics, Chapter 7: Mathematical Induction and Binomial Theorem. These notes are a summary in our own words — always practise from the book exercises.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

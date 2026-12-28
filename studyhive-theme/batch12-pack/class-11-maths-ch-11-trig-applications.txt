@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#2DD4BF 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">🏔️</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Maths Chapter 11</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Application of Trigonometry · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Maths Chapter 11: Application of Trigonometry</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>Trigonometry solves real triangles: heights and distances with angles of elevation/depression, and any triangle with sine and cosine laws.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Angle of elevation: looking up. Angle of depression: looking down.</li><li>Sine law links sides with sines of opposite angles.</li><li>Cosine law works when two sides and included angle are known.</li><li>Area of triangle = ½ab sinC.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>a/sinA = b/sinB = c/sinC</strong></li><li><strong>c² = a² + b² − 2ab cosC</strong></li><li><strong>tanθ = height / distance</strong></li><li><strong>Area = ½ab sinC</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> A tower is 50 m away; angle of elevation of its top is 30°. Find its height.<br/><strong>FORMULA:</strong> tan30° = height/50.<br/><strong>SOLUTION:</strong> Height = 50 × tan30° = 50 × 0.577 ≈ 28.9 m.<br/><strong>ANSWER:</strong> Height ≈ 28.9 m.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Sine law is:</strong><br/>A) a/sinA = b/sinB<br/>B) a² = b² + c²<br/>C) sinA = a/b always<br/>D) Area = ab</p>
+<p><strong>2. Angle of depression is measured:</strong><br/>A) Upward<br/>B) Downward from horizontal<br/>C) From vertical<br/>D) Inside triangle only</p>
+<p><strong>3. Area with a=4, b=5, C=30° is:</strong><br/>A) 5<br/>B) 10<br/>C) 20<br/>D) 2.5</p>
+<p><strong>Answer Key: 1.A, 2.B, 3.A</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Mathematics, Chapter 11: Application of Trigonometry. These notes are a summary in our own words — always practise from the book exercises.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

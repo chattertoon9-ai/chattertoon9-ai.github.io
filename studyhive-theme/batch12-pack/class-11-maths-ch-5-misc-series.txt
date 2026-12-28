@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#2DD4BF 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">∑</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Maths Chapter 5</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Miscellaneous Series · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Maths Chapter 5: Miscellaneous Series</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>This chapter gives ready formulas for sums of natural numbers, their squares and cubes, and series whose nth term is known.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Σ notation means add terms from first to last.</li><li>Sum of first n natural numbers, squares and cubes have fixed formulas.</li><li>If nth term is given, substitute n = 1, 2, 3, … and add.</li><li>Method of differences helps for special series.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>Σn = n(n+1)/2</strong></li><li><strong>Σn² = n(n+1)(2n+1)/6</strong></li><li><strong>Σn³ = [n(n+1)/2]²</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> Find 1² + 2² + … + 10².<br/><strong>FORMULA:</strong> Σn² = n(n+1)(2n+1)/6 with n = 10.<br/><strong>SOLUTION:</strong> Sum = 10 × 11 × 21 / 6 = 2310 / 6 = 385.<br/><strong>ANSWER:</strong> Sum = 385.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. 1 + 2 + … + 20 =</strong><br/>A) 190<br/>B) 200<br/>C) 210<br/>D) 220</p>
+<p><strong>2. Σn³ for n = 4 is:</strong><br/>A) 36<br/>B) 64<br/>C) 100<br/>D) 144</p>
+<p><strong>3. Σn² formula denominator is:</strong><br/>A) 2<br/>B) 3<br/>C) 4<br/>D) 6</p>
+<p><strong>Answer Key: 1.C, 2.C, 3.D</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Mathematics, Chapter 5: Miscellaneous Series. These notes are a summary in our own words — always practise from the book exercises.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>

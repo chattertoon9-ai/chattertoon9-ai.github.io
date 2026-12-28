@@ -1,0 +1,262 @@
+{
+ "batch": 12,
+ "blog": "studyhive9.blogspot.com",
+ "note": "Class 11 Urdu Ch40-44 (5, Gulzar-e-Urdu khatam) + Class 11 Maths Ch3-12 (10 gaps) = 15. STBB index verified: Urdu 44 lessons (ainotes.pk, text-books.pages.dev, taleem360.com); Maths 12 chapters (solvedbooks.pk, students.eduive.com, adamjeecoaching). Dedupe live feed 27 Dec: Class 11 label total 69, Urdu Ch39 tak live, Ch40-44 live nahi; Maths sirf Ch1 Complex Numbers aur Ch2 Matrices live, Ch3-12 live nahi. Held koi nahi in mein. Publish se pehle dedupe feed check lazmi.",
+ "posts": [
+  {
+   "n": 1,
+   "chapter": 40,
+   "class_": 11,
+   "subject": "Urdu",
+   "title": "جماعت گیارہویں اردو باب 40: غزلِ حسرت — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 40",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-40-ghazal-hasrat",
+   "search_description": "Class 11 Urdu Chapter 40 Ghazal Hasrat notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-40-ghazal-hasrat.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 2,
+   "chapter": 41,
+   "class_": 11,
+   "subject": "Urdu",
+   "title": "جماعت گیارہویں اردو باب 41: غزلِ منیر — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 41",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-41-ghazal-munir",
+   "search_description": "Class 11 Urdu Chapter 41 Ghazal Munir notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-41-ghazal-munir.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 3,
+   "chapter": 42,
+   "class_": 11,
+   "subject": "Urdu",
+   "title": "جماعت گیارہویں اردو باب 42: غزلِ فراز — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 42",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-42-ghazal-faraz",
+   "search_description": "Class 11 Urdu Chapter 42 Ghazal Faraz notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-42-ghazal-faraz.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 4,
+   "chapter": 43,
+   "class_": 11,
+   "subject": "Urdu",
+   "title": "جماعت گیارہویں اردو باب 43: غزلِ قابل اجمیری — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 43",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-43-ghazal-qabil",
+   "search_description": "Class 11 Urdu Chapter 43 Ghazal Qabil notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-43-ghazal-qabil.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 5,
+   "chapter": 44,
+   "class_": 11,
+   "subject": "Urdu",
+   "title": "جماعت گیارہویں اردو باب 44: پیامِ لطیف — سندھ بورڈ نوٹس",
+   "labels": [
+    "Chapter 44",
+    "Class 11",
+    "StudyHive",
+    "Urdu"
+   ],
+   "permalink": "class-11-urdu-ch-44-payam-e-lateef",
+   "search_description": "Class 11 Urdu Chapter 44 Payam E Lateef notes Sindh Board: khulasa, ahem nikaat, sawal jawab aur MCQs.",
+   "body_file": "class-11-urdu-ch-44-payam-e-lateef.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 6,
+   "chapter": 3,
+   "class_": 11,
+   "subject": "Maths",
+   "title": "Class 11 Maths Chapter 3: Vectors — Sindh Board Notes",
+   "labels": [
+    "Chapter 3",
+    "Class 11",
+    "StudyHive",
+    "Maths"
+   ],
+   "permalink": "class-11-maths-ch-3-vectors",
+   "search_description": "Class 11 Maths Chapter 3 Vectors notes Sindh Board: key points, formulas, solved numerical and MCQs.",
+   "body_file": "class-11-maths-ch-3-vectors.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 7,
+   "chapter": 4,
+   "class_": 11,
+   "subject": "Maths",
+   "title": "Class 11 Maths Chapter 4: Sequences and Series — Sindh Board Notes",
+   "labels": [
+    "Chapter 4",
+    "Class 11",
+    "StudyHive",
+    "Maths"
+   ],
+   "permalink": "class-11-maths-ch-4-sequences-series",
+   "search_description": "Class 11 Maths Chapter 4 Sequences and Series notes Sindh Board: key points, formulas, solved numerical and MCQs.",
+   "body_file": "class-11-maths-ch-4-sequences-series.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 8,
+   "chapter": 5,
+   "class_": 11,
+   "subject": "Maths",
+   "title": "Class 11 Maths Chapter 5: Miscellaneous Series — Sindh Board Notes",
+   "labels": [
+    "Chapter 5",
+    "Class 11",
+    "StudyHive",
+    "Maths"
+   ],
+   "permalink": "class-11-maths-ch-5-misc-series",
+   "search_description": "Class 11 Maths Chapter 5 Miscellaneous Series notes Sindh Board: key points, formulas, solved numerical and MCQs.",
+   "body_file": "class-11-maths-ch-5-misc-series.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 9,
+   "chapter": 6,
+   "class_": 11,
+   "subject": "Maths",
+   "title": "Class 11 Maths Chapter 6: Permutation, Combination and Probability — Sindh Board Notes",
+   "labels": [
+    "Chapter 6",
+    "Class 11",
+    "StudyHive",
+    "Maths"
+   ],
+   "permalink": "class-11-maths-ch-6-perm-combination",
+   "search_description": "Class 11 Maths Chapter 6 Permutation, Combination and Probability notes Sindh Board: key points, formulas, solved numerical and MCQs.",
+   "body_file": "class-11-maths-ch-6-perm-combination.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 10,
+   "chapter": 7,
+   "class_": 11,
+   "subject": "Maths",
+   "title": "Class 11 Maths Chapter 7: Mathematical Induction and Binomial Theorem — Sindh Board Notes",
+   "labels": [
+    "Chapter 7",
+    "Class 11",
+    "StudyHive",
+    "Maths"
+   ],
+   "permalink": "class-11-maths-ch-7-induction-binomial",
+   "search_description": "Class 11 Maths Chapter 7 Mathematical Induction and Binomial Theorem notes Sindh Board: key points, formulas, solved numerical and MCQs.",
+   "body_file": "class-11-maths-ch-7-induction-binomial.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 11,
+   "chapter": 8,
+   "class_": 11,
+   "subject": "Maths",
+   "title": "Class 11 Maths Chapter 8: Functions and Graphs — Sindh Board Notes",
+   "labels": [
+    "Chapter 8",
+    "Class 11",
+    "StudyHive",
+    "Maths"
+   ],
+   "permalink": "class-11-maths-ch-8-functions-graphs",
+   "search_description": "Class 11 Maths Chapter 8 Functions and Graphs notes Sindh Board: key points, formulas, solved numerical and MCQs.",
+   "body_file": "class-11-maths-ch-8-functions-graphs.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 12,
+   "chapter": 9,
+   "class_": 11,
+   "subject": "Maths",
+   "title": "Class 11 Maths Chapter 9: Linear Programming — Sindh Board Notes",
+   "labels": [
+    "Chapter 9",
+    "Class 11",
+    "StudyHive",
+    "Maths"
+   ],
+   "permalink": "class-11-maths-ch-9-linear-programming",
+   "search_description": "Class 11 Maths Chapter 9 Linear Programming notes Sindh Board: key points, formulas, solved numerical and MCQs.",
+   "body_file": "class-11-maths-ch-9-linear-programming.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 13,
+   "chapter": 10,
+   "class_": 11,
+   "subject": "Maths",
+   "title": "Class 11 Maths Chapter 10: Trigonometric Identities of Sum and Difference of Angles — Sindh Board Notes",
+   "labels": [
+    "Chapter 10",
+    "Class 11",
+    "StudyHive",
+    "Maths"
+   ],
+   "permalink": "class-11-maths-ch-10-trig-identities",
+   "search_description": "Class 11 Maths Chapter 10 Trigonometric Identities of Sum and Difference of Angles notes Sindh Board: key points, formulas, solved numerical and MCQs.",
+   "body_file": "class-11-maths-ch-10-trig-identities.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 14,
+   "chapter": 11,
+   "class_": 11,
+   "subject": "Maths",
+   "title": "Class 11 Maths Chapter 11: Application of Trigonometry — Sindh Board Notes",
+   "labels": [
+    "Chapter 11",
+    "Class 11",
+    "StudyHive",
+    "Maths"
+   ],
+   "permalink": "class-11-maths-ch-11-trig-applications",
+   "search_description": "Class 11 Maths Chapter 11 Application of Trigonometry notes Sindh Board: key points, formulas, solved numerical and MCQs.",
+   "body_file": "class-11-maths-ch-11-trig-applications.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  },
+  {
+   "n": 15,
+   "chapter": 12,
+   "class_": 11,
+   "subject": "Maths",
+   "title": "Class 11 Maths Chapter 12: Graphs of Trigonometric and Inverse Trigonometric Functions and Solution of Trigonometric Equations — Sindh Board Notes",
+   "labels": [
+    "Chapter 12",
+    "Class 11",
+    "StudyHive",
+    "Maths"
+   ],
+   "permalink": "class-11-maths-ch-12-trig-equations",
+   "search_description": "Class 11 Maths Chapter 12 notes Sindh Board: key points, formulas, solved numerical and MCQs.",
+   "body_file": "class-11-maths-ch-12-trig-equations.html",
+   "image_plan": "CSS header banner (inline gradient div, koi external image nahi)"
+  }
+ ]
+}

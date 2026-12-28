@@ -1,0 +1,15 @@
+<!--SH9-BANNER--><div style="width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0F766E,#5EEAD4 60%,#F59E0B);border-radius:18px;padding:28px 22px;margin:0 0 20px;text-align:center;color:#fff;font-family:Arial,sans-serif"><div style="font-size:34px;line-height:1;margin-bottom:8px">📈</div><div style="font-size:28px;font-weight:800;line-height:1.25">Class 11 Maths Chapter 8</div><div style="font-size:15px;font-weight:600;opacity:.92;margin-top:6px">Functions and Graphs · StudyHive9 Notes</div></div><!--/SH9-BANNER-->
+<div style="font-family:Arial,sans-serif;line-height:1.8;font-size:17px;">
+<p><strong>Class 11 Maths Chapter 8: Functions and Graphs</strong> — Sindh Board (STBB) notes with key points, formulas, a solved numerical and MCQs.</p>
+<h2 style="color:#0F766E">Introduction</h2><p>A function gives exactly one output for each input. This chapter covers domain, range, inverse functions and graphs of common functions.</p>
+<h2 style="color:#0F766E">Key Points</h2><ul><li>Domain: allowed x-values. Range: resulting y-values.</li><li>Vertical line test checks whether a graph is a function.</li><li>Inverse function swaps x and y; graph reflects in line y = x.</li><li>Linear, quadratic, modulus and square-root graphs have fixed shapes.</li></ul>
+<h2 style="color:#0F766E">Important Formulas</h2><ul><li><strong>f(x) = mx + c (straight line)</strong></li><li><strong>f⁻¹ swaps input and output</strong></li><li><strong>Composite: (f∘g)(x) = f(g(x))</strong></li></ul>
+<h2 style="color:#0F766E">Solved Numerical</h2>
+<p><strong>GIVEN:</strong> If f(x) = 2x + 3, find f(4) and f⁻¹(x).<br/><strong>FORMULA:</strong> Substitute x = 4; for inverse, set y = 2x+3 and solve for x.<br/><strong>SOLUTION:</strong> f(4) = 8 + 3 = 11. y = 2x + 3 ⇒ x = (y−3)/2, so f⁻¹(x) = (x−3)/2.<br/><strong>ANSWER:</strong> f(4) = 11, f⁻¹(x) = (x−3)/2.</p>
+<h2 style="color:#0F766E">MCQs</h2>
+<p><strong>1. Domain of f(x) = 1/(x−2) excludes:</strong><br/>A) 0<br/>B) 1<br/>C) 2<br/>D) −2</p>
+<p><strong>2. Graph of y = |x| is shaped like:</strong><br/>A) Line<br/>B) V<br/>C) Circle<br/>D) Parabola</p>
+<p><strong>3. If f(x) = x², f(−3) =</strong><br/>A) −9<br/>B) −6<br/>C) 6<br/>D) 9</p>
+<p><strong>Answer Key: 1.C, 2.B, 3.D</strong></p>
+<h2 style="color:#0F766E">Reference</h2><p>Sindh Textbook Board (STBB), Class 11 Mathematics, Chapter 8: Functions and Graphs. These notes are a summary in our own words — always practise from the book exercises.</p>
+<p><strong>PDF jald aa rahi hai.</strong></p></div>
