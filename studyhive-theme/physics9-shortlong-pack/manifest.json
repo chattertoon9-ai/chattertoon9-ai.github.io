@@ -1,0 +1,106 @@
+{
+ "pack": "physics9-shortlong",
+ "subject": "Class 9 Physics",
+ "format": "Format A (Notes, Long, Short, MCQs, PDF, Video)",
+ "note": "Purani posts UPDATE karni hain, nayi posts nahi. Har body txt purani post ke aakhir mein insert karna hai. PDF_LINK_CHn_YAHAN ki jagah Drive link lagega. HELD: Ch5 Forces and Matter (live Ch5 post Gravitation hai, STBB Ch6) aur Ch6 Gravitation (live Ch6 post Work and Energy hai) - numbering conflict, Fayaz faisla baqi. Extra post: Ch3 Momentum and Conservation (dusri Ch3 post).",
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Physical Quantities and Measurement",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/11/sindh-board-class-9-physics-chapter-1.html",
+   "body_file": "class-9-physics-ch1-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Physics-Ch1-Short-Long-MCQs.pdf",
+   "pdf_bytes": 20151,
+   "counts": {
+    "short": 18,
+    "long": 8,
+    "mcqs": 20,
+    "numericals": 7
+   }
+  },
+  {
+   "chapter": 2,
+   "title": "Kinematics",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/11/sindh-board-class-9-physics-chapter-2.html",
+   "body_file": "class-9-physics-ch2-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Physics-Ch2-Short-Long-MCQs.pdf",
+   "pdf_bytes": 19609,
+   "counts": {
+    "short": 18,
+    "long": 8,
+    "mcqs": 20,
+    "numericals": 8
+   }
+  },
+  {
+   "chapter": 3,
+   "title": "Dynamics",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/11/sindh-board-class-9-physics-chapter-3-newtons-laws-of-motion.html",
+   "body_file": "class-9-physics-ch3-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Physics-Ch3-Short-Long-MCQs.pdf",
+   "pdf_bytes": 19615,
+   "counts": {
+    "short": 18,
+    "long": 8,
+    "mcqs": 20,
+    "numericals": 8
+   }
+  },
+  {
+   "chapter": 4,
+   "title": "Turning Effect of Forces",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/11/class-9-physics-chapter-4-turning.html",
+   "body_file": "class-9-physics-ch4-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Physics-Ch4-Short-Long-MCQs.pdf",
+   "pdf_bytes": 18739,
+   "counts": {
+    "short": 18,
+    "long": 8,
+    "mcqs": 20,
+    "numericals": 7
+   }
+  },
+  {
+   "chapter": 7,
+   "title": "Properties of Matter",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-physics-chapter-7-properties-of.html",
+   "body_file": "class-9-physics-ch7-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Physics-Ch7-Short-Long-MCQs.pdf",
+   "pdf_bytes": 19522,
+   "counts": {
+    "short": 18,
+    "long": 8,
+    "mcqs": 20,
+    "numericals": 8
+   }
+  },
+  {
+   "chapter": 8,
+   "title": "Energy Sources and Transfer of Energy",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/sindh-board-class-9-physics-chapter-8-energy-sources-and-transfer-of-energy.html",
+   "body_file": "class-9-physics-ch8-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Physics-Ch8-Short-Long-MCQs.pdf",
+   "pdf_bytes": 19761,
+   "counts": {
+    "short": 18,
+    "long": 8,
+    "mcqs": 20,
+    "numericals": 8
+   }
+  },
+  {
+   "chapter": 9,
+   "title": "Thermal Properties of Matter",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/sindh-board-class-9-physics-chapter-9-thermal-properties-of-matter.html",
+   "body_file": "class-9-physics-ch9-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Physics-Ch9-Short-Long-MCQs.pdf",
+   "pdf_bytes": 19606,
+   "counts": {
+    "short": 18,
+    "long": 8,
+    "mcqs": 20,
+    "numericals": 8
+   }
+  }
+ ]
+}
