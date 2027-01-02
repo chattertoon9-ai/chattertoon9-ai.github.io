@@ -1,0 +1,128 @@
+{
+ "pack": "english9-shortlong",
+ "subject": "Class 9 English",
+ "format": "Format A (Notes, Long, Short, MCQs, PDF, Video)",
+ "note": "Purani posts UPDATE karni hain, nayi posts nahi. Har body txt purani post ke aakhir mein insert karna hai. PDF_LINK_CHn_YAHAN ki jagah Drive link lagega. STBB Class 9 English 8 units/chapters, sab pack mein hain, held koi nahi. Live edit/upload abhi NAHI - Fayaz ke sab subjects aik saath upload order par hoga.",
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Ethics — Character Building",
+   "reading": "The Saviour of Mankind",
+   "live_post_title": "Class 9 English Chapter 1: Ethics — Character Building (The Saviour of Mankind)",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/11/class-9-english-chapter-1-ethics.html",
+   "body_file": "class-9-english-ch1-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-English-Ch1-Short-Long-MCQs.pdf",
+   "pdf_bytes": 18229,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 2,
+   "title": "Role Model",
+   "reading": "Shah Abdul Latif",
+   "live_post_title": "Class 9 English Chapter 2: Role Model",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/11/class-9-english-chapter-2-role-model.html",
+   "body_file": "class-9-english-ch2-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-English-Ch2-Short-Long-MCQs.pdf",
+   "pdf_bytes": 15957,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 3,
+   "title": "Education and Careers",
+   "reading": "Chasing Dreams",
+   "live_post_title": "Class 9 English Chapter 3: Education and Careers",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/sindh-board-class-9-english-chapter-3-education-and-careers.html",
+   "body_file": "class-9-english-ch3-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-English-Ch3-Short-Long-MCQs.pdf",
+   "pdf_bytes": 16436,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 4,
+   "title": "Pakistan and National Pride",
+   "reading": "The Great Visionaries",
+   "live_post_title": "Class 9 English Chapter 4: Pakistan and National Pride",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-english-chapter-4-pakistan-and.html",
+   "body_file": "class-9-english-ch4-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-English-Ch4-Short-Long-MCQs.pdf",
+   "pdf_bytes": 16141,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 5,
+   "title": "Healthy Life Style",
+   "reading": "Health Problems Caused by Mosquitoes",
+   "live_post_title": "Class 9 English Chapter 5: Healthy Life Style",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/sindh-board-class-9-english-chapter-5-healthy-life-style.html",
+   "body_file": "class-9-english-ch5-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-English-Ch5-Short-Long-MCQs.pdf",
+   "pdf_bytes": 15587,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 6,
+   "title": "Gender Equity",
+   "reading": "The Role of Women in Pakistan's Creation and Development",
+   "live_post_title": "Class 9 English Chapter 6: Gender Equity",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/sindh-board-class-9-english-chapter-6-gender-equity.html",
+   "body_file": "class-9-english-ch6-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-English-Ch6-Short-Long-MCQs.pdf",
+   "pdf_bytes": 16166,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 7,
+   "title": "Life Skills",
+   "reading": "The Secret of Success",
+   "live_post_title": "Class 9 English Chapter 7: Life Skills",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/sindh-board-class-9-english-chapter-7-life-skills.html",
+   "body_file": "class-9-english-ch7-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-English-Ch7-Short-Long-MCQs.pdf",
+   "pdf_bytes": 15528,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 8,
+   "title": "People and Places",
+   "reading": "Ghazi's Diary",
+   "live_post_title": "Class 9 English Chapter 8: People and Places",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-english-chapter-8-people-and.html",
+   "body_file": "class-9-english-ch8-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-English-Ch8-Short-Long-MCQs.pdf",
+   "pdf_bytes": 15622,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  }
+ ]
+}
