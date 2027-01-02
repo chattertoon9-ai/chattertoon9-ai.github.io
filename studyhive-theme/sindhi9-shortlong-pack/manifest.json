@@ -1,0 +1,654 @@
+{
+ "pack": "sindhi9-shortlong",
+ "subject": "Class 9 Sindhi",
+ "format": "Format A (Notes parhein, Long, Short Questions, MCQs, PDF, Video)",
+ "note": "Purani live posts UPDATE karni hain, nayi posts nahi. Har body txt purani post mein insert karna hai. PDF_LINK_CHn_YAHAN ki jagah Drive link lagega. Held chapters pack se bahar hain. Live feed check: Class 9 Sindhi 40 live posts (Ch1 purani post samet), held 5,19,20,44.",
+ "held_chapters": [
+  5,
+  19,
+  20,
+  44
+ ],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Huzoor Akram ja Akhlaq Mubarak",
+   "title_sindhi": "حضور اڪرم ﷺ جا اخلاق مبارڪ",
+   "live_post_title": "Class 9 Sindhi Chapter 1: Hazoor Akram (SAW) ki Seerat — The Blessed Character of the Holy Prophet",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/11/class-9-sindhi-chapter-1-hazoor-akram.html",
+   "body_file": "class-9-sindhi-ch1-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch1-Short-Long-MCQs.pdf",
+   "pdf_bytes": 930471,
+   "pdf_pages": 15,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 2,
+   "title": "Hazrat Imam Hussain",
+   "title_sindhi": "حضرت امام حسين عليه السلام",
+   "live_post_title": "Class 9 Sindhi Chapter 2: Hazrat Imam Hussain",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-2.html",
+   "body_file": "class-9-sindhi-ch2-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch2-Short-Long-MCQs.pdf",
+   "pdf_bytes": 866149,
+   "pdf_pages": 14,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 3,
+   "title": "Allama I. I. Qazi",
+   "title_sindhi": "علامه آءِ. آءِ. قاضي",
+   "live_post_title": "Class 9 Sindhi Chapter 3: Allama I. I. Qazi",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-3.html",
+   "body_file": "class-9-sindhi-ch3-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch3-Short-Long-MCQs.pdf",
+   "pdf_bytes": 844385,
+   "pdf_pages": 14,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 4,
+   "title": "Ganji Takar jo Sair",
+   "title_sindhi": "گنجي ٽڪر جو سير",
+   "live_post_title": "Class 9 Sindhi Chapter 4: Ganji Takar jo Sair",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-4.html",
+   "body_file": "class-9-sindhi-ch4-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch4-Short-Long-MCQs.pdf",
+   "pdf_bytes": 812897,
+   "pdf_pages": 14,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 6,
+   "title": "Sachai",
+   "title_sindhi": "سچائي",
+   "live_post_title": "Class 9 Sindhi Chapter 6: Sachai",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-6.html",
+   "body_file": "class-9-sindhi-ch6-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch6-Short-Long-MCQs.pdf",
+   "pdf_bytes": 841608,
+   "pdf_pages": 14,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 7,
+   "title": "Kahua jo Darro",
+   "title_sindhi": "ڪاهوءَ جو دڙو",
+   "live_post_title": "Class 9 Sindhi Chapter 7: Kahua jo Darro",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-7.html",
+   "body_file": "class-9-sindhi-ch7-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch7-Short-Long-MCQs.pdf",
+   "pdf_bytes": 794490,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 8,
+   "title": "Waskaro",
+   "title_sindhi": "وسڪارو",
+   "live_post_title": "Class 9 Sindhi Chapter 8: Waskaro",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-8.html",
+   "body_file": "class-9-sindhi-ch8-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch8-Short-Long-MCQs.pdf",
+   "pdf_bytes": 808985,
+   "pdf_pages": 14,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 9,
+   "title": "Sainh ji Sikh",
+   "title_sindhi": "ساڻيهه جي سڪ",
+   "live_post_title": "Class 9 Sindhi Chapter 9: Sainh ji Sikh",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-9.html",
+   "body_file": "class-9-sindhi-ch9-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch9-Short-Long-MCQs.pdf",
+   "pdf_bytes": 843447,
+   "pdf_pages": 14,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 10,
+   "title": "Been ja Aib Bardasht Karan",
+   "title_sindhi": "ٻين جا عيب برداشت ڪرڻ",
+   "live_post_title": "Class 9 Sindhi Chapter 10: Been ja Aib Bardasht Karan",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-10.html",
+   "body_file": "class-9-sindhi-ch10-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch10-Short-Long-MCQs.pdf",
+   "pdf_bytes": 806458,
+   "pdf_pages": 14,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 11,
+   "title": "Shah ji Boli jo Meyar",
+   "title_sindhi": "شاهه جي ٻوليءَ جو معيار",
+   "live_post_title": "Class 9 Sindhi Chapter 11: Shah ji Boli jo Meyar",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-11.html",
+   "body_file": "class-9-sindhi-ch11-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch11-Short-Long-MCQs.pdf",
+   "pdf_bytes": 828209,
+   "pdf_pages": 14,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 12,
+   "title": "Jamshed Nosherwanji",
+   "title_sindhi": "جمشيد نوشيروانجي",
+   "live_post_title": "Class 9 Sindhi Chapter 12: Jamshed Nosherwanji",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-12.html",
+   "body_file": "class-9-sindhi-ch12-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch12-Short-Long-MCQs.pdf",
+   "pdf_bytes": 832812,
+   "pdf_pages": 14,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 13,
+   "title": "Kachi jo Sair",
+   "title_sindhi": "ڪچي جو سير",
+   "live_post_title": "Class 9 Sindhi Chapter 13: Kachi jo Sair",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-13.html",
+   "body_file": "class-9-sindhi-ch13-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch13-Short-Long-MCQs.pdf",
+   "pdf_bytes": 778672,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 14,
+   "title": "Shakhsiyat ain Libas",
+   "title_sindhi": "شخصيت ۽ لباس",
+   "live_post_title": "Class 9 Sindhi Chapter 14: Shakhsiyat ain Libas",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_20.html",
+   "body_file": "class-9-sindhi-ch14-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch14-Short-Long-MCQs.pdf",
+   "pdf_bytes": 887665,
+   "pdf_pages": 15,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 15,
+   "title": "Charyai",
+   "title_sindhi": "چريائي",
+   "live_post_title": "Class 9 Sindhi Chapter 15: Charyai",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-15.html",
+   "body_file": "class-9-sindhi-ch15-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch15-Short-Long-MCQs.pdf",
+   "pdf_bytes": 778255,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 16,
+   "title": "Moklani",
+   "title_sindhi": "موڪلاڻي",
+   "live_post_title": "Class 9 Sindhi Chapter 16: Moklani",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-16.html",
+   "body_file": "class-9-sindhi-ch16-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch16-Short-Long-MCQs.pdf",
+   "pdf_bytes": 802282,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 17,
+   "title": "Bad Tameez",
+   "title_sindhi": "بدتميز",
+   "live_post_title": "Class 9 Sindhi Chapter 17: Bad Tameez",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-chapter-17.html",
+   "body_file": "class-9-sindhi-ch17-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch17-Short-Long-MCQs.pdf",
+   "pdf_bytes": 772546,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 18,
+   "title": "Sorath ain Rai Diyach",
+   "title_sindhi": "سورٺ ۽ راءِ ڏياچ",
+   "live_post_title": "Class 9 Sindhi Chapter 18: Sorath ain Rai Diyach",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_938.html",
+   "body_file": "class-9-sindhi-ch18-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch18-Short-Long-MCQs.pdf",
+   "pdf_bytes": 771146,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 21,
+   "title": "Munhinji Aatam Kahani",
+   "title_sindhi": "منهنجي آتم ڪهاڻي",
+   "live_post_title": "Class 9 Sindhi Chapter 21: Munhinji Aatam Kahani",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_555.html",
+   "body_file": "class-9-sindhi-ch21-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch21-Short-Long-MCQs.pdf",
+   "pdf_bytes": 765485,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 22,
+   "title": "Singapore mein Sat Deinh",
+   "title_sindhi": "سنگاپور ۾ ست ڏينهن",
+   "live_post_title": "Class 9 Sindhi Chapter 22: Singapore mein Sat Deinh",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_508.html",
+   "body_file": "class-9-sindhi-ch22-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch22-Short-Long-MCQs.pdf",
+   "pdf_bytes": 768717,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 23,
+   "title": "Udo Mochi jo Raag Sikhan",
+   "title_sindhi": "اڏو موچيءَ جو راڳ سکڻ",
+   "live_post_title": "Class 9 Sindhi Chapter 23: Udo Mochi jo Raag Sikhan",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_915.html",
+   "body_file": "class-9-sindhi-ch23-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch23-Short-Long-MCQs.pdf",
+   "pdf_bytes": 754107,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 24,
+   "title": "Chandoki ain Maan",
+   "title_sindhi": "چانڊوڪي ۽ مان",
+   "live_post_title": "Class 9 Sindhi Chapter 24: Chandoki ain Maan",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_249.html",
+   "body_file": "class-9-sindhi-ch24-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch24-Short-Long-MCQs.pdf",
+   "pdf_bytes": 804443,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 25,
+   "title": "Shah Abdul Latif Bhittai",
+   "title_sindhi": "شاهه عبداللطيف ڀٽائي",
+   "live_post_title": "Class 9 Sindhi Chapter 25: Shah Abdul Latif Bhittai",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_387.html",
+   "body_file": "class-9-sindhi-ch25-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch25-Short-Long-MCQs.pdf",
+   "pdf_bytes": 813566,
+   "pdf_pages": 14,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 26,
+   "title": "Mian Sarfaraz Kalhoro",
+   "title_sindhi": "ميان سرفراز ڪلهوڙو",
+   "live_post_title": "Class 9 Sindhi Chapter 26: Mian Sarfaraz Kalhoro",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_286.html",
+   "body_file": "class-9-sindhi-ch26-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch26-Short-Long-MCQs.pdf",
+   "pdf_bytes": 776438,
+   "pdf_pages": 14,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 27,
+   "title": "Sachal Sarmast",
+   "title_sindhi": "سچل سرمست",
+   "live_post_title": "Class 9 Sindhi Chapter 27: Sachal Sarmast",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_495.html",
+   "body_file": "class-9-sindhi-ch27-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch27-Short-Long-MCQs.pdf",
+   "pdf_bytes": 728104,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 28,
+   "title": "Sami",
+   "title_sindhi": "سامي",
+   "live_post_title": "Class 9 Sindhi Chapter 28: Sami",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_732.html",
+   "body_file": "class-9-sindhi-ch28-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch28-Short-Long-MCQs.pdf",
+   "pdf_bytes": 748350,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 29,
+   "title": "Syed Sabit Ali Shah",
+   "title_sindhi": "سيد ثابت علي شاهه",
+   "live_post_title": "Class 9 Sindhi Chapter 29: Syed Sabit Ali Shah",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_440.html",
+   "body_file": "class-9-sindhi-ch29-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch29-Short-Long-MCQs.pdf",
+   "pdf_bytes": 762106,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 30,
+   "title": "Mir Abdul Hussain Sangi",
+   "title_sindhi": "مير عبدالحسين سانگي",
+   "live_post_title": "Class 9 Sindhi Chapter 30: Mir Abdul Hussain Sangi",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_533.html",
+   "body_file": "class-9-sindhi-ch30-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch30-Short-Long-MCQs.pdf",
+   "pdf_bytes": 791379,
+   "pdf_pages": 14,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 31,
+   "title": "Muhammad Siddique Musafir",
+   "title_sindhi": "محمد صديق مسافر",
+   "live_post_title": "Class 9 Sindhi Chapter 31: Muhammad Siddiq Musafir",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_479.html",
+   "body_file": "class-9-sindhi-ch31-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch31-Short-Long-MCQs.pdf",
+   "pdf_bytes": 756704,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 32,
+   "title": "Kishinchand Bewas",
+   "title_sindhi": "ڪشنچند بيوس",
+   "live_post_title": "Class 9 Sindhi Chapter 32: Kishinchand Bewas",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_419.html",
+   "body_file": "class-9-sindhi-ch32-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch32-Short-Long-MCQs.pdf",
+   "pdf_bytes": 745317,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 33,
+   "title": "Abdul Karim Gadai",
+   "title_sindhi": "عبدالڪريم گدائي",
+   "live_post_title": "Class 9 Sindhi Chapter 33: Abdul Karim Gadai",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_309.html",
+   "body_file": "class-9-sindhi-ch33-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch33-Short-Long-MCQs.pdf",
+   "pdf_bytes": 709013,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 34,
+   "title": "Haider Bakhsh Jatoi",
+   "title_sindhi": "حيدر بخش جتوئي",
+   "live_post_title": "Class 9 Sindhi Chapter 34: Haider Bakhsh Jatoi",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_146.html",
+   "body_file": "class-9-sindhi-ch34-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch34-Short-Long-MCQs.pdf",
+   "pdf_bytes": 733594,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 35,
+   "title": "Ghulam Ahmed Nizami",
+   "title_sindhi": "غلام احمد نظامي",
+   "live_post_title": "Class 9 Sindhi Chapter 35: Ghulam Ahmed Nizami",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_903.html",
+   "body_file": "class-9-sindhi-ch35-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch35-Short-Long-MCQs.pdf",
+   "pdf_bytes": 770442,
+   "pdf_pages": 14,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 36,
+   "title": "Makhdoom Talib-ul-Maula",
+   "title_sindhi": "مخدوم طالب المولا",
+   "live_post_title": "Class 9 Sindhi Chapter 36: Makhdoom Talib-ul-Maula",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_967.html",
+   "body_file": "class-9-sindhi-ch36-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch36-Short-Long-MCQs.pdf",
+   "pdf_bytes": 753643,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 37,
+   "title": "Shaikh Ayaz",
+   "title_sindhi": "شيخ اياز",
+   "live_post_title": "Class 9 Sindhi Chapter 37: Shaikh Ayaz",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_958.html",
+   "body_file": "class-9-sindhi-ch37-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch37-Short-Long-MCQs.pdf",
+   "pdf_bytes": 737235,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 38,
+   "title": "Niaz Humayuni",
+   "title_sindhi": "نياز همايوني",
+   "live_post_title": "Class 9 Sindhi Chapter 38: Niaz Humayuni",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_316.html",
+   "body_file": "class-9-sindhi-ch38-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch38-Short-Long-MCQs.pdf",
+   "pdf_bytes": 742478,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 39,
+   "title": "Shamshir-ul-Haidri",
+   "title_sindhi": "شمشير الحيدري",
+   "live_post_title": "Class 9 Sindhi Chapter 39: Shamshir-ul-Haidri",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-sindhi-.html",
+   "body_file": "class-9-sindhi-ch39-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch39-Short-Long-MCQs.pdf",
+   "pdf_bytes": 751810,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 40,
+   "title": "Tanveer Abbasi",
+   "title_sindhi": "تنوير عباسي",
+   "live_post_title": "Class 9 Sindhi Chapter 40: Tanveer Abbasi",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_376.html",
+   "body_file": "class-9-sindhi-ch40-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch40-Short-Long-MCQs.pdf",
+   "pdf_bytes": 763436,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 41,
+   "title": "Imdad Hussaini",
+   "title_sindhi": "امداد حسيني",
+   "live_post_title": "Class 9 Sindhi Chapter 41: Imdad Hussaini",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_578.html",
+   "body_file": "class-9-sindhi-ch41-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch41-Short-Long-MCQs.pdf",
+   "pdf_bytes": 746043,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 42,
+   "title": "Maryam Majeedi",
+   "title_sindhi": "مريم مجيدي",
+   "live_post_title": "Class 9 Sindhi Chapter 42: Maryam Majeedi",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_236.html",
+   "body_file": "class-9-sindhi-ch42-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch42-Short-Long-MCQs.pdf",
+   "pdf_bytes": 764904,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 43,
+   "title": "Sawan Faqir (Lok Shairi)",
+   "title_sindhi": "ساوڻ فقير (لوڪ شاعري)",
+   "live_post_title": "Class 9 Sindhi Chapter 43: Sawan Faqir (Lok Shairi)",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/blog-post_4522.html",
+   "body_file": "class-9-sindhi-ch43-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Sindhi-Ch43-Short-Long-MCQs.pdf",
+   "pdf_bytes": 762900,
+   "pdf_pages": 13,
+   "counts": {
+    "short": 16,
+    "long": 8,
+    "mcqs": 20
+   }
+  }
+ ]
+}
