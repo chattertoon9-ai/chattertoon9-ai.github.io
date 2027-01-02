@@ -1,0 +1,68 @@
+{
+ "pack": "islamiat9-shortlong-pack",
+ "subject": "Class 9 Islamiat",
+ "format": "Format A (Notes, Long, Short, MCQs, PDF, Video)",
+ "note": "Purani LIVE posts UPDATE karni hain, nayi post/draft NAHI. Har body txt purani post mein insert karna hai. PDF_LINK_CHn_YAHAN ki jagah Drive link lagega. STBB Class 9 Islamiat 4 bab, chaaron live hain, koi chapter pack se bahar nahi. Ch4 live post mein sirf 3 shakhsiyaat hain, chauthi (Muhammad Rashid Rozay Dhani) is pack mein shamil hai.",
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Class 9 Islamiat Chapter 1: The Holy Quran",
+   "title_ur": "قرآن مجید",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/11/class-9-islamiat-chapter-1-holy-quran.html",
+   "body_file": "class-9-islamiat-ch1-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Islamiat-Ch1-Short-Long-MCQs.pdf",
+   "pdf_bytes": 65051,
+   "pdf_pages": 10,
+   "counts": {
+    "short": 18,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 2,
+   "title": "Class 9 Islamiat Chapter 2: Hadees o Sunnat",
+   "title_ur": "حدیث و سنت",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/11/class-9-islamiat-chapter-2-hadees-o.html",
+   "body_file": "class-9-islamiat-ch2-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Islamiat-Ch2-Short-Long-MCQs.pdf",
+   "pdf_bytes": 61747,
+   "pdf_pages": 10,
+   "counts": {
+    "short": 18,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 3,
+   "title": "Class 9 Islamiat Chapter 3: Thematic Study (موضوعاتی مطالعہ)",
+   "title_ur": "موضوعاتی مطالعہ",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-islamiat-chapter-3.html",
+   "body_file": "class-9-islamiat-ch3-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Islamiat-Ch3-Short-Long-MCQs.pdf",
+   "pdf_bytes": 62443,
+   "pdf_pages": 10,
+   "counts": {
+    "short": 18,
+    "long": 8,
+    "mcqs": 20
+   }
+  },
+  {
+   "chapter": 4,
+   "title": "Class 9 Islamiat Chapter 4: Mashahir-e-Islam (مشاہیرِ اسلام)",
+   "title_ur": "مشاہیر اسلام",
+   "live_post_url": "https://studyhive9.blogspot.com/2026/12/class-9-islamiat-chapter-4.html",
+   "body_file": "class-9-islamiat-ch4-format-a-section.txt",
+   "pdf_file": "StudyHive9-Class9-Islamiat-Ch4-Short-Long-MCQs.pdf",
+   "pdf_bytes": 63112,
+   "pdf_pages": 10,
+   "counts": {
+    "short": 18,
+    "long": 8,
+    "mcqs": 20
+   }
+  }
+ ]
+}
